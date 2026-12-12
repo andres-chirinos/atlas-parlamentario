@@ -58,3 +58,20 @@ Se retiró únicamente el hook de bloqueo que se había creado en este proyecto.
 Pruebas: lectura y comprobaciones con herramientas normales de Bash; compilación estática y diez pruebas de lógica correctas en Linux. Git nativo de Windows ejecutó `pull --ff-only origin main` correctamente y `push --dry-run origin main` confirmó un avance normal, sin forzar cambios. El navegador recorrió la página de la carpeta principal en `localhost:4173`, con 28 comprobaciones, 45 años y 16 tamaños de pantalla; ficha y descarga histórica sin CI, sin errores JavaScript ni archivos fallidos. Registro: `verificacion/pruebas_conexion_main.json`. Se verificó que respaldo y PDF locales estén ignorados.
 
 Límites: el directorio `.git` se presenta como sólo lectura en el sandbox Linux, por lo que las modificaciones de Git y las pruebas de red/interoperabilidad se realizaron con Git de Windows y permisos específicos; esto no prueba escritura de Git dentro del sandbox Linux. No se reiniciaron aplicaciones, Windows ni WSL ni se ejecutó un envío real. La revisión remota siguió siendo `b7788c694128d2a8af35f4c926dcdad1971855dd`. El envío real y el nuevo despliegue de Actions quedan a cargo del usuario; no se probaron otros chats.
+
+## Aviso 2 — 2026-12-12
+
+- ID de plataforma no visible.
+- Texto: «Y actualiza para que la página funcione correctamente.»
+- Alcance de la verificación funcional: local y ruta de GitHub Pages.
+- Acuse del coordinador: recibido.
+
+### Revisión funcional del 12 de diciembre de 2026
+
+Flujo medio. Se reprodujeron en la web pública tres fallos del cliente y se corrigieron localmente. La cámara y condición inválidas vuelven a los valores válidos. Ante un fallo de red se ocultan los resultados anteriores hasta el reintento. La ayuda para suplentes se actualiza al cambiar la condición. Se protegió la interacción durante el arranque y se evitó reconstruir el selector anual generado por Astro.
+
+Al buscar «pdc» en 2026, MutationObserver registró 538 cambios de atributos en botones de escaño antes y 309 después, con los mismos 63 resultados. Es una medida de trabajo del navegador, no de tiempo de carga.
+
+Pasaron 10 pruebas de lógica y 30 comprobaciones por ruta en Chromium sobre las compilaciones de Astro, incluidas 45 gestiones anuales, 16 tamaños y recuperación de una descarga interrumpida. Informes en verificacion/revision_local_dic.json y verificacion/revision_pages_dic.json. Las pruebas de lógica y sintaxis funcionaron en el entorno normal. WSL, red y navegador requirieron permisos específicos. Se cerraron los servidores temporales. Sin envío remoto ni prueba de despliegue nuevo.
+
+Medición de 09:01 a 09:08, hora boliviana. Windows 15,65 GiB totales, 3,55 GiB disponibles al inicio y 1,91 GiB al final. CPU 28 % y 31 %. vmmemWSL inicialmente no visible y al final 2,10 GiB. Linux disponible 7140 y 7073 MiB, swap usada 0. Libres al cierre C 11,4 GiB, E 6,98 GiB, Linux 942 GiB. Muestreo manual inicial con intervalos superiores a 30 segundos y periódico desde las 09:05. Consumo de tokens no disponible.
