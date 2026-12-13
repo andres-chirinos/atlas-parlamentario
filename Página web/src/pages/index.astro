@@ -10,7 +10,7 @@ import Footer from '../components/Footer.astro';
  <Header />
  <main>
   <section class="workspace atlas-workspace" id="explorar" aria-label="Explorador parlamentario"><Timeline /><Explorer /></section>
-  <noscript><section class="no-script"><p>Los hemiciclos muestran la nómina de origen. Activa JavaScript para usar los filtros y abrir las fichas, o consulta los <a href="./data/manifest.json">datos del atlas</a>.</p></section></noscript>
+  <noscript><section class="no-script"><p>Los hemiciclos muestran la nómina de origen. Activa JavaScript para usar los filtros y abrir las fichas, o consulta los <a href={`${import.meta.env.BASE_URL}data/manifest.json`}>datos del atlas</a>.</p></section></noscript>
  </main>
  <Footer />
  <script>import '../client/atlas.js';</script>
