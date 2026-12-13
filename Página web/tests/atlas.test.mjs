@@ -211,7 +211,7 @@ test('cero descargas JSON ni enlaces directos .json en src/ y dist/',async()=>{
  const distDir=new URL('../dist/',import.meta.url);
  const distExists=await stat(distDir).then(()=>true).catch(()=>false);
  if(distExists){
-  const routes=['index.html','eventos/index.html','sistema-electoral/index.html','legislacion/index.html','calidad/index.html','fuentes/index.html','sugerencias/index.html'];
+  const routes=['index.html','eventos/index.html','sistema-electoral/index.html','legislacion/index.html','calidad/index.html','conocimiento/index.html','fuentes/index.html','sugerencias/index.html'];
   const titles=new Set();
   const descriptions=new Set();
   for(const route of routes){
@@ -231,6 +231,45 @@ test('cero descargas JSON ni enlaces directos .json en src/ y dist/',async()=>{
   assert.equal(titles.size,routes.length,'Cada ruta debe tener un <title> único');
   assert.equal(descriptions.size,routes.length,'Cada ruta debe tener una meta description única');
  }
+});
+
+test('ruta /conocimiento/ renderiza las 7 secciones ODKN, los 24 conceptos y sus contratos sin enlaces .json',async()=>{
+ const {stat}=await import('node:fs/promises');
+ const headerSrc=await readFile(new URL('../src/components/Header.astro',import.meta.url),'utf8');
+ const sourcesSrc=await readFile(new URL('../src/components/Sources.astro',import.meta.url),'utf8');
+ const indexSrc=await readFile(new URL('../src/pages/index.astro',import.meta.url),'utf8');
+ assert.match(headerSrc,/conocimiento\//);
+ assert.match(sourcesSrc,/conocimiento\//);
+ assert.match(indexSrc,/conocimiento\//);
+
+ const conocimientoHtmlPath=new URL('../dist/conocimiento/index.html',import.meta.url);
+ const exists=await stat(conocimientoHtmlPath).then(()=>true).catch(()=>false);
+ if(!exists)return;
+ const html=await readFile(conocimientoHtmlPath,'utf8');
+ const bundle=loadOdknBundle();
+
+ for(const badge of ['OKF v0.3','ODKN v0.4','TLP:CLEAR','CC-BY-4.0','L0 · Sin datos personales','0 desvíos · 11 conceptos perfilados']){
+  assert.ok(html.includes(badge),`Falta insignia ODKN "${badge}" en dist/conocimiento/index.html`);
+ }
+ for(const tab of ['datasets','clasificadores','equivalencias','variables','reglas','computos','bitacora']){
+  assert.ok(html.includes(`id="tab-${tab}"`),`Falta pestaña #tab-${tab}`);
+  assert.ok(html.includes(`id="panel-${tab}"`),`Falta panel #panel-${tab}`);
+ }
+ for(const group of [bundle.datasets,bundle.classifications,bundle.crosswalks,bundle.variables,bundle.rules,bundle.computations]){
+  for(const concept of group){
+   assert.ok(html.includes(`id="${concept.anchorId}"`),`Falta concepto ${concept.id} en dist/conocimiento/index.html`);
+  }
+ }
+ for(const ds of bundle.datasets){
+  for(const contract of ds.contracts){
+   assert.ok(html.includes(contract.filename),`Falta contrato Plane 0 ${contract.filename}`);
+  }
+ }
+ assert.ok(html.includes('AP-1993')&&html.includes('AP-2025'),'Falta separación AP-1993 vs AP-2025');
+ assert.ok(html.includes('verificar_escanos')&&html.includes('auditar_calidad'),'Faltan cómputos Python en dist/conocimiento/index.html');
+ assert.ok(html.includes('2026-12-13'),'Falta entrada más reciente de log.md');
+ assert.doesNotMatch(html,/<a\b[^>]*\bdownload\b/i);
+ assert.doesNotMatch(html,/href=["'][^"']*\.json(?:\?[^"']*)?["']/i);
 });
 
 test('conjuntos de calidad, recintos y catálogo legislativo tienen esquemas válidos',async()=>{
