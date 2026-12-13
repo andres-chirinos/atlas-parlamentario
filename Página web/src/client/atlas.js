@@ -19,7 +19,7 @@ function setYearPending(pending){
 const profileSections=new Map();const rosterSections=new Map();
 const cache=new Map();const detailState=new Map();const detailsCache=new Map();let tooltip;let renderedChambersKey=document.querySelector('#chambers')?.dataset.gestion||'';
 const fmtDate=v=>{if(!v)return 'No consignada';try{return new Intl.DateTimeFormat('es-BO',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(v));}catch{return v;}};
-const link=(url,label)=>safeURL(url)?`<a href="${e(safeURL(url))}" target="_blank" rel="noreferrer">${e(label)} ↗</a>`:e(label);
+const link=(url,label)=>safeURL(url)?`<a href="${e(safeURL(url))}" target="_blank" rel="noopener noreferrer">${e(label)} ↗</a>`:e(label);
 const facts=entries=>`<dl class="person-facts">${entries.map(([key,value])=>`<div><dt>${e(key)}</dt><dd>${e(value||'No consignado')}</dd></div>`).join('')}</dl>`;
 function setError(message){$('load-error').hidden=!message;$('load-error').querySelector('p').textContent=message;$('results-count').textContent=message?'El archivo no pudo abrirse.':'Leyendo la legislatura…';}
 async function json(url){const response=await fetch(assetUrl(url));if(!response.ok)throw new Error('No se pudo cargar la nómina. Comprueba tu conexión e inténtalo de nuevo.');return response.json();}

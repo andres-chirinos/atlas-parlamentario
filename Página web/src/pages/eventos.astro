@@ -6,9 +6,12 @@ import manifest from '../../public/data/manifest.json';
 import events from '../../public/data/sucesos.json';
 import {eventDateLabel,eventYears,compareEvents,eventTypes,periodForRecord} from '../lib/cronologia.js';
 ---
-<AtlasLayout>
+<AtlasLayout
+ title="Eventos | Atlas parlamentario de Bolivia (1982–2026)"
+ description="Cronología de sucesos políticos, económicos, sociales, internacionales y censuras a ministros en Bolivia entre 1982 y 2026."
+>
  <Header />
- <main class="events-page">
+ <main id="contenido" class="events-page">
   <h1>Eventos</h1>
   <div class="events-controls">
    <label>Legislatura <select id="events-term">{manifest.gestiones.slice().reverse().map(g=><option value={g.id}>{g.periodo.etiqueta}</option>)}<option value="sin-asignar">Sin legislatura asignada</option></select></label>
