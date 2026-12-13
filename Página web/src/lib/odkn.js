@@ -3,7 +3,18 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {safeURL} from './model.js';
 
-const DEFAULT_BUNDLE_ROOT=path.resolve(fileURLToPath(new URL('../../../knowledge/',import.meta.url)));
+function findDefaultBundleRoot(){
+ const candidates=[
+  path.resolve(process.cwd(),'../knowledge'),
+  path.resolve(process.cwd(),'knowledge'),
+  path.resolve(fileURLToPath(new URL('../../../knowledge/',import.meta.url))),
+  path.resolve(fileURLToPath(new URL('../../../../knowledge/',import.meta.url)))
+ ];
+ for(const candidate of candidates){
+  if(existsSync(path.join(candidate,'index.md')))return candidate;
+ }
+ return candidates[0];
+}
 
 const SECTION_TAB_MAP={
  datasets:'datasets',
@@ -678,7 +689,7 @@ function loadSectionConcepts(bundleRoot,section,sidecars){
  });
 }
 
-export function loadOdknBundle(bundleRoot=DEFAULT_BUNDLE_ROOT){
+export function loadOdknBundle(bundleRoot=findDefaultBundleRoot()){
  const rootDir=path.resolve(bundleRoot);
  const rootIndexPath=path.join(rootDir,'index.md');
  const rootRaw=readFileSync(rootIndexPath,'utf8');
