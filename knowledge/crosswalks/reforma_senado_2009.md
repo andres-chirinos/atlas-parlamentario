@@ -46,7 +46,7 @@ Tabla independiente de correspondencia longitudinal (`source 1980–2005 -> targ
 - **Continuidad orgánica (`CONGRESO_NACIONAL -> ALP`, cardinalidad `1:1`, peso `1.0`):** vincula ambas denominaciones constitucionales para series históricas sin alterar registros históricos previos.
 - **Creación de escaños especiales (`NULL -> ESPECIAL_IOC`, cardinalidad `0:1`):** registra explícitamente la aparición de las 7 circunscripciones especiales indígena originario campesinas en 2009 para evitar comparaciones silenciosas con gestiones anteriores.
 
-Cada fila referencia su sustento normativo en `rule_ref` (`/rules/reglas_asignacion_escanos.md`).
+Cada fila referencia su sustento normativo en `rule_ref` ([Reglas de Asignación de Escaños](../rules/reglas_asignacion_escanos.md)).
 
 [^dp-crosswalks]: Data Package y Table Schema de `reforma_senado_2009.csv`.
 [^cls-camaras]: Clasificador de instituciones, cámaras y circunscripciones legislativas.

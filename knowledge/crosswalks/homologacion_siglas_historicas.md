@@ -48,7 +48,7 @@ Correspondencia longitudinal controlada sobre [Fuerzas Políticas y Alianzas Par
 - **Convergencias electorales `N:1`:** registra coaliciones formadas por partidos con representación previa (`MNR` + `MRTKL` -> `MNR-MRTKL`; `UCS` + `FSB` -> `UCS-FSB`) sin atribuir la coalición íntegra a un único socio.
 - **No equivalencia explícita de `AP` (`1:0` y `0:1`):** `AP-1993` (*Acuerdo Patriótico*) se retira en `1997-08-06` (`1:0`, sin sucesor directo) y `AP-2025` (*Alianza Popular*) aparece como nueva entidad en `2025-08-17` (`0:1`), impidiendo cualquier agregación longitudinal indebida entre ambas.
 
-Cada correspondencia declara su fundamento metodológico en `rule_ref` (`/rules/metodologia_atlas.md`).
+Cada correspondencia declara su fundamento metodológico en `rule_ref` ([Metodología del Atlas Parlamentario](../rules/metodologia_atlas.md)).
 
 [^dp-crosswalks]: Data Package y Table Schema de `homologacion_siglas_historicas.csv`.
 [^cls-fuerzas]: Catálogo de 49 fuerzas políticas y alianzas parlamentarias (1980–2025).

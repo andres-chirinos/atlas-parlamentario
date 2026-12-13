@@ -46,3 +46,14 @@ Consultar el [Registro de Curación](log.md) para la cronología completa de com
 * [Modalidad de Circunscripción (`circunscripcion`)](variables/circunscripcion.md) - Escaños uninominales, plurinominales, especiales IOC y senatoriales.
 * [Departamento de Bolivia (`departamento`)](variables/departamento.md) - Eje territorial departamental DPA INE.
 * [Escaños Asignados (`escanos`)](variables/escanos.md) - Medida aditiva de curules titulares por cámara y gestión.
+
+## Reglas Metodológicas y Normativas
+* [Metodología del Atlas Parlamentario de Bolivia (1982–2026)](rules/metodologia_atlas.md) - Unidad de análisis, asignación de origen vs. `snapshot_efectivo: null`, AP-1993/AP-2025 y casos límite.
+* [Reglas de Asignación de Escaños y Matriz Territorial (1980–2025)](rules/reglas_asignacion_escanos.md) - Marco legal de los 11 regímenes electorales, regla mixta compensatoria y matriz departamental.
+* [Exclusiones de Cédula de Identidad (CI) y Política de Privacidad](rules/exclusiones_ci_privacidad.md) - Garantías `TLP:CLEAR` de la copia pública saneada (329 CI omitidas, 3 CI retiradas y 8 PDF excluidos).
+* [Criterios de Directivas, Comisiones, Cámaras y Recintos](rules/criterios_directivas_camaras.md) - Reglas de 114 directivas, 335 comisiones, cambio de recinto del 2 de agosto de 2021 y créditos.
+* [Metodología de Cronología, Leyes, Censuras y Proyectos de Ley](rules/metodologia_cronologia.md) - Cortes oficiales de legislatura, 1.100 leyes, 656 sucesos (9 censuras) y 200 proyectos de ley.
+
+## Cómputos Verificables
+* [Conteo Determinístico de Escaños por Gestión y Departamento](computations/conteo_escanos_por_gestion.md) - Verificación reproducible de 130 Diputados, 27/36 Senadores, U+P+E y desambiguación AP.
+* [Control de Calidad de Titulares y Fichas 2025–2030](computations/control_calidad_titulares.md) - Auditoría reproducible de 2.261 registros nominales, 310 fichas ALP 2025–2030 y saneamiento `TLP:CLEAR`.
