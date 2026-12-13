@@ -23,3 +23,11 @@ Paquete de conocimiento estructurado bajo **Open Knowledge Format (OKF v0.3)** y
 Todos los activos de este paquete corresponden a la copia pública saneada (`TLP:CLEAR`): excluyen números de cédula de identidad (CI), rutas locales de trabajo y archivos PDF de terceros, preservando todas las citas oficiales y hashes verificables.
 
 Consultar el [Registro de Curación](log.md) para la cronología completa de compilación, auditoría y publicación.
+
+## Datasets
+* [Atlas Parlamentario de Bolivia (1982–2026)](datasets/atlas_parlamentario.md) - Resumen consolidado de los once períodos parlamentarios con totales de curules y control de calidad.
+* [Bancadas Parlamentarias por Gestión (1980–2025)](datasets/bancadas_por_gestion.md) - Asignación electoral de origen por organización política y cámara.
+* [Distribución Departamental de Escaños (1980–2025)](datasets/distribucion_departamental.md) - Reparto territorial de diputaciones (U/P/E) y senadurías en los nueve departamentos.
+* [Cronología Parlamentaria, Leyes y Proyectos (1982–2026)](datasets/cronologia_parlamentaria.md) - 656 sucesos y censuras ministeriales, 1.100 leyes promulgadas y 200 proyectos de ley.
+* [Directivas y Comisiones de Ambas Cámaras (1982–2026)](datasets/directivas_y_comisiones.md) - 114 directivas históricas y 335 registros de comisiones legislativas.
+* [Fichas Públicas de Legisladores ALP 2025–2030](datasets/fichas_legisladores.md) - 310 fichas públicas de Diputados y Senadores con asistencias y votos individuales trazables.
