@@ -19,7 +19,7 @@ body{font-family:var(--sans)}
 #history{margin:0 0 13px}
 .annual-summary,.annual-summary button,#factor-toggle,#suggestions div{display:flex;align-items:center}
 .history-top{margin-bottom:5px}
-.history-top h2,#contacto h2{font:normal 21px/1.12 var(--book);letter-spacing:-.7px;margin:0}
+.history-top h2,#contacto h1,#contacto h2{font:normal 21px/1.12 var(--book);letter-spacing:-.7px;margin:0}
 .history-top h2 span{font:500 17px var(--sans);letter-spacing:-.6px;margin-left:5px}
 .economico{--tone:#277966}.politico{--tone:#cb5d3e}.social{--tone:#9261ae}.internacional{--tone:#3777bd}.censura{--tone:#82cbd0}.leyes{--tone:#9e7b39}
 .dark .leyes{--tone:#dab460}
@@ -63,7 +63,8 @@ body{font-family:var(--sans)}
 .explorer-layout{grid-template-columns:minmax(0,1.85fr) minmax(345px,1fr);gap:clamp(18px,2.7vw,44px)}
 .atlas-chamber{padding:0;background:none;border:none;border-radius:0}
 
-.section-top h2,#contacto h2{font:normal clamp(23px,2.2vw,32px)/1.1 var(--book);letter-spacing:-.8px}
+.section-top h1,.section-top h2,#contacto h1,#contacto h2,.events-page h1{font:normal clamp(23px,2.2vw,32px)/1.1 var(--book);letter-spacing:-.8px;margin:0}
+.context-rule h2{font:normal 21px Georgia,serif;margin:4px 0 14px}
 .atlas-legend{margin-bottom:10px;gap:3px 13px}
 .atlas-legend button{font-size:12px}
 .atlas-map{border:0;border-radius:7px}
@@ -92,7 +93,7 @@ body{font-family:var(--sans)}
 .person-facts>div{border:0}
 .person-body details{margin-top:7px;padding-top:6px}
 #contacto{display:grid;grid-template-columns:1fr 1fr;gap:7%;width:min(1360px,92vw);margin:10px auto 30px;padding:clamp(18px,3vw,44px);border-radius:9px;background:var(--muted);font-size:15px;line-height:1.5}
-#contacto h2{margin-bottom:16px}
+#contacto h1,#contacto h2{margin-bottom:16px}
 #contacto p{margin:0 0 12px}
 #contacto .byline{font-size:17px;font-weight:600}
 #contacto .credits,#contacto small{color:var(--subtle);font-size:13px}
@@ -179,6 +180,7 @@ body{font-family:var(--sans)}
 .filter-disclosure[open] summary::after{transform:rotate(180deg)}
 .filter-disclosure .atlas-filters{padding-bottom:8px}
 .events-page{width:min(1000px,92vw);margin:20px auto 60px}
+.events-page h1{margin-bottom:16px}
 .events-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .events-list{list-style:none;padding:0;margin:20px 0}
 .events-list li{display:grid;grid-template-columns:145px 120px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}

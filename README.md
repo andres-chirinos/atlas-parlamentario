@@ -28,7 +28,7 @@ En el repositorio, abre **Settings → Pages → Build and deployment** y selecc
 
 El archivo `.github/workflows/github-pages.yml` instala las dependencias y compila Astro con Node 24 desde `Página web`. Comprueba los pull requests sin desplegarlos. Al integrar los cambios en `main`, publica únicamente la salida estática `dist` en:
 
-https://davidduranibanez-max.github.io/Atlas_Parlamentario/
+https://andres-chirinos.github.io/atlas-parlamentario/
 
 Para comprobar esa misma ruta localmente, desde `Página web`:
 
@@ -37,7 +37,7 @@ npm run build:pages
 npm run preview:pages
 ```
 
-Abre http://localhost:4174/Atlas_Parlamentario/. Los comandos habituales `npm run build` y `npm start` mantienen el uso local en la raíz. Ejecuta de nuevo `npm run build` antes de usar `npm start` si la última compilación fue para Pages.
+Abre http://localhost:4174/atlas-parlamentario/. Los comandos habituales `npm run build` y `npm start` mantienen el uso local en la raíz. Ejecuta de nuevo `npm run build` antes de usar `npm start` si la última compilación fue para Pages.
 
 El despliegue sigue la [guía oficial de Astro para GitHub Pages](https://docs.astro.build/en/guides/deploy/github/).
 
@@ -51,6 +51,6 @@ Esta copia omite los números de CI de las nóminas históricas. No incluye los 
 
 ## Sincronización desde VS Code
 
-Esta carpeta es ahora el repositorio público de trabajo. Su rama `main` está conectada con `origin/main` de `davidduranibanez-max/Atlas_Parlamentario`. Puedes hacer commit y usar **Sincronizar cambios** o **Push** en VS Code desde esta misma carpeta, sin publicar otra rama ni abrir otra copia. No se modificaron las credenciales globales ni las cuentas de otros proyectos.
+Esta carpeta es ahora el repositorio público de trabajo. Su rama `main` está conectada con `origin/main` de `andres-chirinos/atlas-parlamentario`. Puedes hacer commit y usar **Sincronizar cambios** o **Push** en VS Code desde esta misma carpeta, sin publicar otra rama ni abrir otra copia. No se modificaron las credenciales globales ni las cuentas de otros proyectos.
 
 Los archivos originales con CI y el historial local anterior se conservaron y verificaron en `.respaldo-local/antes-conexion-github-main`. Los PDF fuente mantienen también sus rutas locales. Estos respaldos y PDF están excluidos de Git. La copia pública anterior se archivó en `.respaldo-local/copia-publica-anterior`; no se utiliza para sincronizar. La exportación del atlas retira las CI antes de escribir los JSON públicos.

@@ -5,6 +5,9 @@ import {loadBoards,showBoard} from './boards.js';
 import {partyInfo,partyKey} from '../lib/partidos.js';
 import {normalize,escape as e,displayName,safeURL,filterPeople,groupParties,seatPositions,periodForYear} from '../lib/model.js';
 const $=id=>document.getElementById(id);
+const rawBase=document.documentElement.dataset.base||'/';
+const BASE=rawBase.endsWith('/')?rawBase:`${rawBase}/`;
+const assetUrl=path=>BASE+String(path||'').replace(/^\.\//,'').replace(/^\/+/,'');
 const params=new URLSearchParams(location.search);
 const state={manifest:null,data:null,year:Number(params.get('anio'))||2026,selected:params.get('persona')||'',limit:80,request:0,filters:{query:params.get('buscar')||'',chamber:params.get('camara')||'',department:params.get('departamento')||'',party:params.get('bancada')||'',condition:params.get('condicion')??'Titular'}};
 let termId=params.get('periodo');
@@ -16,10 +19,10 @@ function setYearPending(pending){
 const profileSections=new Map();const rosterSections=new Map();
 const cache=new Map();const detailState=new Map();const detailsCache=new Map();let tooltip;let renderedChambersKey=document.querySelector('#chambers')?.dataset.gestion||'';
 const fmtDate=v=>{if(!v)return 'No consignada';try{return new Intl.DateTimeFormat('es-BO',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(v));}catch{return v;}};
-const link=(url,label)=>safeURL(url)?`<a href="${e(safeURL(url))}" target="_blank" rel="noreferrer">${e(label)} ↗</a>`:e(label);
+const link=(url,label)=>safeURL(url)?`<a href="${e(safeURL(url))}" target="_blank" rel="noopener noreferrer">${e(label)} ↗</a>`:e(label);
 const facts=entries=>`<dl class="person-facts">${entries.map(([key,value])=>`<div><dt>${e(key)}</dt><dd>${e(value||'No consignado')}</dd></div>`).join('')}</dl>`;
 function setError(message){$('load-error').hidden=!message;$('load-error').querySelector('p').textContent=message;$('results-count').textContent=message?'El archivo no pudo abrirse.':'Leyendo la legislatura…';}
-async function json(url){const response=await fetch(url);if(!response.ok)throw new Error('No se pudo cargar la nómina. Comprueba tu conexión e inténtalo de nuevo.');return response.json();}
+async function json(url){const response=await fetch(assetUrl(url));if(!response.ok)throw new Error('No se pudo cargar la nómina. Comprueba tu conexión e inténtalo de nuevo.');return response.json();}
 function options(id,items,current,all){const field=$(id);field.innerHTML=`<option value="">${e(all)}</option>${items.map(item=>`<option value="${e(item.value??item)}">${e(item.label??item)}</option>`).join('')}`;field.value=current;if(field.value!==current)field.value='';return field.value;}
 function syncURL(){const q=new URLSearchParams();q.set('anio',state.year);if(termId!==periodForYear(state.manifest,state.year)?.id)q.set('periodo',termId);for(const [field,param] of [['chamber','camara'],['department','departamento'],['party','bancada'],['query','buscar'],['condition','condicion']]){const v=state.filters[field];if(v||field==='condition')q.set(param,v);}if(state.selected)q.set('persona',state.selected);history.replaceState(null,'',`${location.pathname}?${q}`);document.dispatchEvent(new Event('atlas-year'));}
 async function loadYear(year,preferred=termId){
@@ -65,7 +68,7 @@ function render(){
  const count=[state.filters.chamber,state.filters.department,state.filters.party,state.filters.query,state.filters.condition!=='Titular'].filter(Boolean).length;
  $('results-count').textContent=`${count} ${count===1?'filtro aplicado':'filtros aplicados'}`;
  const chamberKey=`${g.id}|${state.year}|${state.filters.chamber}${state.filters.condition==='Suplente'?'|suplentes':''}`;
- if(chamberKey!==renderedChambersKey){$('chambers').innerHTML=chamberMarkup(state.data,state.filters,state.selected,state.year);renderedChambersKey=chamberKey;}
+ if(chamberKey!==renderedChambersKey){$('chambers').innerHTML=chamberMarkup(state.data,state.filters,state.selected,state.year,BASE);renderedChambersKey=chamberKey;}
  else{
   for(const button of $('chambers').querySelectorAll('.atlas-seat')){const muted=!ids.has(button.dataset.person);if(button.disabled!==muted){
     button.classList.toggle('is-muted',muted);button.disabled=muted;button.tabIndex=muted?-1:0;
@@ -146,7 +149,7 @@ async function init(){
  $('year').disabled=true;
  document.querySelector('.chambers-area').inert=true;
  try{
-  state.manifest=await json('./data/manifest.json');
+  state.manifest=await json('data/manifest.json');
   loadBoards(json).then(()=>{
    if(state.data&&!$('chambers').hasAttribute('aria-busy'))showChamber(currentPeople());
   });
