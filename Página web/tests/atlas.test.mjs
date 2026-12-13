@@ -153,3 +153,24 @@ test('los hitos corregidos conservan fecha y fuente del acto preciso',async()=>{
  assert.equal(get('suceso-291').fecha,'2026-11-25');
  assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
 });
+test('las censuras a ministros están completas y habilitadas en /eventos/',async()=>{
+ const rows=await load('data/sucesos.json');
+ const censuras=rows.filter(r=>r.tipo==='censura');
+ assert.equal(censuras.length,9);
+ for(const r of censuras){
+  assert.ok(periodForRecord(r),`Censura sin legislatura asignada: ${r.id}`);
+  assert.ok(eventYears(r).length>=1,`Censura sin año: ${r.id}`);
+ }
+ const pageSource=await readFile(new URL('../src/pages/eventos.astro',import.meta.url),'utf8');
+ assert.doesNotMatch(pageSource,/!==\s*['"]censura['"]/);
+});
+test('ninguna nómina pública contiene dígitos de CI y control_calidad omite rutas locales',async()=>{
+ for(const {gestion:g,personas:people} of periods){
+  for(const p of people){
+   assert.doesNotMatch(String(p.ci||''),/\d/,`Posible CI sin sanear en ${g.id} (${p.id})`);
+  }
+ }
+ const quality=await load('data/control_calidad.json');
+ assert.doesNotMatch(String(quality.origen||''),/([A-Za-z]:\\|\/mnt\/|Exsecutor)/i);
+});
+

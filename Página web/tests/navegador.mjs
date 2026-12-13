@@ -133,9 +133,10 @@ try{
  const asamblea=page.url();
  await page.getByRole('link',{name:'Eventos',exact:true}).click();
  await page.selectOption('#events-year','2026');
- assert.equal(await page.locator('.events-list li[data-type="censura"]').count(),0);
+ assert.equal(await page.locator('.events-list li[data-type="censura"]').count(),9);
+ assert.equal(await page.locator('.events-list li[data-type="censura"]:visible').count(),1);
  await page.selectOption('#events-year','1983');
- assert.equal(await page.locator('.events-list li:visible').count(),inPeriod(globalEvents,'bo-eleccion-1980',1983).length);
+ assert.equal(await page.locator('.events-list li:visible').count(),inPeriod(events,'bo-eleccion-1980',1983).length);
  assert.ok(await page.getByText('Balance de 1983',{exact:true}).count());
  await page.selectOption('#events-year','1989');
  assert.equal(await page.locator('[data-id="suceso-043"]').innerText().then(s=>s.includes('1989')),true);
