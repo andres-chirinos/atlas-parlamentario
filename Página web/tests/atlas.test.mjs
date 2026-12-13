@@ -176,3 +176,122 @@ test('ninguna nómina pública contiene dígitos de CI y control_calidad omite r
  assert.doesNotMatch(String(quality.origen||''),/([A-Za-z]:\\|\/mnt\/|Exsecutor)/i);
 });
 
+async function walkFiles(dir){
+ const {readdir}=await import('node:fs/promises');
+ const entries=await readdir(dir,{withFileTypes:true});
+ const files=[];
+ for(const entry of entries){
+  const full=new URL(entry.isDirectory()?`${entry.name}/`:entry.name,dir);
+  if(entry.isDirectory())files.push(...await walkFiles(full));
+  else files.push(full);
+ }
+ return files;
+}
+
+test('cero descargas JSON ni enlaces directos .json en src/ y dist/',async()=>{
+ const {stat}=await import('node:fs/promises');
+ const srcDir=new URL('../src/',import.meta.url);
+ const srcFiles=await walkFiles(srcDir);
+ const htmlSrc=srcFiles.filter(f=>/\.(astro|html|js|mjs|ts)$/.test(f.pathname));
+ let foundModal=false,foundTrigger=false;
+ for(const file of htmlSrc){
+  const content=await readFile(file,'utf8');
+  assert.doesNotMatch(content,/<a\b[^>]*\bdownload\b[^>]*\.json|<a\b[^>]*\.json[^>]*\bdownload\b/i,`Enlace de descarga JSON encontrado en ${file.pathname}`);
+  assert.doesNotMatch(content,/download\s*=\s*["'][^"']*\.json["']/i,`Atributo download .json en ${file.pathname}`);
+  assert.doesNotMatch(content,/href\s*=\s*(?:["'][^"']*\.json["']|\{[^}]*\.json[^}]*\})/i,`Enlace directo .json en ${file.pathname}`);
+  assert.doesNotMatch(content,/new\s+Blob\s*\([\s\S]{0,160}application\/json/i,`Descarga Blob JSON en ${file.pathname}`);
+  assert.doesNotMatch(content,/id=["']download-person["']/i,`Botón obsoleto #download-person en ${file.pathname}`);
+  if(content.includes('id="person-modal"'))foundModal=true;
+  if(content.includes('id="view-person-detail"'))foundTrigger=true;
+ }
+ assert.ok(foundModal,'Falta el diálogo modal #person-modal');
+ assert.ok(foundTrigger,'Falta el botón #view-person-detail');
+
+ const distDir=new URL('../dist/',import.meta.url);
+ const distExists=await stat(distDir).then(()=>true).catch(()=>false);
+ if(distExists){
+  const routes=['index.html','eventos/index.html','sistema-electoral/index.html','legislacion/index.html','calidad/index.html','fuentes/index.html','sugerencias/index.html'];
+  const titles=new Set();
+  const descriptions=new Set();
+  for(const route of routes){
+   const html=await readFile(new URL(route,distDir),'utf8');
+   assert.doesNotMatch(html,/<a\b[^>]*\bdownload\b/i,`Enlace download encontrado en dist/${route}`);
+   assert.doesNotMatch(html,/href=["'][^"']*\.json(?:\?[^"']*)?["']/i,`Enlace directo .json encontrado en dist/${route}`);
+   const h1Matches=html.match(/<h1\b/gi)||[];
+   assert.equal(h1Matches.length,1,`Se esperaba exactamente un <h1> en dist/${route}`);
+   assert.match(html,/class="skip-link"/,`Falta .skip-link en dist/${route}`);
+   const titleMatch=html.match(/<title>([^<]+)<\/title>/i);
+   assert.ok(titleMatch&&titleMatch[1].trim(),`Falta <title> en dist/${route}`);
+   titles.add(titleMatch[1].trim());
+   const descMatch=html.match(/<meta\s+name="description"\s+content="([^"]+)"/i);
+   assert.ok(descMatch&&descMatch[1].trim(),`Falta meta description en dist/${route}`);
+   descriptions.add(descMatch[1].trim());
+  }
+  assert.equal(titles.size,routes.length,'Cada ruta debe tener un <title> único');
+  assert.equal(descriptions.size,routes.length,'Cada ruta debe tener una meta description única');
+ }
+});
+
+test('conjuntos de calidad, recintos y catálogo legislativo tienen esquemas válidos',async()=>{
+ const quality=await load('data/control_calidad.json');
+ assert.equal(quality.gestiones.length,11);
+ assert.equal(quality.enriquecimientos_portal,310);
+ assert.equal(Object.keys(quality.hashes_sha256).length,15);
+ for(const hash of Object.values(quality.hashes_sha256))assert.match(hash,/^[a-f0-9]{64}$/);
+ assert.ok(quality.snapshot_portal?.snapshot_utc);
+
+ const originCoverage=await load('data/control_calidad_origen.json');
+ assert.equal(originCoverage.length,22);
+ for(const row of originCoverage){
+  assert.ok(row.legislatura&&row.camara);
+  assert.equal(row.titulares_registros,row.titulares_esperados);
+  assert.equal(row.control_titulares,'OK');
+ }
+
+ const originIssues=await load('data/incidencias_origen.json');
+ assert.equal(originIssues.length,13);
+ for(const issue of originIssues){
+  assert.ok(issue.registro_id&&issue.legislatura&&issue.estado_registro);
+  assert.ok(safeURL(issue.fuente_url),`URL inválida en incidencia ${issue.registro_id}`);
+ }
+
+ const venues=await load('data/recintos.json');
+ assert.ok(venues.criterio&&venues.metodo&&venues.alcance);
+ assert.equal(venues.variantes.length,3);
+ assert.ok(safeURL(venues.referencia_visual)&&safeURL(venues.referencia_senado27));
+ assert.ok(venues.fuentes_traslado.length>=2&&venues.fuentes_traslado.every(u=>safeURL(u)));
+
+ const leyes=await load('data/leyes.json');
+ assert.equal(leyes.length,1100);
+ for(const law of leyes){
+  assert.ok(validDate(law.fecha)&&/^\d+$/.test(law.numero)&&law.titulo.trim()&&safeURL(law.url));
+ }
+
+ const proyectos=await load('data/proyectos_ley.json');
+ assert.equal(proyectos.length,200);
+ assert.equal(new Set(proyectos.map(r=>r.numero)).size,proyectos.length);
+ for(const bill of proyectos){
+  assert.equal(bill.clase,'proyecto');
+  assert.match(bill.numero,/^(CD|CS) \d+\/\d{4}–\d{4}$/);
+  assert.match(bill.periodo,/^\d{4}–\d{4}$/);
+  assert.ok(validDate(bill.fecha)&&bill.titulo.trim()&&safeURL(bill.url));
+  assert.doesNotMatch(bill.titulo,/\bC\.?I\.?\s*[:#]?\s*\d{5,}/i);
+ }
+
+ const directivas=await load('data/directivas.json');
+ assert.equal(directivas.length,114);
+ for(const board of directivas){
+  assert.ok(['Diputados','Senadores'].includes(board.camara));
+  assert.ok(board.periodo&&board.titulo.trim()&&validDate(board.fecha)&&safeURL(board.url));
+  if(board.integrantes)assert.ok(Array.isArray(board.integrantes)&&board.integrantes.length>0);
+ }
+
+ const comisiones=await load('data/comisiones.json');
+ assert.equal(comisiones.length,335);
+ for(const row of comisiones){
+  assert.ok(['Diputados','Senadores'].includes(row.camara));
+  assert.ok(Number.isInteger(row.anio)&&row.comision.trim()&&row.nombre.trim()&&safeURL(row.url));
+ }
+});
+
+
