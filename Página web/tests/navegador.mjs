@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {writeFile,mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
+import {periodForRecord,yearsForPeriod} from '../src/lib/cronologia.js';
 const require=createRequire(import.meta.url);
 const SITE_URL=process.argv[2]||'http://localhost:4173/';
 const SITE_ORIGIN=new URL(SITE_URL).origin;
@@ -12,23 +13,134 @@ const out=fileURLToPath(new URL('../verificacion/',import.meta.url));await mkdir
 const browser=await chromium.launch({headless:true,executablePath:process.env.ATLAS_CHROME||'C:/Users/Exsec/AppData/Local/ms-playwright/chromium-1223/chrome-win64/chrome.exe'});
 const page=await browser.newPage({viewport:{width:1440,height:1000}});
 const errors=[];page.on('pageerror',err=>errors.push(err.message));const failed=[];page.on('response',r=>{if(new URL(r.url()).origin===SITE_ORIGIN&&r.status()>=400)failed.push({url:r.url(),status:r.status()});});
+const inYear=(r,year)=>Number(r.fecha.slice(0,4))<=year&&Number((r.fecha_fin||r.fecha).slice(0,4))>=year;
+const select=async(id,value)=>{if(['#year','#department','#party','#chamber','#condition'].includes(id))await page.locator('.filter-disclosure').evaluate(el=>el.open=true);return page.selectOption(id,value);};
 const responsive=[];let initialPerformance;const checks=[];const check=(name)=>{checks.push(name);console.log('OK',name);};
 try{
  const response=await page.goto(SITE_URL,{waitUntil:'networkidle'});assert.equal(response.status(),200);
  await page.waitForFunction(()=>performance.getEntriesByName('atlas-ready').length>0);
+ assert.equal(await page.locator('.filter-disclosure').evaluate(el=>el.open),false);
+ assert.equal(await page.innerText('#results-count'),'0 filtros aplicados');
+ await page.locator('.filter-disclosure').evaluate(el=>el.open=true);
  for(const resource of await page.locator('link[rel="stylesheet"],link[rel="icon"],script[src]').evaluateAll(els=>els.map(el=>el.href||el.src))){assert.ok(resource.startsWith(SITE_URL),`Recurso fuera de la ruta del sitio: ${resource}`);assert.equal((await page.request.get(resource)).status(),200);}
  check('Estilos, scripts e icono cargan dentro de la ruta de publicación');
  initialPerformance=await page.evaluate(()=>({readyMs:performance.getEntriesByName('atlas-ready')[0].startTime,resources:performance.getEntriesByType('resource').filter(r=>r.name.startsWith(location.origin)).map(r=>({url:new URL(r.name).pathname,bytes:r.decodedBodySize,durationMs:r.duration}))}));
  assert.ok(initialPerformance.resources.every(r=>!r.url.includes('/data/fichas/')));check('La apertura inicial no descarga la actividad de las fichas');
  assert.equal(await page.locator('#directory-layout').evaluate(el=>el.open),false);assert.equal(await page.locator('#profile-layout').evaluate(el=>el.open),false);check('Directorio y ficha comienzan plegados y se despliegan por separado');
  const chambers=await page.locator('.atlas-chamber').evaluateAll(els=>els.map(el=>{const r=el.getBoundingClientRect();return {left:r.left,top:r.top,bottom:r.bottom};}));assert.ok(chambers[1].top>=chambers[0].bottom);assert.equal(chambers[0].left,chambers[1].left);check('Los hemiciclos mantienen una sola columna, uno debajo del otro');
+ assert.equal(await page.locator('.chamber-caption').first().innerText(),'Cámara de Diputados\n130 escaños');
+ assert.equal(await page.locator('.module-heading,.map-summary').count(),0);
  await page.locator('.atlas-seat').first().waitFor();assert.equal(await page.locator('.atlas-seat').count(),166);
  assert.equal(await page.locator('.atlas-hero').count(),0);assert.equal(await page.locator('#period-heading,#annual-note,#period-nav').count(),0);assert.equal(await page.getByText('La Asamblea,',{exact:true}).count(),0);assert.equal(await page.getByText('Un año, una Asamblea',{exact:true}).count(),0);assert.equal(await page.getByText('01 / EXPLORAR',{exact:true}).count(),0);check('Inicio directo en filtros; portada retirada; 166 escaños de 2025');
- assert.equal(await page.locator('[data-timeline]').count(),1);
- assert.equal(await page.locator('#timeline-title').textContent(),'Sucesos políticos e hitos');
- await page.locator('#change-timeline').click();assert.equal(await page.locator('#change-timeline').getAttribute('aria-expanded'),'true');
- await page.locator('[data-timeline="politica"]').click();assert.ok((await page.locator('#timeline-empty').textContent()).includes('Sin sucesos configurados'));assert.equal(await page.locator('#change-timeline').getAttribute('aria-expanded'),'false');
- check('Línea de sucesos políticos e hitos vacía; selector preparado sin otras líneas inventadas');
+ const tick=(id,year)=>page.locator('[data-track="'+id+'"] [data-year="'+year+'"]');
+ await page.waitForFunction(()=>document.getElementById('term').textContent==='2025–2030');
+ assert.equal(await page.locator('#history-term,#history-coverage,#history .keys').count(),0);
+ assert.deepEqual(await page.locator('.ticks span').allTextContents(),['2025','2026']);
+ const events=await (await page.request.get(SITE_URL+'data/sucesos.json')).json();
+ const laws=await (await page.request.get(SITE_URL+'data/leyes.json')).json();
+ const projects=await (await page.request.get(SITE_URL+'data/proyectos_ley.json')).json();
+ const globalEvents=events.filter(r=>r.tipo!=='censura');
+ const legislative=[...laws,...projects,...events.filter(r=>r.tipo==='censura')];
+ const inPeriod=(rows,id,year)=>rows.filter(r=>periodForRecord(r)===id&&inYear(r,year));
+ assert.equal(await tick('sucesos',2025).count(),inPeriod(globalEvents,'bo-eleccion-2025',2025).length);
+ await tick('sucesos',2026).first().hover();await page.waitForSelector('#history-tooltip');
+ assert.match(await page.innerText('#history-tooltip'),/2026/);
+ await page.keyboard.press('Escape');await page.waitForSelector('#history-tooltip',{state:'hidden'});
+ assert.equal(await tick('leyes',2026).count(),inPeriod(legislative,'bo-eleccion-2025',2026).length);
+ assert.ok(await page.evaluate(()=>document.querySelector('.atlas-filters').getBoundingClientRect().bottom<=document.querySelector('#profile-layout').getBoundingClientRect().top));
+ await tick('sucesos',2026).first().focus();await page.keyboard.press('ArrowLeft');await page.keyboard.press('Enter');
+ await page.waitForSelector('#chambers[data-year="2025"]');
+ assert.equal(await page.isVisible('#history-detail'),false);await page.click('#expand-years');
+ assert.match(await page.locator('#history-detail a').first().getAttribute('href'),/^https:\/\//);
+ assert.equal(await tick('sucesos',2025).and(page.getByRole('button',{name:/Rodrigo Paz gana la segunda vuelta/})).count(),0);
+ await select('#year','2025:bo-eleccion-2020');
+ await tick('sucesos',2025).and(page.getByRole('button',{name:/Rodrigo Paz gana la segunda vuelta/})).click();
+ assert.equal(await page.isVisible('#history-detail'),false);await page.click('#expand-years');
+ assert.match(await page.innerText('#history-detail .highlight'),/Rodrigo Paz/);
+ const lawMarks=await page.locator('[data-track="leyes"] i').count();
+ await page.click('#factor-toggle');
+ for(const input of await page.locator('#factor-options input').all())await input.uncheck();
+ assert.match(await page.innerText('#history-detail'),/Sin coincidencias/);
+ assert.equal(await page.locator('[data-track="leyes"] i').count(),lawMarks);
+ await page.click('#all-factors');await page.keyboard.press('Escape');
+ assert.equal(await page.isVisible('#factor-options'),false);
+ await page.locator('.filter-disclosure').evaluate(el=>el.open=true);
+ await select('#year','1982');
+ assert.equal(await tick('leyes',1983).locator('i:not(.censura)').count(),0);
+ assert.equal(await page.locator('.track button:empty').count(),0);
+ await select('#year','2004');
+ await tick('leyes',2005).click();await page.waitForSelector('#chambers[data-year="2005"]');
+ await page.click('#expand-years');
+ assert.match(await page.innerText('#history-detail'),/Ley 3058/);
+ await select('#year','2025');
+ await tick('sucesos',2026).first().click();await page.waitForSelector('#chambers[data-year="2026"]');
+ assert.equal(await page.isVisible('#history-detail'),false);
+ const project=page.locator('[data-track="leyes"] button[aria-label*="Proyecto CD"]').first();
+ await project.click();await page.click('#expand-years');
+ assert.match(await page.locator('#history-detail .highlight').innerText(),/Proyecto CD/);
+ assert.match(await page.locator('#history-detail .highlight a').getAttribute('href'),/^https:\/\/diputados\.gob\.bo\/leyes\//);
+ await page.click('#expand-years');
+ await page.click('#factor-toggle');
+ const censures=page.locator('[data-track="leyes"] .censura');
+ assert.ok(await censures.count()>0);
+ assert.equal(await censures.first().evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(130, 203, 208)');
+ assert.equal(await page.locator('[data-track="sucesos"] .censura').count(),0);
+ await page.click('#all-factors');await page.keyboard.press('Escape');
+ check('Dos líneas, teclado, fuentes y filtro independiente de la nómina y de las leyes');
+ assert.equal(await page.locator('.brand-seal,.track-heading,#contexto,#fuentes,#contacto').count(),0);
+ assert.ok(await page.evaluate(()=>{
+  const history=document.querySelector('#history');
+  const widths=[...document.querySelectorAll('.track button i')].map(mark=>mark.getBoundingClientRect());
+  const compact=[...document.querySelectorAll('.track .sequence')].every(group=>{
+   const marks=[...group.querySelectorAll('i')].map(mark=>mark.getBoundingClientRect());
+   return marks.every((mark,index)=>index===0||Math.abs(mark.left-marks[index-1].right-2)<0.5);
+  });
+  return getComputedStyle(history).backgroundColor==='rgba(0, 0, 0, 0)' &&
+   history.getBoundingClientRect().height<105 &&
+   widths.every(mark=>mark.width>0&&mark.height===18)&&compact;
+ }));
+ const asamblea=page.url();
+ await page.getByRole('link',{name:'Eventos',exact:true}).click();
+ await page.selectOption('#events-year','2026');
+ assert.equal(await page.locator('.events-list li[data-type="censura"]').count(),0);
+ await page.selectOption('#events-year','1983');
+ assert.equal(await page.locator('.events-list li:visible').count(),inPeriod(globalEvents,'bo-eleccion-1980',1983).length);
+ assert.ok(await page.getByText('Balance de 1983',{exact:true}).count());
+ await page.selectOption('#events-year','1989');
+ assert.equal(await page.locator('[data-id="suceso-043"]').innerText().then(s=>s.includes('1989')),true);
+ await page.selectOption('#events-type','politico');
+ assert.ok(await page.locator('.events-list li:visible').evaluateAll(els=>els.every(el=>el.dataset.type==='politico')));
+ for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+ await page.setViewportSize({width:1440,height:1000});
+ await page.goto(asamblea);
+ check('Eventos filtra por año y categoría, conserva intervalos y balances, y responde desde 320 px');
+ await page.getByRole('link',{name:'Sistema electoral',exact:true}).click();
+ assert.ok(page.url().includes('/sistema-electoral/?anio=2026'));
+ await page.locator('#electoral-context table').first().waitFor();
+ await select('#electoral-year','1999');
+ await page.getByRole('heading',{name:'1997–2002',exact:true}).waitFor();
+ assert.ok(await page.locator('#electoral-context table').count()>=2);
+ await page.getByRole('link',{name:'Fuentes y datos',exact:true}).click();
+ assert.ok(page.url().includes('/fuentes/?anio=1999'));
+ assert.equal((await page.request.get(await page.locator('#fuentes a[download]').first().evaluate(a=>a.href))).status(),200);
+ await page.getByRole('link',{name:'Sugerencias',exact:true}).click();
+ assert.ok(page.url().includes('/sugerencias/?anio=1999'));
+ check('Páginas independientes, año compartido y marcas agrupadas en la cronología');
+ assert.equal(await page.getAttribute('#suggestions','action'),'mailto:davidduranibanez@gmail.com');
+ await page.fill('#comment','   ');await page.click('#suggestions button');
+ assert.ok(await page.locator('#comment').evaluate(el=>!el.checkValidity()));
+ // Sustituimos el destino por un fragmento local para inspeccionar el borrador sin abrir el correo.
+ const form=page.locator('#suggestions'),address=await form.getAttribute('action');
+ await form.evaluate(el=>el.action='#borrador');
+ await page.fill('#comment','Dato & corrección + fuente');
+ await page.click('#suggestions button');
+ const draft=new URLSearchParams(new URL(page.url()).hash.split('?')[1]);
+ assert.match(draft.get('subject'),/1999/);assert.equal(draft.get('body'),'Dato & corrección + fuente');
+ await form.evaluate((el,a)=>{el.action=a;history.replaceState(null,'',location.pathname+location.search);},address);
+ await page.fill('#comment','');await page.evaluate(()=>{document.activeElement.blur();window.scrollTo({top:0,behavior:'instant'});});
+ check('Correo público y rechazo de sugerencias vacías sin enviar mensajes');
+ await page.goto(asamblea);
+ await page.waitForFunction(()=>performance.getEntriesByName('atlas-ready').length>0);
  assert.ok(await page.locator('.results-line').evaluate(el=>el.getBoundingClientRect().height<45));check('Contador y limpieza integrados en una barra compacta');
  await page.screenshot({path:out+'/atlas_escritorio.png',fullPage:false});
  await page.locator('.atlas-seat:not(.has-issue)').first().click();await page.locator('#selected-name').waitFor();assert.ok((await page.locator('#selected-name').textContent()).length>2);await page.waitForFunction(()=>!document.querySelector('#person-panel').textContent.includes('Cargando información adicional'));assert.equal(await page.locator('#profile-layout').evaluate(el=>el.open),true);
@@ -36,24 +148,35 @@ try{
  const downloadPromise=page.waitForEvent('download');await page.locator('#download-person').click();const download=await downloadPromise;assert.ok(download.suggestedFilename().endsWith('.json'));const downloadPath=await download.path();const {readFile}=await import('node:fs/promises');const record=JSON.parse(await readFile(downloadPath,'utf8'));assert.ok(record.registro_id);if(record.portal_archivo)assert.ok(record.portal.snapshot_utc);check('Descarga completa incluye los datos adicionales cuando existen');
  await page.locator('#profile-layout>summary').click();assert.equal(await page.locator('#person-panel').isVisible(),false);await page.locator('#profile-layout>summary').click();assert.equal(await page.locator('#person-panel').isVisible(),true);await page.locator('#directory-layout>summary').click();assert.equal(await page.locator('#roster').isVisible(),true);await page.locator('#directory-layout>summary').click();assert.equal(await page.locator('#roster').isVisible(),false);await page.locator('#directory-layout>summary').click();check('Los sectores completos de directorio y ficha se pliegan y despliegan');
  await page.locator('.roster-group>summary').first().click();assert.ok(await page.locator('.roster-row').first().isVisible());check('Las bancadas se despliegan individualmente');
- await page.locator('#department').selectOption('La Paz');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),33);check('Filtro combinado por departamento');
- await page.locator('#clear').click();await page.locator('#party').selectOption('PDC');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),63);check('Filtro por bancada conserva el conteo de la base, separado del reparto oficial');
- await page.locator('#chamber').selectOption('Senadores');assert.equal(await page.locator('.atlas-chamber').count(),1);assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),16);check('Cámara y bancada combinadas');
- await page.locator('#condition').selectOption('Suplente');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),0);assert.ok(await page.locator('.roster-row').count()>0);check('Suplentes en el directorio sin duplicar curules');
+ await select('#department','La Paz');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),33);check('Filtro combinado por departamento');
+ await page.locator('#clear').click();await select('#party','PDC');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),63);check('Filtro por bancada conserva el conteo de la base, separado del reparto oficial');
+ await select('#chamber','Senadores');assert.equal(await page.locator('.atlas-chamber').count(),1);assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),16);check('Cámara y bancada combinadas');
+ await select('#condition','Suplente');assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),0);assert.ok(await page.locator('.roster-row').count()>0);check('Suplentes en el directorio sin duplicar curules');
  await page.locator('#clear').click();await page.locator('#search').fill('zzzz_sin_resultados');assert.equal(await page.locator('.roster-row').count(),0);assert.ok(await page.locator('.no-results').isVisible());check('Búsqueda sin resultados');
- await page.locator('#clear').click();await page.locator('#year').selectOption('1982');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='1982');assert.equal(await page.locator('.atlas-seat').count(),157);assert.ok(await page.locator('.has-issue').count()>0);check('Congreso restituido en 1982; 157 escaños e incidencias conservadas');
+ await page.locator('#clear').click();await select('#year','1982');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='1982');assert.equal(await page.locator('.atlas-seat').count(),157);assert.ok(await page.locator('.has-issue').count()>0);check('Congreso restituido en 1982; 157 escaños e incidencias conservadas');
  await page.locator('#search').fill('torrez');assert.ok(await page.locator('.roster-row').count()>0);check('Búsqueda histórica sin tildes');await page.locator('#clear').click();
+ const manifest=await (await page.request.get(SITE_URL+'data/manifest.json')).json();
  for(let year=1982;year<=2026;year++){
-  await page.locator('#year').selectOption(String(year));await page.waitForFunction(year=>document.querySelector('#chambers').dataset.year===String(year),year);await page.waitForFunction(()=>!document.querySelector('#chambers').hasAttribute('aria-busy'));
-  assert.equal(await page.locator('.atlas-seat').count(),year<=2009?157:166);assert.equal(await page.locator('.atlas-chamber').first().getAttribute('data-venue'),year<2021?'antiguo':'actual');assert.ok((await page.locator('#chambers img').last().getAttribute('src')).includes(year<2021?`antiguo-${year<=2009?27:36}`:'plano-senadores.svg'));if(year===2021)assert.equal(await page.locator('.venue-transition').count(),2);assert.ok(await page.locator('#electoral-context table').count()>=2);
+  await select('#year',String(year));await page.waitForFunction(year=>document.querySelector('#chambers').dataset.year===String(year),year);await page.waitForFunction(()=>!document.querySelector('#chambers').hasAttribute('aria-busy'));
+  const ref=manifest.anios.find(a=>a.anio===year).gestion_referencia_id;
+  assert.deepEqual(await page.locator('.ticks span').allTextContents(),yearsForPeriod(manifest,ref).filter(y=>inPeriod(events,ref,y).length||inPeriod(legislative,ref,y).length).map(String));
+  assert.equal(await tick('sucesos',year).count(),inPeriod(globalEvents,ref,year).length);
+  assert.equal(await page.innerText('#term'),manifest.gestiones.find(g=>g.id===ref).periodo.etiqueta);
+  assert.equal(await page.locator('.atlas-seat').count(),year<=2009?157:166);assert.equal(await page.locator('.atlas-chamber').first().getAttribute('data-venue'),year<2021?'antiguo':'actual');assert.ok((await page.locator('#chambers img').last().getAttribute('src')).includes(year<2021?`antiguo-${year<=2009?27:36}`:'plano-senadores.svg'));if(year===2021)assert.equal(await page.locator('.venue-transition').count(),2)
+
  }
  check('Los 45 años cargan hemiciclos, normativa y distribución territorial; plantillas históricas y traslado de 2021 correctos');
- for(const year of [1982,2015,2020,2021]){await page.locator('#year').selectOption(String(year));await page.waitForFunction(y=>document.querySelector('#chambers').dataset.year===String(y),year);await page.screenshot({path:out+`/recinto_${year}.png`,fullPage:false});}
- for(const year of [1982,2015]){for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});await page.locator('#year').selectOption(String(year));await page.waitForFunction(y=>document.querySelector('#chambers').dataset.year===String(y),year);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.locator('.atlas-seat:not(.has-issue)').first().click();assert.ok(await page.locator('#selected-name').isVisible());}}
+ for(const year of [1982,2015,2020,2021]){await select('#year',String(year));await page.waitForFunction(y=>document.querySelector('#chambers').dataset.year===String(y),year);await page.screenshot({path:out+`/recinto_${year}.png`,fullPage:false});}
+ for(const year of [1982,2015]){for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});await select('#year',String(year));await page.waitForFunction(y=>document.querySelector('#chambers').dataset.year===String(y),year);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.locator('.atlas-seat:not(.has-issue)').first().click();assert.ok(await page.locator('#selected-name').isVisible());}}
  check('Plantillas antiguas de ambas cámaras responden y permiten seleccionar representantes a 320, 390, 768 y 1440 px');
- await page.setViewportSize({width:1440,height:1000});await page.locator('#year').selectOption('2026');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='2026');
+ await page.setViewportSize({width:1440,height:1000});await select('#year','2026');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='2026');
  await page.locator('#theme-toggle').click();assert.ok(await page.locator('html').evaluate(el=>el.classList.contains('dark')));await page.reload({waitUntil:'networkidle'});assert.ok(await page.locator('html').evaluate(el=>el.classList.contains('dark')));await page.locator('#theme-toggle').click();check('Tema oscuro persiste y vuelve al claro');
- await page.setViewportSize({width:390,height:844});await page.screenshot({path:out+'/atlas_movil.png',fullPage:false});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.setViewportSize({width:390,height:844});await page.waitForFunction(()=>{
+  const scroller=document.querySelector('#years-scroll').getBoundingClientRect();
+  const selected=document.querySelector('.track [aria-pressed="true"]').getBoundingClientRect();
+  return selected.left>=scroller.left-1&&selected.right<=scroller.right+1;
+ });
+ await page.screenshot({path:out+'/atlas_movil.png',fullPage:false});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await page.locator('#directory-layout').evaluate(el=>el.open=true);await page.locator('.roster-group').first().evaluate(el=>el.open=true);await page.locator('.roster-row').first().scrollIntoViewIfNeeded();await page.locator('.roster-row').first().click();assert.ok(await page.locator('#person-panel').isVisible());assert.ok(await page.locator('#selected-name').isVisible());assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:out+'/ficha_movil.png',fullPage:false});check('Móvil sin desbordamiento y selección abre la ficha');
  await page.locator('#person-panel').evaluate(el=>el.scrollIntoView({behavior:'instant',block:'start'}));await page.screenshot({path:out+'/ficha_movil.png',fullPage:false});
  await page.locator('#close-person').click();assert.equal(await page.locator('#person-panel').isVisible(),false);check('Cierre de ficha móvil');
@@ -61,28 +184,28 @@ try{
   await page.setViewportSize({width,height});await page.locator('.atlas-seat:not(.has-issue)').first().click();await page.waitForFunction(()=>!document.querySelector('#person-panel').textContent.includes('Cargando información adicional'));
   await page.locator('#person-panel').evaluate(el=>el.scrollIntoView({behavior:'instant',block:'start'}));
   const sizes=await page.evaluate(()=>({scrollWidth:document.documentElement.scrollWidth,viewport:innerWidth,headerHeight:document.querySelector('.atlas-header').getBoundingClientRect().height,panelHeight:document.querySelector('#person-panel').getBoundingClientRect().height,panelWidth:document.querySelector('#person-panel').getBoundingClientRect().width}));
-  assert.ok(sizes.scrollWidth<=width,`Desbordamiento a ${width}: ${sizes.scrollWidth}`);assert.ok(sizes.headerHeight<=54,`Cabecera a ${width}: ${sizes.headerHeight}`);if(width>760){const positions=await page.evaluate(()=>({map:document.querySelector('#chambers').getBoundingClientRect().right,profile:document.querySelector('#person-panel').getBoundingClientRect().left}));assert.ok(positions.profile>positions.map);}
+  assert.ok(sizes.scrollWidth<=width,`Desbordamiento a ${width}: ${sizes.scrollWidth}`);assert.ok(sizes.headerHeight<=(width<=760?82:54),`Cabecera a ${width}: ${sizes.headerHeight}`);if(width>760){const positions=await page.evaluate(()=>({map:document.querySelector('#chambers').getBoundingClientRect().right,profile:document.querySelector('#person-panel').getBoundingClientRect().left}));assert.ok(positions.profile>positions.map);}
   assert.ok(sizes.panelHeight<=height,`Ficha a ${width}: ${sizes.panelHeight}`);responsive.push({width,height,...sizes});
   if([320,768,1920].includes(width))await page.screenshot({path:out+`/responsive_${width}.png`,fullPage:false});
  }
  check('16 tamaños entre 320 y 2560 px y orientación horizontal: sin desbordamiento; cabecera y ficha compactas');
  const noJS=await browser.newContext({javaScriptEnabled:false,viewport:{width:1440,height:900}});const staticPage=await noJS.newPage();await staticPage.goto(SITE_URL);assert.equal(await staticPage.locator('.atlas-seat').count(),166);assert.ok(await staticPage.locator('#title-Diputados').isVisible());await noJS.close();check('Astro entrega los 166 escaños en HTML antes de ejecutar JavaScript');
- await page.setViewportSize({width:1440,height:1000});await page.locator('#year').selectOption('2010');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='2010');await page.locator('.atlas-seat:not(.has-issue)').first().click();await page.getByText('Todos los campos de la nómina original',{exact:true}).click();assert.ok(await page.getByText('Omitida en esta copia pública',{exact:true}).isVisible());const safeDownload=page.waitForEvent('download');await page.locator('#download-person').click();const safeFile=await(await safeDownload).path();const {readFile:readPublic}=await import('node:fs/promises');const publicPerson=JSON.parse(await readPublic(safeFile,'utf8'));assert.equal(publicPerson.ci,'Omitida en esta copia pública');check('La ficha histórica y su descarga pública omiten la CI');
+ await page.setViewportSize({width:1440,height:1000});await select('#year','2010');await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='2010');await page.locator('.atlas-seat:not(.has-issue)').first().click();await page.getByText('Todos los campos de la nómina original',{exact:true}).click();assert.ok(await page.getByText('Omitida en esta copia pública',{exact:true}).isVisible());const safeDownload=page.waitForEvent('download');await page.locator('#download-person').click();const safeFile=await(await safeDownload).path();const {readFile:readPublic}=await import('node:fs/promises');const publicPerson=JSON.parse(await readPublic(safeFile,'utf8'));assert.equal(publicPerson.ci,'Omitida en esta copia pública');check('La ficha histórica y su descarga pública omiten la CI');
  const invalid=new URL(SITE_URL);
  invalid.search='?camara=erronea&condicion=erronea';
  await page.goto(invalid.href);
  await page.waitForFunction(()=>performance.getEntriesByName('atlas-ready').length);
  assert.equal(await page.locator('.atlas-seat:not(.is-muted)').count(),166);
- await page.selectOption('#condition','Suplente');
+ await page.locator('.filter-disclosure').evaluate(el=>el.open=true);await select('#condition','Suplente');
  assert.match(await page.locator('.seat-help').first().innerText(),/suplentes se consultan/);
  await page.click('#clear');
  assert.doesNotMatch(await page.locator('.seat-help').first().innerText(),/suplentes se consultan/);
  check('Enlaces con filtros inválidos y aviso de suplentes');
  await page.route('**/gestiones/**',route=>route.abort(),{times:1});
- await page.selectOption('#year','1982');
+ await select('#year','1982');
  await page.waitForSelector('#load-error');
  assert.equal(await page.isVisible('#chambers'),false);
- assert.equal(await page.isVisible('#contexto'),false);
+ assert.equal(await page.locator('#contexto').count(),0);
  await page.click('#retry');
  await page.waitForFunction(()=>document.querySelector('#chambers').dataset.year==='1982');
  assert.equal(await page.locator('.atlas-seat:visible').count(),157);

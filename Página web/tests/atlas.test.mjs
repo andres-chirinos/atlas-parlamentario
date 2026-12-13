@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {filterPeople,periodForYear,seatPositions,safeURL} from '../src/lib/model.js';
+import {eventDateLabel,eventYears,compareEvents,validDate,periodForRecord,yearsForPeriod} from '../src/lib/cronologia.js';
 import {venueForYear,planForVenue} from '../src/lib/recintos.js';
 import {partyInfo,partyKey} from '../src/lib/partidos.js';
 const load=async path=>JSON.parse(await readFile(new URL(`../public/${path}`,import.meta.url),'utf8'));
@@ -49,7 +50,55 @@ test('links de datos nunca ejecutan esquemas ajenos a HTTP',()=>{
  assert.equal(safeURL('javascript:alert(1)'),'');assert.equal(safeURL('file:///etc/passwd'),'');assert.equal(safeURL('https://web.oep.org.bo/'),'https://web.oep.org.bo/');
 });
 
-test('líneas de tiempo reservadas sin sucesos ni categorías futuras',async()=>{const config=await load('data/lineas_tiempo.json');assert.equal(config.lineas.length,1);assert.equal(config.lineas[0].titulo,'Sucesos políticos e hitos');assert.deepEqual(config.lineas[0].sucesos,[]);});
+test('cronologías con fuentes, fechas, categorías y leyes identificables',async()=>{
+ const {lineas}=await load('data/lineas_tiempo.json');
+ assert.deepEqual(lineas.map(l=>l.id),['sucesos','leyes']);
+ for(const {id,archivo,archivo_proyectos} of lineas){
+  const rows=await load(archivo),seen=new Set(),types=new Set(),annual=new Map();
+  assert.ok(rows.length);
+  for(const r of rows){
+   assert.match(r.fecha,/^\d{4}(-\d{2}(-\d{2})?)?$/);
+   assert.ok(validDate(r.fecha),r.fecha);
+   if(r.fecha_fin){assert.ok(validDate(r.fecha_fin));assert.ok(r.fecha_fin>=r.fecha);}
+   assert.ok(+r.fecha.slice(0,4)>=1982&&+r.fecha.slice(0,4)<=2026&&r.titulo.trim());
+   const key=r.fecha.slice(0,4)+'/'+(r.numero||r.titulo);
+   assert.ok(!seen.has(key),key);seen.add(key);
+   const url=new URL(r.url);assert.equal(url.protocol,'https:');
+   if(id==='leyes'){
+    assert.equal(r.fecha.length,10);assert.match(r.numero,/^\d+$/);
+    if(r.numero==='3942')assert.equal(url.href,'https://www.lexivox.org/norms/BO-L-3942.html');
+    else{
+     assert.equal(url.hostname,'www.gacetaoficialdebolivia.gob.bo');
+     assert.match(url.pathname,/^\/normas\/verGratis_gob\/\d+$/);
+    }
+   }else{
+    assert.ok(['hito','proceso','balance_anual'].includes(r.naturaleza));
+    assert.ok(r.id&&r.fuente_fecha);
+    if(r.naturaleza==='hito')assert.equal(r.fecha.length,{mes:7,dia:10}[r.precision],r.id);
+    if(r.naturaleza==='balance_anual'){assert.equal(r.fecha.length,4);assert.equal(r.precision,'anio');}
+    if(r.naturaleza==='proceso'){assert.ok(r.fecha_fin);assert.equal(r.precision,'intervalo');}
+    for(const year of eventYears(r))annual.set(year,(annual.get(year)||0)+1);
+    types.add(r.tipo);
+   }
+  }
+  if(id==='sucesos'){
+   assert.deepEqual([...types].sort(),['censura','economico','internacional','politico','social']);
+   for(let year=1982;year<=2026;year++)assert.ok(annual.get(year)>=5,`Cobertura insuficiente en ${year}`);
+  }
+  if(archivo_proyectos){
+   const projects=await load(archivo_proyectos);
+   assert.equal(new Set(projects.map(record=>record.numero)).size,projects.length);
+   for(const record of projects){
+    assert.equal(record.clase,'proyecto');
+    assert.match(record.numero,/^(CD|CS) \d+\/\d{4}–\d{4}$/);
+    assert.match(record.periodo,/^\d{4}–\d{4}$/);
+    assert.ok(record.numero.endsWith(record.periodo));
+    assert.ok(validDate(record.fecha));
+    assert.match(record.url,/^https:\/\/diputados\.gob\.bo\/leyes\/[^/]+\/$/);
+   }
+  }
+ }
+});
 
 test('recintos históricos preservan 130 diputados y Senado de 27 o 36, con cambio de sede en 2021',()=>{
  assert.equal(venueForYear(1982).id,'antiguo');assert.equal(venueForYear(2020).id,'antiguo');assert.equal(venueForYear(2021).transition,true);assert.equal(venueForYear(2021).id,'actual');assert.equal(venueForYear(2026).id,'actual');
@@ -74,4 +123,32 @@ test('las posiciones antiguas conservan los centros y las proporciones medidas d
  }
  const deputies=seatPositions('Diputados',130,'antiguo');assert.equal(new Set(deputies.map(p=>p.row)).size,8);
  const senate=seatPositions('Senadores',36,'antiguo');for(const wing of [0,1])for(const row of [0,1])assert.equal(senate.filter(p=>p.wing===wing&&p.row===row).length,9);
+});
+test('la cronología conserva duración, precisión y fechas sin cambios de zona horaria',()=>{
+ assert.equal(validDate('1988-02-30'),false);assert.equal(validDate('1988-13'),false);assert.equal(validDate('1988-02-29'),true);
+ assert.equal(eventDateLabel({fecha:'1983',naturaleza:'balance_anual'}),'Balance de 1983');
+ assert.equal(eventDateLabel({fecha:'1982',fecha_fin:'1983',naturaleza:'proceso'}),'1982 – 1983');
+ assert.deepEqual(eventYears({fecha:'1982',fecha_fin:'1985'}),[1982,1983,1984,1985]);
+ assert.match(eventDateLabel({fecha:'1986-02-25'}),/^25.*1986$/);
+ assert.ok(compareEvents({fecha:'1983',naturaleza:'balance_anual'},{fecha:'1983-12-25'})>0);
+});
+test('la cronología separa los eventos y proyectos de los períodos que comparten un año',()=>{
+ assert.equal(periodForRecord({fecha:'2025-10-19'}),'bo-eleccion-2020');
+ assert.equal(periodForRecord({fecha:'2025-11-04'}),'bo-eleccion-2025');
+ assert.equal(periodForRecord({fecha:'2025-11'}),undefined);
+ assert.equal(periodForRecord({fecha:'1982-09-23'}),undefined);
+ assert.equal(periodForRecord({clase:'proyecto',periodo:'2024–2025',fecha:'2024'}),'bo-eleccion-2020');
+ assert.ok(yearsForPeriod(manifest,'bo-eleccion-2020').includes(2025));
+ assert.ok(yearsForPeriod(manifest,'bo-eleccion-2025').includes(2025));
+});
+test('los hitos corregidos conservan fecha y fuente del acto preciso',async()=>{
+ const rows=await load('data/sucesos.json');
+ const get=id=>rows.find(r=>r.id===id);
+ assert.equal(get('suceso-043').fecha,'1989-08-15');
+ assert.match(get('suceso-043').fuente_fecha,/ESTATUTO-UCS/);
+ assert.equal(get('suceso-140').fecha,'2004-07-07');
+ assert.equal(get('suceso-263').fecha,'2023-10-04');
+ assert.equal(get('suceso-271').fecha,'2025-05-20');
+ assert.equal(get('suceso-291').fecha,'2026-11-25');
+ assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
 });

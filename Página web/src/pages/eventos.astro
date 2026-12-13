@@ -1,0 +1,67 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import manifest from '../../public/data/manifest.json';
+import events from '../../public/data/sucesos.json';
+import {eventDateLabel,eventYears,compareEvents,eventTypes,periodForRecord} from '../lib/cronologia.js';
+---
+<AtlasLayout>
+ <Header />
+ <main class="events-page">
+  <h1>Eventos</h1>
+  <div class="events-controls">
+   <label>Legislatura <select id="events-term">{manifest.gestiones.slice().reverse().map(g=><option value={g.id}>{g.periodo.etiqueta}</option>)}<option value="sin-asignar">Sin legislatura asignada</option></select></label>
+   <label>Año <select id="events-year">{manifest.anios.slice().reverse().map(row=><option value={row.anio}>{row.anio}</option>)}</select></label>
+   <label>Tipo <select id="events-type"><option value="">Todos</option>{Object.entries(eventTypes).filter(([key])=>key!=='censura').map(([key,type])=><option value={key}>{type.singular}</option>)}</select></label>
+  </div>
+  <p id="events-count" role="status"></p>
+  <ul class="events-list">
+   {events.filter(event=>event.tipo!=='censura').sort(compareEvents).map(event=><li data-id={event.id} data-years={eventYears(event).join(',')} data-term={periodForRecord(event)||'sin-asignar'} data-type={event.tipo}><time datetime={event.fecha_fin?undefined:event.fecha}>{eventDateLabel(event)}</time><span>{eventTypes[event.tipo].singular}</span><div><a href={event.fuente_fecha||event.url} target="_blank" rel="noopener noreferrer">{event.titulo} ↗</a>{event.nota_fecha&&<small class="event-date-note">{event.nota_fecha}</small>}</div></li>)}
+  </ul>
+ </main>
+ <Footer />
+</AtlasLayout>
+<script>
+ import manifest from '../../public/data/manifest.json';
+ import {yearsForPeriod} from '../lib/cronologia.js';
+ import {periodForYear} from '../lib/model.js';
+ const year=document.querySelector<HTMLSelectElement>('#events-year')!;
+ const term=document.querySelector<HTMLSelectElement>('#events-term')!;
+ const type=document.querySelector<HTMLSelectElement>('#events-type')!;
+ const count=document.querySelector<HTMLElement>('#events-count')!;
+ const entries=[...document.querySelectorAll<HTMLElement>('.events-list li')];
+ const params=new URLSearchParams(location.search);
+ const requested=params.get('anio');
+ if(requested&&[...year.options].some(option=>option.value===requested))year.value=requested;
+ const defaultTerm=()=>periodForYear(manifest,year.value)!.id;
+ const requestedTerm=params.get('periodo');
+ term.value=[...term.options].some(option=>option.value===requestedTerm)?requestedTerm!:defaultTerm();
+ function render(){
+  let visible=0;
+  for(const item of entries){
+   const matches=item.dataset.term===term.value&&item.dataset.years!.split(',').includes(year.value)&&(!type.value||item.dataset.type===type.value);
+   item.hidden=!matches;
+   if(matches)visible++;
+  }
+  count.textContent=visible+' eventos';
+  const url=new URL(location.href);
+  url.searchParams.set('anio',year.value);
+  if(term.value===defaultTerm())url.searchParams.delete('periodo');
+  else url.searchParams.set('periodo',term.value);
+  history.replaceState(null,'',url);
+  document.dispatchEvent(new Event('atlas-year'));
+ }
+ year.addEventListener('change',()=>{
+  if(term.value!=='sin-asignar'&&!yearsForPeriod(manifest,term.value).includes(Number(year.value)))term.value=defaultTerm();
+  render();
+ });
+ function selectTerm(){
+  const years=yearsForPeriod(manifest,term.value);
+  if(years.length&&!years.includes(Number(year.value)))year.value=String(years[0]);
+  render();
+ }
+ term.addEventListener('change',selectTerm);
+ type.addEventListener('change',render);
+ selectTerm();
+</script>

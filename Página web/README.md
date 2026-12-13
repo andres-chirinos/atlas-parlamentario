@@ -19,7 +19,9 @@ La exportación utiliza los archivos por legislatura porque pueden estar más ac
 
 ## Uso
 
-El año se selecciona en el filtro superior. Cámara, departamento, bancada, condición y búsqueda se combinan. La búsqueda admite nombres sin tildes. Los puntos representan titulares y conservan su posición al filtrar; los suplentes se consultan en el directorio y en las parejas que la fuente identifica de forma unívoca.
+Asamblea, Sistema electoral, Fuentes y datos y Sugerencias tienen páginas propias. La navegación conserva el año seleccionado. La página electoral permite elegir otro año y volver a la Asamblea con ese corte.
+
+El año se elige en la cronología o en los filtros sobre la ficha. Cámara, departamento, bancada, condición y búsqueda se combinan. La búsqueda admite nombres sin tildes. Los puntos representan titulares y conservan su posición al filtrar; los suplentes se consultan en el directorio y en las parejas que la fuente identifica de forma unívoca.
 
 El directorio y la ficha completa son desplegables. La ficha aparece a la derecha del hemiciclo en escritorio y encima en celulares; se abre al seleccionar un escaño o una persona del directorio. Sus bancadas y las secciones adicionales de cada ficha son desplegables. Los hemiciclos se mantienen uno debajo del otro. Seleccionar un escaño o una fila abre la ficha. Incluye campos originales, procedencia, observaciones y, cuando existe un enlace comprobado en la base, comisión, comité, cargo, perfil y actividad individual observada. Las fichas completas pueden descargarse como JSON.
 
@@ -33,9 +35,18 @@ Los años 1982–2020 usan los esquemas históricos: Diputados en arco con 130 e
 
 Desde 2021 se muestra el edificio nuevo. El año 2021 incluye un aviso del traslado del 2 de agosto, porque ambas sedes se usaron durante ese año. La fecha está documentada por la [Cámara de Diputados](https://diputados.gob.bo/noticias/presidente-de-diputados-nuevo-edificio-de-la-alp-representa-la-transformacion-del-estado-republicano-al-estado-plurinacional/). Se elige la plantilla según el año consultado, incluso dentro de la misma gestión 2020–2025. Los SVG nuevos están en `public/assets/template`, y se regeneran con `node scripts/generar_planos_historicos.mjs`. La geometría de fondo y los puntos interactivos se calculan con las mismas funciones. Los SVG originales del simulador se conservan intactos.
 
-## Línea de tiempo
+## Cronologías y contacto
 
-La interfaz reserva una única línea: **Sucesos políticos e hitos**, sin fechas ni sucesos. El botón **Cambiar línea** está preparado para futuras opciones. La configuración está en `public/data/lineas_tiempo.json`; su lista de sucesos permanece vacía. No se han creado otras categorías.
+Las dos líneas muestran los registros de la legislatura seleccionada. El filtro «Año» ofrece las dos legislaturas en los años de relevo y actualiza el hemiciclo y la cronología. Los hechos se asignan por su fecha inicial y los proyectos por la gestión de su expediente. El índice anual conserva el período de referencia para abrir enlaces que indican solamente el año.
+
+Cada marca corresponde a un registro. Las marcas se agrupan por año en dos filas continuas de altura fija, con un ancho que se ajusta al espacio disponible. Las censuras a ministros usan celeste en la línea de leyes y proyectos. El puntero o el foco del teclado muestran la fecha o gestión y el título. El botón de lista abre el detalle anual y resalta el registro seleccionado. Las líneas se desplazan juntas. Con el teclado, Tab pasa de una línea a la siguiente, las flechas, Inicio y Fin recorren las marcas, y Enter o Espacio las seleccionan. La flecha final filtra los sucesos políticos, económicos, sociales e internacionales. Escape cierra el menú.
+
+- `public/data/lineas_tiempo.json` registra los archivos de cada línea. Los elementos de `sucesos.json` tienen fecha con precisión de año, mes o día, tipo, título resumido y enlace a una fuente. La selección abarca los 45 cortes de 1982 a 2026 y utiliza prensa, Wikipedia y registros oficiales. Se registran las fechas con la precisión que permite cada fuente.
+- `leyes.json` contiene una selección de leyes promulgadas, identificadas por fecha y número, con un enlace al texto de la [Gaceta Oficial](https://www.gacetaoficialdebolivia.gob.bo/). Para la [Ley 3942](https://www.lexivox.org/norms/BO-L-3942.html) se usa Lexivox porque el enlace de la Gaceta abre otra disposición. Los números pueden repetirse en distintas épocas. La inclusión histórica no afirma vigencia actual. Antes de incorporar una norma, contrastar número, objeto y fecha del texto, pues la fecha del buscador puede diferir.
+- `proyectos_ley.json` aporta expedientes de 2020–2025 y 2025–2030 a la línea legislativa. Muestra número, cámara de origen y gestión del proyecto, con enlace a su ficha oficial. La [bitácora de la cronología](../CRONOLOGIA.md) detalla los criterios, la cobertura y los períodos pendientes.
+- `src/components/Contact.astro` reúne presentación, créditos y contacto. «Abrir correo» prepara un borrador con el año y la sugerencia en la aplicación configurada en el dispositivo. Si no hay aplicación vinculada, se puede copiar el correo visible. El Atlas no almacena ni transmite el formulario a un servidor.
+
+Las referencias visuales son las [barras de estado de data.gov.sg](https://status.data.gov.sg/) y la [tipografía y composición de Anthropic](https://www.anthropic.com/). El diseño usa fuentes del sistema y mantiene las fotos y planos del Atlas.
 
 ## Actualizar la copia de datos
 

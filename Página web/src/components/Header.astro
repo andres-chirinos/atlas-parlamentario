@@ -1,5 +1,40 @@
+---
+const base=import.meta.env.BASE_URL;
+const links=[['','Asamblea'],['eventos/','Eventos'],['sistema-electoral/','Sistema electoral'],['fuentes/','Fuentes y datos'],['sugerencias/','Sugerencias']];
+---
 <header class="atlas-header">
- <a class="atlas-brand" href="./" aria-label="Inicio del Atlas parlamentario"><span class="brand-seal"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M7 33V20l14-10 14 10v13M4 35h34M13 32V21m8 11V21m8 11V21M7 18h28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Atlas parlamentario<small>BOLIVIA · ARCHIVO DEMOCRÁTICO</small></span></a>
- <nav aria-label="Navegación principal"><a href="#explorar">Explorar la Asamblea</a><a href="#contexto">Sistema electoral</a><a href="#fuentes">Fuentes y datos</a></nav>
+ <a class="atlas-brand" href={base} data-atlas-route aria-label="Inicio del Atlas parlamentario"><span>Atlas parlamentario<small>Bolivia</small></span></a>
+ <nav aria-label="Navegación principal">
+  {links.map(([path,label])=><a href={base+path} data-atlas-route aria-current={Astro.url.pathname===base+path?'page':undefined}>{label}</a>)}
+ </nav>
  <button class="theme-control" id="theme-toggle" type="button" aria-label="Activar tema oscuro" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 13.5A8.6 8.6 0 0 1 10.5 3.5 8.5 8.5 0 1 0 20.5 13.5Z" stroke="currentColor" stroke-width="1.5"/></svg></button>
 </header>
+<script>
+ const button=document.querySelector<HTMLButtonElement>('#theme-toggle')!;
+ function labelTheme(){
+  const dark=document.documentElement.classList.contains('dark');
+  button.setAttribute('aria-pressed',String(dark));
+  button.setAttribute('aria-label',dark?'Activar tema claro':'Activar tema oscuro');
+ }
+ labelTheme();
+ button.addEventListener('click',()=>{
+  document.documentElement.classList.toggle('dark');
+  try{localStorage.setItem('atlas-theme',document.documentElement.classList.contains('dark')?'dark':'light');}catch{}
+  labelTheme();
+ });
+ function syncLinks(){
+  const params=new URLSearchParams(location.search);
+  const year=params.get('anio');
+  const period=params.get('periodo');
+  for(const anchor of document.querySelectorAll<HTMLAnchorElement>('a[data-atlas-route]')){
+   const url=new URL(anchor.href);
+   if(year)url.searchParams.set('anio',year);
+   else url.searchParams.delete('anio');
+   if(period&&period!=='sin-asignar')url.searchParams.set('periodo',period);
+   else url.searchParams.delete('periodo');
+   anchor.href=url.href;
+  }
+ }
+ syncLinks();
+ document.addEventListener('atlas-year',syncLinks);
+</script>

@@ -1,4 +1,5 @@
 ---
+import Filters from './Filters.astro';
 import initial from '../../public/data/gestiones/bo-eleccion-2025.json';
 import {chamberMarkup} from '../lib/chambers.js';
 const filters={query:'',chamber:'',condition:'Titular',department:'',party:''};
@@ -17,6 +18,8 @@ const filters={query:'',chamber:'',condition:'Titular',department:'',party:''};
    </section>
   </details>
  </div>
+ <div class="side-column">
+  <Filters />
  <details id="profile-layout" class="profile-layout">
   <summary class="directory-toggle"><span>Ficha del parlamentario</span></summary>
   <aside id="person-panel" class="atlas-person-panel" aria-label="Ficha del parlamentario">
@@ -29,4 +32,5 @@ const filters={query:'',chamber:'',condition:'Titular',department:'',party:''};
    </div>
   </aside>
  </details>
+ </div>
 </div>

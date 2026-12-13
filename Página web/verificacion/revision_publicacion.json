@@ -1,0 +1,253 @@
+{
+  "resultado": "correcto",
+  "fecha": "2026-12-13T17:48:23.817Z",
+  "site": "http://localhost:4173/",
+  "checks": [
+    "Estilos, scripts e icono cargan dentro de la ruta de publicación",
+    "La apertura inicial no descarga la actividad de las fichas",
+    "Directorio y ficha comienzan plegados y se despliegan por separado",
+    "Los hemiciclos mantienen una sola columna, uno debajo del otro",
+    "Inicio directo en filtros; portada retirada; 166 escaños de 2025",
+    "Dos líneas, teclado, fuentes y filtro independiente de la nómina y de las leyes",
+    "Eventos filtra por año y categoría, conserva intervalos y balances, y responde desde 320 px",
+    "Páginas independientes, año compartido y marcas agrupadas en la cronología",
+    "Correo público y rechazo de sugerencias vacías sin enviar mensajes",
+    "Contador y limpieza integrados en una barra compacta",
+    "En escritorio la ficha permanece a la derecha del hemiciclo",
+    "Selección de escaño y ficha con todos los campos originales",
+    "Descarga completa incluye los datos adicionales cuando existen",
+    "Los sectores completos de directorio y ficha se pliegan y despliegan",
+    "Las bancadas se despliegan individualmente",
+    "Filtro combinado por departamento",
+    "Filtro por bancada conserva el conteo de la base, separado del reparto oficial",
+    "Cámara y bancada combinadas",
+    "Suplentes en el directorio sin duplicar curules",
+    "Búsqueda sin resultados",
+    "Congreso restituido en 1982; 157 escaños e incidencias conservadas",
+    "Búsqueda histórica sin tildes",
+    "Los 45 años cargan hemiciclos, normativa y distribución territorial; plantillas históricas y traslado de 2021 correctos",
+    "Plantillas antiguas de ambas cámaras responden y permiten seleccionar representantes a 320, 390, 768 y 1440 px",
+    "Tema oscuro persiste y vuelve al claro",
+    "Móvil sin desbordamiento y selección abre la ficha",
+    "Cierre de ficha móvil",
+    "16 tamaños entre 320 y 2560 px y orientación horizontal: sin desbordamiento; cabecera y ficha compactas",
+    "Astro entrega los 166 escaños en HTML antes de ejecutar JavaScript",
+    "La ficha histórica y su descarga pública omiten la CI",
+    "Enlaces con filtros inválidos y aviso de suplentes",
+    "Una descarga interrumpida oculta la gestión anterior y permite reintentar",
+    "Sin errores JavaScript ni recursos estáticos fallidos"
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "height": 740,
+      "scrollWidth": 320,
+      "viewport": 320,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 294.390625
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "scrollWidth": 360,
+      "viewport": 360,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 331.1875
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "scrollWidth": 375,
+      "viewport": 375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 345
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "viewport": 390,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 358.796875
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "scrollWidth": 414,
+      "viewport": 414,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 380.875
+    },
+    {
+      "width": 480,
+      "height": 800,
+      "scrollWidth": 480,
+      "viewport": 480,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
+      "panelWidth": 441.59375
+    },
+    {
+      "width": 600,
+      "height": 900,
+      "scrollWidth": 600,
+      "viewport": 600,
+      "headerHeight": 81,
+      "panelHeight": 657.1875,
+      "panelWidth": 552
+    },
+    {
+      "width": 760,
+      "height": 1024,
+      "scrollWidth": 760,
+      "viewport": 760,
+      "headerHeight": 81,
+      "panelHeight": 657.1875,
+      "panelWidth": 699.1875
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "viewport": 768,
+      "headerHeight": 54,
+      "panelHeight": 593.1875,
+      "panelWidth": 287.71875
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "scrollWidth": 820,
+      "viewport": 820,
+      "headerHeight": 54,
+      "panelHeight": 593.1875,
+      "panelWidth": 307.65625
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "viewport": 1024,
+      "headerHeight": 54,
+      "panelHeight": 421,
+      "panelWidth": 345
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "scrollWidth": 1280,
+      "viewport": 1280,
+      "headerHeight": 54,
+      "panelHeight": 453,
+      "panelWidth": 401.078125
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "viewport": 1440,
+      "headerHeight": 54,
+      "panelHeight": 553,
+      "panelWidth": 451.203125
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "viewport": 1920,
+      "headerHeight": 54,
+      "panelHeight": 630.6875,
+      "panelWidth": 461.765625
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scrollWidth": 2560,
+      "viewport": 2560,
+      "headerHeight": 54,
+      "panelHeight": 630.6875,
+      "panelWidth": 461.765625
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "scrollWidth": 844,
+      "viewport": 844,
+      "headerHeight": 54,
+      "panelHeight": 310,
+      "panelWidth": 316.859375
+    }
+  ],
+  "initialPerformance": {
+    "readyMs": 758.9000000059605,
+    "resources": [
+      {
+        "url": "/_astro/Footer.DRo-zj4_.css",
+        "bytes": 35651,
+        "durationMs": 8.299999982118607
+      },
+      {
+        "url": "/assets/template/plano-diputados.svg",
+        "bytes": 15656,
+        "durationMs": 9
+      },
+      {
+        "url": "/assets/template/plano-senadores.svg",
+        "bytes": 5407,
+        "durationMs": 17.400000005960464
+      },
+      {
+        "url": "/_astro/index.astro_astro_type_script_index_0_lang.CT31cBc9.js",
+        "bytes": 23747,
+        "durationMs": 12
+      },
+      {
+        "url": "/_astro/model.DUrOMzUH.js",
+        "bytes": 11675,
+        "durationMs": 2.5
+      },
+      {
+        "url": "/data/manifest.json",
+        "bytes": 34928,
+        "durationMs": 2.699999988079071
+      },
+      {
+        "url": "/assets/template/favicon.svg",
+        "bytes": 712,
+        "durationMs": 2.300000011920929
+      },
+      {
+        "url": "/data/sucesos.json",
+        "bytes": 204953,
+        "durationMs": 10.300000011920929
+      },
+      {
+        "url": "/data/leyes.json",
+        "bytes": 11262,
+        "durationMs": 2.600000023841858
+      },
+      {
+        "url": "/data/proyectos_ley.json",
+        "bytes": 89349,
+        "durationMs": 5.899999976158142
+      },
+      {
+        "url": "/data/gestiones/bo-eleccion-2025.json",
+        "bytes": 271141,
+        "durationMs": 27.099999994039536
+      },
+      {
+        "url": "/assets/template/favicon.svg",
+        "bytes": 712,
+        "durationMs": 2.300000011920929
+      }
+    ]
+  },
+  "errors": [],
+  "failed": []
+}

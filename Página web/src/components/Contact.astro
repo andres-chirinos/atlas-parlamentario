@@ -1,0 +1,31 @@
+---
+const correo='davidduranibanez@gmail.com';
+---
+<section id="contacto" aria-labelledby="about-title">
+ <article>
+  <h2 id="about-title">Sobre el Atlas</h2>
+  <p class="byline">David Duran Ibañez</p>
+  <p>Trabajo en investigación, análisis de políticas públicas y visualización de datos. Creé este atlas para que cualquier persona pueda explorar quiénes representaron a Bolivia en el Congreso y la Asamblea, y qué ocurría en el país durante cada legislatura.</p>
+  <p class="credits">Desarrollo con asistencia de Codex.</p>
+  <a href={`mailto:${correo}`}>{correo}</a>
+ </article>
+ <form id="suggestions" action={`mailto:${correo}`} method="post" enctype="text/plain">
+  <h2>Envía una sugerencia</h2>
+  <label for="comment">¿Qué mejorarías o corregirías?</label>
+  <textarea id="comment" name="Sugerencia" required maxlength="900" rows="4" placeholder="Si encontraste un error, incluye el año y la fuente."></textarea>
+  <div><button type="submit">Abrir correo ↗</button><small>Revisa y envía el mensaje desde tu aplicación de correo.</small></div>
+ </form>
+</section>
+<script>
+ const form=document.querySelector<HTMLFormElement>('#suggestions')!;
+ const field=document.querySelector<HTMLTextAreaElement>('#comment')!;
+ field.addEventListener('input',()=>field.setCustomValidity(''));
+ form.addEventListener('submit',event=>{
+  event.preventDefault();
+  const message=field.value.trim();
+  if(!message){field.setCustomValidity('Escribe una sugerencia.');field.reportValidity();return;}
+  const year=new URLSearchParams(location.search).get('anio');
+  const subject=encodeURIComponent(year?'Atlas parlamentario · Sugerencia sobre '+year:'Atlas parlamentario · Sugerencia');
+  location.href=form.action+'?subject='+subject+'&body='+encodeURIComponent(message);
+ });
+</script>

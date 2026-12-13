@@ -43,7 +43,7 @@ El despliegue sigue la [guía oficial de Astro para GitHub Pages](https://docs.a
 
 ## Datos y verificación
 
-Consulta [la documentación de la página](Página%20web/README.md) y [las comprobaciones realizadas](Página%20web/VERIFICACION.md). La línea de sucesos políticos está reservada en la interfaz y todavía no contiene eventos.
+Consulta [la documentación de la página](Página%20web/README.md), [la cobertura y las fuentes de cronología](CRONOLOGIA.md) y [las comprobaciones realizadas](Página%20web/VERIFICACION.md). El explorador incluye una línea de sucesos por categoría y otra de leyes promulgadas y proyectos de ley. Los filtros se ubican encima de la ficha. La sección de sugerencias prepara un correo desde el dispositivo del visitante.
 
 ## Versión pública
 

@@ -1,0 +1,3742 @@
+{
+  "fecha_revision": "2026-12-12",
+  "registros_revisados": 184,
+  "catalogo": 294,
+  "criterio": "Fecha del hecho para hitos, intervalo con precisión documental para procesos y año de referencia para balances. No se imputan días.",
+  "cambios": [
+    {
+      "id": "suceso-001",
+      "anterior": {
+        "fecha": "1982",
+        "tipo": "economico",
+        "titulo": "Comienza una crisis económica marcada por deuda e inflación",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)"
+      },
+      "actual": {
+        "fecha": "1982",
+        "tipo": "economico",
+        "titulo": "Comienza una crisis económica marcada por deuda e inflación",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)",
+        "fecha_fin": "1985",
+        "nota_fecha": "Proceso prolongado; los extremos conservan la precisión temporal de la fuente y no representan días concretos.",
+        "id": "suceso-001",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-006",
+      "anterior": {
+        "fecha": "1982-11",
+        "tipo": "economico",
+        "titulo": "El Gobierno dispone la conversión a pesos de obligaciones denominadas en dólares",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11"
+      },
+      "actual": {
+        "fecha": "1982-11-03",
+        "tipo": "economico",
+        "titulo": "El Gobierno dispone la conversión a pesos de obligaciones denominadas en dólares",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.udape.gob.bo/wp-content/uploads/Documentos/AnalisisEconomico/analisis/vol01/art09.pdf#page=12",
+        "id": "suceso-006",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-007",
+      "anterior": {
+        "fecha": "1983",
+        "tipo": "economico",
+        "titulo": "El producto interno bruto registra una fuerte contracción",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1983",
+        "tipo": "economico",
+        "titulo": "El producto interno bruto registra una fuerte contracción",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-007",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-008",
+      "anterior": {
+        "fecha": "1983",
+        "tipo": "social",
+        "titulo": "La crisis económica profundiza el desempleo y la conflictividad social",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)"
+      },
+      "actual": {
+        "fecha": "1983",
+        "tipo": "social",
+        "titulo": "La crisis económica profundiza el desempleo y la conflictividad social",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-008",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-009",
+      "anterior": {
+        "fecha": "1983",
+        "tipo": "social",
+        "titulo": "La sequía en el altiplano y las inundaciones en tierras bajas afectan la producción y a las comunidades",
+        "url": "https://digitallibrary.un.org/record/69372/files/A_39_392-EN.pdf?ln=es#page=5"
+      },
+      "actual": {
+        "fecha": "1982",
+        "tipo": "social",
+        "titulo": "La sequía en el altiplano y las inundaciones en tierras bajas afectan la producción y a las comunidades",
+        "url": "https://digitallibrary.un.org/record/69372/files/A_39_392-EN.pdf?ln=es#page=5",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://digitallibrary.un.org/record/157078/files/%5BE_%5DLC_L.415_Rev.1-ES.pdf#page=29",
+        "fecha_fin": "1983",
+        "nota_fecha": "Proceso prolongado; los extremos conservan la precisión temporal de la fuente y no representan días concretos.",
+        "id": "suceso-009",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-010",
+      "anterior": {
+        "fecha": "1983",
+        "tipo": "internacional",
+        "titulo": "Se inaugura el aeropuerto internacional Viru Viru en Santa Cruz",
+        "url": "https://www.naabol.gob.bo/node/2722"
+      },
+      "actual": {
+        "fecha": "1983-09-24",
+        "tipo": "internacional",
+        "titulo": "Siles Zuazo inaugura oficialmente las obras del aeropuerto Viru Viru",
+        "url": "https://www.naabol.gob.bo/node/2722",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.icees.org.bo/2021/12/la-aventura-de-viru-viru/",
+        "nota_fecha": "Ceremonia de 1983; distinta de la inauguración operativa citada para julio de 1984.",
+        "id": "suceso-010",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-013",
+      "anterior": {
+        "fecha": "1983-08",
+        "tipo": "social",
+        "titulo": "Se forma el Grupo Femenino Bolivia, conjunto de música folclórica",
+        "url": "https://mail.historia.com.bo/1983"
+      },
+      "actual": {
+        "fecha": "1983-08-06",
+        "tipo": "social",
+        "titulo": "Se forma el Grupo Femenino Bolivia, conjunto de música folclórica",
+        "url": "https://mail.historia.com.bo/1983",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.historia.com.bo/1983/agosto/6/fundacion-del-grupo-femenino-bolivia",
+        "id": "suceso-013",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-014",
+      "anterior": {
+        "fecha": "1984",
+        "tipo": "economico",
+        "titulo": "Bolivia entra en un episodio de hiperinflación",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)"
+      },
+      "actual": {
+        "fecha": "1984-04",
+        "tipo": "economico",
+        "titulo": "Bolivia entra en un episodio de hiperinflación",
+        "url": "https://es.wikipedia.org/wiki/Crisis_econ%C3%B3mica_en_Bolivia_(1982-1985)",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://observatoriodefinanzas.com/wp-content/uploads/Las-cinco-grandes-hiperinflaciones-en-America-Latina-OVF.pdf#page=5",
+        "fecha_fin": "1985-09",
+        "nota_fecha": "Proceso prolongado; los extremos conservan la precisión temporal de la fuente y no representan días concretos.",
+        "id": "suceso-014",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-015",
+      "anterior": {
+        "fecha": "1984-03",
+        "tipo": "social",
+        "titulo": "Una movilización de mineros paraliza La Paz",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1984-07-08",
+        "tipo": "social",
+        "titulo": "Un acuerdo entre el Gobierno y la COB pone fin a la huelga general",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1984/07/09/internacional/458172001_850215.html",
+        "nota_fecha": "La referencia anterior a una toma minera en marzo de 1984 no tenía día corroborado y se confundía con las jornadas de 1985; se sustituye por este hito documentado de 1984.",
+        "id": "suceso-015",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-016",
+      "anterior": {
+        "fecha": "1984-04",
+        "tipo": "economico",
+        "titulo": "El Gobierno aplica un nuevo paquete de estabilización y reajusta los precios administrados",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11"
+      },
+      "actual": {
+        "fecha": "1984-04-12",
+        "tipo": "economico",
+        "titulo": "El Gobierno aplica un nuevo paquete de estabilización y reajusta los precios administrados",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.pixilegal.com/normativa/decreto-20170-1984-04-12",
+        "id": "suceso-016",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-017",
+      "anterior": {
+        "fecha": "1984-05",
+        "tipo": "economico",
+        "titulo": "El Gobierno anuncia una moratoria en los pagos a bancos extranjeros",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11"
+      },
+      "actual": {
+        "fecha": "1984-05-30",
+        "tipo": "economico",
+        "titulo": "El Gobierno anuncia una moratoria en los pagos a bancos extranjeros",
+        "url": "https://iisec.ucb.edu.bo/assets_iisec/publicacion/Creacion_de_Dinero_y_Demanda_por_Dinero_Durante_la_alta_Inflacion_Boliviana_de_1982_a_1985.pdf#page=11",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.washingtonpost.com/archive/business/1984/05/31/bolivia-suspends-payments-to-foreign-private-banks/ce40df87-653c-4dbe-98ed-8dc906ec9534/",
+        "id": "suceso-017",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-020",
+      "anterior": {
+        "fecha": "1985",
+        "tipo": "politico",
+        "titulo": "Víctor Paz Estenssoro vuelve a la presidencia en elecciones anticipadas",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1985"
+      },
+      "actual": {
+        "fecha": "1985-07-14",
+        "tipo": "politico",
+        "titulo": "Se celebran las elecciones generales anticipadas de 1985",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1985",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1985",
+        "id": "suceso-020",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-021",
+      "anterior": {
+        "fecha": "1985-01",
+        "tipo": "politico",
+        "titulo": "Siles Zuazo recorta su mandato y abre paso a elecciones anticipadas",
+        "url": "https://mail.historia.com.bo/1985"
+      },
+      "actual": {
+        "fecha": "1984-12-14",
+        "tipo": "politico",
+        "titulo": "Siles Zuazo promulga la convocatoria a elecciones anticipadas y fija la transmisión del mando para agosto de 1985",
+        "url": "https://mail.historia.com.bo/1985",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/21831",
+        "id": "suceso-021",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-022",
+      "anterior": {
+        "fecha": "1985-03",
+        "tipo": "social",
+        "titulo": "Termina una huelga general de más de dos semanas contra la política económica de Siles Zuazo",
+        "url": "https://elpais.com/diario/1985/03/25/internacional/480553217_850215.html"
+      },
+      "actual": {
+        "fecha": "1985-03-24",
+        "tipo": "social",
+        "titulo": "Termina una huelga general de más de dos semanas contra la política económica de Siles Zuazo",
+        "url": "https://elpais.com/diario/1985/03/25/internacional/480553217_850215.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1985/03/25/internacional/480553217_850215.html",
+        "id": "suceso-022",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-025",
+      "anterior": {
+        "fecha": "1985-09",
+        "tipo": "social",
+        "titulo": "Una huelga de la COB contra el programa económico lleva al gobierno a declarar el estado de sitio",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1985-09-19",
+        "tipo": "social",
+        "titulo": "Una huelga de la COB contra el programa económico lleva al gobierno a declarar el estado de sitio",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1985/09/20/internacional/496015212_850215.html",
+        "id": "suceso-025",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-026",
+      "anterior": {
+        "fecha": "1985-10",
+        "tipo": "politico",
+        "titulo": "El MNR y ADN acuerdan el Pacto por la Democracia",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1985-10-16",
+        "tipo": "politico",
+        "titulo": "El MNR y ADN acuerdan el Pacto por la Democracia",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://cebem.org/biblioteca/uploads/files/6508e8705a4841.80446769.pdf#page=36",
+        "id": "suceso-026",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-027",
+      "anterior": {
+        "fecha": "1986-02",
+        "tipo": "politico",
+        "titulo": "Comienza el juicio de responsabilidades contra Luis García Meza",
+        "url": "https://mail.historia.com.bo/1986"
+      },
+      "actual": {
+        "fecha": "1986-02-25",
+        "tipo": "politico",
+        "titulo": "El Congreso formula la acusación en el juicio de responsabilidades contra Luis García Meza",
+        "url": "https://mail.historia.com.bo/1986",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.derechos.org/nizkor/bolivia/doc/meza.html",
+        "id": "suceso-027",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-029",
+      "anterior": {
+        "fecha": "1986-07",
+        "tipo": "internacional",
+        "titulo": "Estados Unidos envía efectivos a Bolivia para apoyar una operación antidrogas",
+        "url": "https://bpb-us-w1.wpmucdn.com/sites.usc.edu/dist/d/804/files/2022/04/Bolivia.-A-Country-Study-1991.pdf#page=303"
+      },
+      "actual": {
+        "fecha": "1986-07-14",
+        "tipo": "internacional",
+        "titulo": "Llega el contingente estadounidense para la operación antidrogas Blast Furnace",
+        "url": "https://bpb-us-w1.wpmucdn.com/sites.usc.edu/dist/d/804/files/2022/04/Bolivia.-A-Country-Study-1991.pdf#page=303",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1986/10/15/internacional/529714804_850215.html",
+        "id": "suceso-029",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-030",
+      "anterior": {
+        "fecha": "1986-08",
+        "tipo": "social",
+        "titulo": "Los mineros emprenden la Marcha por la Vida contra la relocalización",
+        "url": "https://es.wikipedia.org/wiki/Marcha_por_la_Vida_en_Bolivia"
+      },
+      "actual": {
+        "fecha": "1986-08-21",
+        "tipo": "social",
+        "titulo": "Los mineros emprenden la Marcha por la Vida contra la relocalización",
+        "url": "https://es.wikipedia.org/wiki/Marcha_por_la_Vida_en_Bolivia",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.16652/pr.16652.pdf#page=2",
+        "fecha_fin": "1986-08-28",
+        "id": "suceso-030",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-033",
+      "anterior": {
+        "fecha": "1987",
+        "tipo": "politico",
+        "titulo": "Humberto Coronel gana las elecciones municipales en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Humberto_Coronel"
+      },
+      "actual": {
+        "fecha": "1987-12-06",
+        "tipo": "politico",
+        "titulo": "Humberto Coronel gana las elecciones municipales en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Humberto_Coronel",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf#page=46",
+        "id": "suceso-033",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-034",
+      "anterior": {
+        "fecha": "1987",
+        "tipo": "social",
+        "titulo": "Juan Lechín deja la secretaría ejecutiva de la COB",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1987-07-06",
+        "tipo": "social",
+        "titulo": "El VII Congreso de la COB releva a Juan Lechín y elige a Simón Reyes",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://mintrabajo.gob.bo/wp-content/uploads/2025/11/Libro-No-65-Tesis-politica-de-la-COB-1952-2018_-2023.pdf#page=195",
+        "fecha_fin": "1987-07-19",
+        "nota_fecha": "El intervalo corresponde al Congreso; no atribuye la elección a un día específico.",
+        "id": "suceso-034",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-035",
+      "anterior": {
+        "fecha": "1987",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe a la ciudad de Potosí en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/"
+      },
+      "actual": {
+        "fecha": "1987-12-11",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe a la ciudad de Potosí en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://whc.unesco.org/document/220838#page=127",
+        "id": "suceso-035",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-036",
+      "anterior": {
+        "fecha": "1987",
+        "tipo": "economico",
+        "titulo": "Se restablece la Superintendencia de Bancos",
+        "url": "https://www.asfi.gob.bo/sites/default/files/2025-07/Historia_de_la_Supervisi%C3%B3n-tomo-II1.pdf#page=68"
+      },
+      "actual": {
+        "fecha": "1987-07-10",
+        "tipo": "economico",
+        "titulo": "El Decreto 21660 restituye la autonomía de la Superintendencia de Bancos",
+        "url": "https://www.asfi.gob.bo/sites/default/files/2025-07/Historia_de_la_Supervisi%C3%B3n-tomo-II1.pdf#page=68",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-21660.html",
+        "id": "suceso-036",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-037",
+      "anterior": {
+        "fecha": "1987",
+        "tipo": "social",
+        "titulo": "Tarija abre la Escuela Municipal de Música y Arte Regional Pastor Achá",
+        "url": "https://mail.historia.com.bo/1987"
+      },
+      "actual": {
+        "fecha": "1987-02-06",
+        "tipo": "social",
+        "titulo": "Tarija abre la Escuela Municipal de Música y Arte Regional Pastor Achá",
+        "url": "https://mail.historia.com.bo/1987",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.bo/tarija/20190206_escuela-municipal-de-musica-regional-cumple-32-anos.html",
+        "id": "suceso-037",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-040",
+      "anterior": {
+        "fecha": "1988",
+        "tipo": "economico",
+        "titulo": "Bolivia recompra parte de su deuda con la banca comercial con un fuerte descuento",
+        "url": "https://www.elibrary.imf.org/display/book/9781557759719/ch011.xml"
+      },
+      "actual": {
+        "fecha": "1988-03-18",
+        "tipo": "economico",
+        "titulo": "Se anuncian los resultados de la recompra de deuda externa con la banca comercial",
+        "url": "https://www.elibrary.imf.org/display/book/9781557759719/ch011.xml",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://documents1.worldbank.org/curated/en/609961468741324433/pdf/multi0page.pdf#page=9",
+        "id": "suceso-040",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-043",
+      "anterior": {
+        "fecha": "1988-08",
+        "tipo": "politico",
+        "titulo": "Nace Unidad Cívica Solidaridad, encabezada por Max Fernández",
+        "url": "https://mail.historia.com.bo/1988"
+      },
+      "actual": {
+        "fecha": "1989-08-15",
+        "tipo": "politico",
+        "titulo": "Nace Unidad Cívica Solidaridad, encabezada por Max Fernández",
+        "url": "https://mail.historia.com.bo/1988",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/wp-content/uploads/2023/08/ESTATUTO-UCS.pdf#page=6",
+        "nota_fecha": "Se corrige el año y el mes a partir del artículo 5 del estatuto orgánico publicado por el OEP.",
+        "id": "suceso-043",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-046",
+      "anterior": {
+        "fecha": "1989",
+        "tipo": "politico",
+        "titulo": "El MIR y ADN pactan para formar gobierno",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1989-08-02",
+        "tipo": "politico",
+        "titulo": "El MIR y ADN anuncian el Acuerdo Patriótico para formar gobierno",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1989/08/03/internacional/618098407_850215.html",
+        "id": "suceso-046",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-047",
+      "anterior": {
+        "fecha": "1989",
+        "tipo": "politico",
+        "titulo": "Jaime Paz Zamora llega a la presidencia tras decisión congresal",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1989"
+      },
+      "actual": {
+        "fecha": "1989-08-06",
+        "tipo": "politico",
+        "titulo": "Jaime Paz Zamora llega a la presidencia tras decisión congresal",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1989",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/descargarPdf/21491#page=1",
+        "id": "suceso-047",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-048",
+      "anterior": {
+        "fecha": "1989",
+        "tipo": "economico",
+        "titulo": "La economía boliviana mantiene la estabilización mientras persiste el bajo crecimiento",
+        "url": "https://repositorio.cepal.org/handle/11362/29704"
+      },
+      "actual": {
+        "fecha": "1989",
+        "tipo": "economico",
+        "titulo": "La economía boliviana mantiene la estabilización mientras persiste el bajo crecimiento",
+        "url": "https://repositorio.cepal.org/handle/11362/29704",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://repositorio.cepal.org/handle/11362/29704",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-048",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-050",
+      "anterior": {
+        "fecha": "1989-12",
+        "tipo": "internacional",
+        "titulo": "Luis Arce Gómez es trasladado a Estados Unidos",
+        "url": "https://mail.historia.com.bo/1989"
+      },
+      "actual": {
+        "fecha": "1989-12-11",
+        "tipo": "internacional",
+        "titulo": "Luis Arce Gómez es entregado y trasladado a Estados Unidos",
+        "url": "https://mail.historia.com.bo/1989",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1989/12/13/internacional/629506821_850215.html",
+        "id": "suceso-050",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-051",
+      "anterior": {
+        "fecha": "1989-12",
+        "tipo": "politico",
+        "titulo": "Se celebran las segundas elecciones municipales de la etapa democrática",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf"
+      },
+      "actual": {
+        "fecha": "1989-12-03",
+        "tipo": "politico",
+        "titulo": "Se celebran las segundas elecciones municipales de la etapa democrática",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/18572",
+        "id": "suceso-051",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-052",
+      "anterior": {
+        "fecha": "1990",
+        "tipo": "social",
+        "titulo": "La Marcha por el Territorio y la Dignidad visibiliza demandas indígenas",
+        "url": "https://es.wikipedia.org/wiki/Primera_Gran_Marcha_Ind%C3%ADgena_por_el_Territorio_y_la_Dignidad"
+      },
+      "actual": {
+        "fecha": "1990-08-15",
+        "tipo": "social",
+        "titulo": "La Marcha por el Territorio y la Dignidad visibiliza demandas indígenas",
+        "url": "https://es.wikipedia.org/wiki/Primera_Gran_Marcha_Ind%C3%ADgena_por_el_Territorio_y_la_Dignidad",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/wp-content/uploads/2022/10/El_Camino_de_las_Democracias_2022.pdf#page=20",
+        "id": "suceso-052",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-053",
+      "anterior": {
+        "fecha": "1990",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe las Misiones Jesuíticas de Chiquitos en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/"
+      },
+      "actual": {
+        "fecha": "1990-12-12",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe las Misiones Jesuíticas de Chiquitos en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://bolivia.aecid.es/web/guest/w/dia-mundial-del-patrimonio-2023",
+        "id": "suceso-053",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-054",
+      "anterior": {
+        "fecha": "1990-04",
+        "tipo": "internacional",
+        "titulo": "Jaime Paz Zamora visita España para tratar la cooperación bilateral",
+        "url": "https://elpais.com/diario/1990/04/23/espana/640821611_850215.html"
+      },
+      "actual": {
+        "fecha": "1990-04-22",
+        "tipo": "internacional",
+        "titulo": "Jaime Paz Zamora inicia su visita a España para tratar la cooperación bilateral",
+        "url": "https://elpais.com/diario/1990/04/23/espana/640821611_850215.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/diario/1990/04/23/espana/640821611_850215.html",
+        "id": "suceso-054",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-057",
+      "anterior": {
+        "fecha": "1990-09",
+        "tipo": "politico",
+        "titulo": "El Gobierno reconoce territorios indígenas tras la Marcha por el Territorio y la Dignidad",
+        "url": "https://www.cipca.org.bo/docs/publications/es/266_la-consulta-previa-en-bolivia.pdf#page=6"
+      },
+      "actual": {
+        "fecha": "1990-09-24",
+        "tipo": "politico",
+        "titulo": "El Gobierno reconoce territorios indígenas tras la Marcha por el Territorio y la Dignidad",
+        "url": "https://www.cipca.org.bo/docs/publications/es/266_la-consulta-previa-en-bolivia.pdf#page=6",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-22610.html",
+        "id": "suceso-057",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-059",
+      "anterior": {
+        "fecha": "1991",
+        "tipo": "politico",
+        "titulo": "La renovación de la Corte Nacional Electoral cambia la administración de los comicios municipales",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf#page=84"
+      },
+      "actual": {
+        "fecha": "1991-12-01",
+        "tipo": "politico",
+        "titulo": "Se celebran elecciones municipales bajo la renovada Corte Nacional Electoral",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf#page=84",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/16901",
+        "id": "suceso-059",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-060",
+      "anterior": {
+        "fecha": "1991",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe el centro histórico de Sucre en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/"
+      },
+      "actual": {
+        "fecha": "1991-12-13",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe el centro histórico de Sucre en la Lista del Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetamunicipalsucre.gob.bo/docs/normas/ley/82/lam-082-16.pdf",
+        "id": "suceso-060",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-061",
+      "anterior": {
+        "fecha": "1991",
+        "tipo": "social",
+        "titulo": "Se amplía la protección del área del Amboró en Santa Cruz",
+        "url": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/17286"
+      },
+      "actual": {
+        "fecha": "1991-10-11",
+        "tipo": "social",
+        "titulo": "Se amplía la protección del área del Amboró en Santa Cruz",
+        "url": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/17286",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-22939.html",
+        "id": "suceso-061",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-062",
+      "anterior": {
+        "fecha": "1991-06",
+        "tipo": "politico",
+        "titulo": "Aparece públicamente el Ejército Guerrillero Túpac Katari",
+        "url": "https://mail.historia.com.bo/1991"
+      },
+      "actual": {
+        "fecha": "1991-06-21",
+        "tipo": "politico",
+        "titulo": "Aparece públicamente el Ejército Guerrillero Túpac Katari",
+        "url": "https://mail.historia.com.bo/1991",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.historia.com.bo/1991/junio/21/aparicion-del-egtk",
+        "id": "suceso-062",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-065",
+      "anterior": {
+        "fecha": "1992",
+        "tipo": "politico",
+        "titulo": "Los acuerdos entre partidos sientan las bases de la reforma constitucional y educativa",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1992-07-09",
+        "tipo": "politico",
+        "titulo": "Los partidos suscriben el Acuerdo para la Modernización del Estado",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/9925",
+        "id": "suceso-065",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-066",
+      "anterior": {
+        "fecha": "1992-01",
+        "tipo": "internacional",
+        "titulo": "Bolivia y Perú suscriben los acuerdos de Ilo para la cooperación e integración",
+        "url": "https://es.wikipedia.org/wiki/Boliviamar"
+      },
+      "actual": {
+        "fecha": "1992-01-24",
+        "tipo": "internacional",
+        "titulo": "Bolivia y Perú suscriben los acuerdos de Ilo para la cooperación e integración",
+        "url": "https://es.wikipedia.org/wiki/Boliviamar",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/22249",
+        "id": "suceso-066",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-067",
+      "anterior": {
+        "fecha": "1992-02",
+        "tipo": "economico",
+        "titulo": "Bolivia suscribe un contrato con FMC para explotar litio en el salar de Uyuni",
+        "url": "https://siip.produccion.gob.bo/noticias/files/2021-9f5e2-litio.pdf#page=18"
+      },
+      "actual": {
+        "fecha": "1992-02-14",
+        "tipo": "economico",
+        "titulo": "Bolivia suscribe un contrato con FMC para explotar litio en el salar de Uyuni",
+        "url": "https://siip.produccion.gob.bo/noticias/files/2021-9f5e2-litio.pdf#page=18",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://centrocultural.coop/revista/1415/bolivia-y-el-plan-de-industrializacion-del-litio-un-reclamo-historico",
+        "id": "suceso-067",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-068",
+      "anterior": {
+        "fecha": "1992-04",
+        "tipo": "economico",
+        "titulo": "Se adopta un marco legal para privatizar empresas públicas",
+        "url": "https://www.lexivox.org/norms/BO-L-1330.html"
+      },
+      "actual": {
+        "fecha": "1992-04-24",
+        "tipo": "economico",
+        "titulo": "Se adopta un marco legal para privatizar empresas públicas",
+        "url": "https://www.lexivox.org/norms/BO-L-1330.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-L-1330.html",
+        "id": "suceso-068",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-071",
+      "anterior": {
+        "fecha": "1993",
+        "tipo": "internacional",
+        "titulo": "El Gobierno acuerda la futura exportación boliviana de gas natural a Brasil",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1993-02-17",
+        "tipo": "internacional",
+        "titulo": "El Gobierno acuerda la futura exportación boliviana de gas natural a Brasil",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.iisec.ucb.edu.bo/assets_iisec/publicacion/Bolivia_Siglo_XXI.pdf#page=174",
+        "id": "suceso-071",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-072",
+      "anterior": {
+        "fecha": "1993",
+        "tipo": "politico",
+        "titulo": "Gonzalo Sánchez de Lozada gana las elecciones presidenciales",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1993"
+      },
+      "actual": {
+        "fecha": "1993-06-06",
+        "tipo": "politico",
+        "titulo": "Gonzalo Sánchez de Lozada gana las elecciones presidenciales",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1993",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1993",
+        "id": "suceso-072",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-073",
+      "anterior": {
+        "fecha": "1993-01",
+        "tipo": "economico",
+        "titulo": "FMC renuncia al contrato para explotar el litio boliviano",
+        "url": "https://siip.produccion.gob.bo/noticias/files/2021-9f5e2-litio.pdf#page=18"
+      },
+      "actual": {
+        "fecha": "1993-01-15",
+        "tipo": "economico",
+        "titulo": "Se informa de la decisión de FMC de retirarse del contrato de litio boliviano",
+        "url": "https://siip.produccion.gob.bo/noticias/files/2021-9f5e2-litio.pdf#page=18",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.upi.com/Archives/1993/01/15/FMC-pulling-out-of-Bolivian-lithium-contract/4157727074000/",
+        "nota_fecha": "Fecha de la noticia contemporánea; informa una decisión ya comunicada al Gobierno.",
+        "id": "suceso-073",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-075",
+      "anterior": {
+        "fecha": "1993-08",
+        "tipo": "politico",
+        "titulo": "Gonzalo Sánchez de Lozada y Víctor Hugo Cárdenas toman posesión tras las elecciones generales",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1993-08-06",
+        "tipo": "politico",
+        "titulo": "Gonzalo Sánchez de Lozada y Víctor Hugo Cárdenas toman posesión tras las elecciones generales",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.cidob.org/lider-politico/gonzalo-sanchez-lozada",
+        "id": "suceso-075",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-080",
+      "anterior": {
+        "fecha": "1994-06",
+        "tipo": "internacional",
+        "titulo": "Bolivia juega el partido inaugural del Mundial de Estados Unidos contra Alemania",
+        "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1994"
+      },
+      "actual": {
+        "fecha": "1994-06-17",
+        "tipo": "internacional",
+        "titulo": "Bolivia juega el partido inaugural del Mundial de Estados Unidos contra Alemania",
+        "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1994",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://noticias.unitel.bo/deportes/futbol/qatar-2022/el-dia-que-bolivia-inauguro-una-copa-del-mundo-FB5232766",
+        "id": "suceso-080",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-083",
+      "anterior": {
+        "fecha": "1995",
+        "tipo": "economico",
+        "titulo": "La capitalización de empresas estatales marca la política económica",
+        "url": "https://es.wikipedia.org/wiki/Capitalizaci%C3%B3n_(Bolivia)"
+      },
+      "actual": {
+        "fecha": "1995-06-29",
+        "tipo": "economico",
+        "titulo": "Se adjudica la capitalización de las tres generadoras de ENDE",
+        "url": "https://es.wikipedia.org/wiki/Capitalizaci%C3%B3n_(Bolivia)",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.noticiasfides.com/economia/a-la-marcha-de-la-capitalizacion-114018",
+        "id": "suceso-083",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-089",
+      "anterior": {
+        "fecha": "1996",
+        "tipo": "internacional",
+        "titulo": "Bolivia y Brasil firman contratos para la compra y el transporte de gas natural",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "1996-08-16",
+        "tipo": "internacional",
+        "titulo": "YPFB y Petrobras suscriben el contrato de compraventa de gas natural",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/18145",
+        "id": "suceso-089",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-091",
+      "anterior": {
+        "fecha": "1996-07",
+        "tipo": "social",
+        "titulo": "Pueblos indígenas de tierras bajas vuelven a marchar por tierra y territorio",
+        "url": "https://ojs.umsa.bo/index.php/umbrales/article/download/1118/854/2194#page=6"
+      },
+      "actual": {
+        "fecha": "1996-08-26",
+        "tipo": "social",
+        "titulo": "Pueblos indígenas de tierras bajas vuelven a marchar por tierra y territorio",
+        "url": "https://ojs.umsa.bo/index.php/umbrales/article/download/1118/854/2194#page=6",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.vicepresidencia.gob.bo/IMG/pdf/tomoi_v1.pdf#page=17",
+        "fecha_fin": "1996-10-19",
+        "id": "suceso-091",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-094",
+      "anterior": {
+        "fecha": "1996-12",
+        "tipo": "internacional",
+        "titulo": "Santa Cruz de la Sierra acoge la Cumbre sobre Desarrollo Sostenible",
+        "url": "https://es.wikipedia.org/wiki/Cumbre_de_las_Am%C3%A9ricas"
+      },
+      "actual": {
+        "fecha": "1996-12-07",
+        "tipo": "internacional",
+        "titulo": "Santa Cruz de la Sierra acoge la Cumbre sobre Desarrollo Sostenible",
+        "url": "https://es.wikipedia.org/wiki/Cumbre_de_las_Am%C3%A9ricas",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.oas.org/es/sla/ddi/docs/acceso_informacion_doc_Declaracion_Santa_Cruz_de_la_sierra.pdf",
+        "fecha_fin": "1996-12-08",
+        "id": "suceso-094",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-095",
+      "anterior": {
+        "fecha": "1996-12",
+        "tipo": "social",
+        "titulo": "Un operativo en las minas de Amayapampa y Capacirca deja víctimas mortales",
+        "url": "https://mail.historia.com.bo/1996"
+      },
+      "actual": {
+        "fecha": "1996-12-19",
+        "tipo": "social",
+        "titulo": "Fuerzas policiales y militares toman Amayapampa y se registran las primeras muertes",
+        "url": "https://mail.historia.com.bo/1996",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.mintrabajo.gob.bo/wp-content/uploads/2025/11/Libro-No-51-Apuntes-Masacre-de-Navidad-Gonzalo-Trigoso-2023-2.pdf#page=9",
+        "id": "suceso-095",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-096",
+      "anterior": {
+        "fecha": "1997",
+        "tipo": "politico",
+        "titulo": "Hugo Banzer asume la presidencia por vía electoral",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1997"
+      },
+      "actual": {
+        "fecha": "1997-08-06",
+        "tipo": "politico",
+        "titulo": "Hugo Banzer asume la presidencia por vía electoral",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1997",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/21805",
+        "id": "suceso-096",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-097",
+      "anterior": {
+        "fecha": "1997",
+        "tipo": "social",
+        "titulo": "Se realiza el primer pago del Bonosol a las personas mayores",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1997-05-05",
+        "tipo": "social",
+        "titulo": "Se realiza el primer pago del Bonosol a las personas mayores",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/18121",
+        "id": "suceso-097",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-098",
+      "anterior": {
+        "fecha": "1997-06",
+        "tipo": "politico",
+        "titulo": "Se celebran elecciones generales con diputados uninominales por primera vez",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1997"
+      },
+      "actual": {
+        "fecha": "1997-06-01",
+        "tipo": "politico",
+        "titulo": "Se celebran elecciones generales con diputados uninominales por primera vez",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_1997",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://historico.abi.bo/index.php/reportajes/32701-el-estado-plurinacional-sepulto-al-modelo-colonial-que-arrastro-la-republica",
+        "id": "suceso-098",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-099",
+      "anterior": {
+        "fecha": "1997-09",
+        "tipo": "politico",
+        "titulo": "Banzer convoca un diálogo nacional sobre las prioridades de gobierno",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1997-10-06",
+        "tipo": "politico",
+        "titulo": "Se desarrolla el Diálogo Nacional sobre las prioridades del gobierno de Banzer",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://bibliotecadigital.bcb.gob.bo/xmlui/bitstream/handle/123456789/21027/Presencia%2C%2027%20Noviembre%201997.pdf?isAllowed=y&sequence=1#page=7",
+        "fecha_fin": "1997-10-18",
+        "id": "suceso-099",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-100",
+      "anterior": {
+        "fecha": "1997-09",
+        "tipo": "internacional",
+        "titulo": "El FMI aprueba la incorporación de Bolivia a la iniciativa de alivio de deuda HIPC",
+        "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9741"
+      },
+      "actual": {
+        "fecha": "1997-09-10",
+        "tipo": "internacional",
+        "titulo": "El FMI aprueba la incorporación de Bolivia a la iniciativa de alivio de deuda HIPC",
+        "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9741",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.elibrary.imf.org/view/journals/023/0026/001/article-A018-en.xml",
+        "nota_fecha": "Decisión del Directorio del FMI; el comunicado de prensa es del 12 de septiembre.",
+        "id": "suceso-100",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-102",
+      "anterior": {
+        "fecha": "1998",
+        "tipo": "politico",
+        "titulo": "CONDEPA sale de la coalición del gobierno de Banzer",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1998-08-03",
+        "tipo": "politico",
+        "titulo": "CONDEPA sale de la coalición del gobierno de Banzer",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://ipsnoticias.net/1998/08/bolivia-banzer-llega-fortalecido-a-fin-de-primer-ano-de-gobierno/",
+        "id": "suceso-102",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-103",
+      "anterior": {
+        "fecha": "1998",
+        "tipo": "social",
+        "titulo": "El Niño provoca sequías e inundaciones con pérdidas agropecuarias",
+        "url": "https://scioteca.caf.com/bitstream/handle/123456789/673/Las%20lecciones%20de%20El%20Ni%C3%B1o.%20Bolivia.pdf?isAllowed=y&sequence=1#page=28"
+      },
+      "actual": {
+        "fecha": "1997",
+        "tipo": "social",
+        "titulo": "El Niño provoca sequías e inundaciones con pérdidas agropecuarias",
+        "url": "https://scioteca.caf.com/bitstream/handle/123456789/673/Las%20lecciones%20de%20El%20Ni%C3%B1o.%20Bolivia.pdf?isAllowed=y&sequence=1#page=28",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153552",
+        "fecha_fin": "1998",
+        "nota_fecha": "Proceso prolongado; los extremos conservan la precisión temporal de la fuente y no representan días concretos.",
+        "id": "suceso-103",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-104",
+      "anterior": {
+        "fecha": "1998",
+        "tipo": "social",
+        "titulo": "El terremoto de Aiquile y Totora causa graves daños en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Terremoto_de_Aiquile_de_1998"
+      },
+      "actual": {
+        "fecha": "1998-05-22",
+        "tipo": "social",
+        "titulo": "El terremoto de Aiquile y Totora causa graves daños en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Terremoto_de_Aiquile_de_1998",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://publications.iadb.org/publications/spanish/document/Indicadores-para-la-Gesti%C3%B3n-de-Riesgos-Aplicaci%C3%B3n-del-Sistema-de-Indicadores-1980---2000-Bolivia.pdf#page=8",
+        "id": "suceso-104",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-105",
+      "anterior": {
+        "fecha": "1998",
+        "tipo": "economico",
+        "titulo": "La crisis financiera internacional afecta a la economía boliviana al final de la década",
+        "url": "https://www.imf.org/external/pubs/ft/scr/2005/cr05139.pdf#page=48"
+      },
+      "actual": {
+        "fecha": "1998",
+        "tipo": "economico",
+        "titulo": "La crisis financiera internacional afecta a la economía boliviana al final de la década",
+        "url": "https://www.imf.org/external/pubs/ft/scr/2005/cr05139.pdf#page=48",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.imf.org/external/pubs/ft/scr/2005/cr05139.pdf#page=48",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-105",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-107",
+      "anterior": {
+        "fecha": "1998-08",
+        "tipo": "politico",
+        "titulo": "Se instala formalmente el primer Tribunal Constitucional de Bolivia",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2070-81572016000100021&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "1998-08-05",
+        "tipo": "politico",
+        "titulo": "Se instala formalmente el primer Tribunal Constitucional de Bolivia",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2070-81572016000100021&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://congresopatrimonio.upsa.edu.bo/images/juridica-9.pdf#page=53",
+        "id": "suceso-107",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-108",
+      "anterior": {
+        "fecha": "1999",
+        "tipo": "economico",
+        "titulo": "Bolivia enfrenta una fuerte desaceleración económica",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "1999",
+        "tipo": "economico",
+        "titulo": "Bolivia enfrenta una fuerte desaceleración económica",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-108",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-109",
+      "anterior": {
+        "fecha": "1999",
+        "tipo": "economico",
+        "titulo": "La concesión del agua de Cochabamba anticipa una crisis social",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_agua_(Bolivia)"
+      },
+      "actual": {
+        "fecha": "1999-09-03",
+        "tipo": "economico",
+        "titulo": "El Gobierno y Aguas del Tunari firman los contratos de concesión del agua de Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_agua_(Bolivia)",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://mintrabajo.gob.bo/wp-content/uploads/2025/10/REVISTA-OCTUBRE-No-1-Lecciones-de-la-Guerra-del-Agua-Ministerio-Trabajo-Bol.pdf#page=10",
+        "id": "suceso-109",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-112",
+      "anterior": {
+        "fecha": "1999-07",
+        "tipo": "internacional",
+        "titulo": "Comienzan las exportaciones de gas boliviano a través del gasoducto hacia Brasil",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "1999-07-01",
+        "tipo": "internacional",
+        "titulo": "Comienzan las exportaciones de gas boliviano a través del gasoducto hacia Brasil",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.udape.gob.bo/wp-content/uploads/Documentos/AnalisisEconomico/analisis/vol18/art04.pdf#page=7",
+        "id": "suceso-112",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-113",
+      "anterior": {
+        "fecha": "1999-12",
+        "tipo": "politico",
+        "titulo": "Se celebran elecciones municipales en todo el país",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf"
+      },
+      "actual": {
+        "fecha": "1999-12-05",
+        "tipo": "politico",
+        "titulo": "Se celebran elecciones municipales en todo el país",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-25451.html",
+        "id": "suceso-113",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-114",
+      "anterior": {
+        "fecha": "2000",
+        "tipo": "politico",
+        "titulo": "El Gobierno desarrolla un diálogo nacional sobre la reducción de la pobreza",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "2000-06-06",
+        "tipo": "politico",
+        "titulo": "El Gobierno desarrolla un diálogo nacional sobre la reducción de la pobreza",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://cdn.sida.se/publications/files/sida3625es-bolivia-informe-pais-evaluacion-y-monitoreo-de-estrategias-de-reduccion-de-pobreza---2003.pdf#page=36",
+        "fecha_fin": "2000-09-01",
+        "nota_fecha": "Intervalo de las fases territoriales y la Mesa Nacional; no fue actividad continua.",
+        "id": "suceso-114",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-115",
+      "anterior": {
+        "fecha": "2000",
+        "tipo": "internacional",
+        "titulo": "La Unesco incorpora Tiwanaku y el Parque Nacional Noel Kempff Mercado a su lista de Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/"
+      },
+      "actual": {
+        "fecha": "2000-11-27",
+        "tipo": "internacional",
+        "titulo": "La sesión de la Unesco en Cairns incorpora Tiwanaku y el Parque Nacional Noel Kempff Mercado al Patrimonio Mundial",
+        "url": "https://whc.unesco.org/en/statesparties/bo/",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://whc.unesco.org/en/sessions/24COM/",
+        "fecha_fin": "2000-12-02",
+        "nota_fecha": "Intervalo de la sesión que aprobó ambas inscripciones.",
+        "id": "suceso-115",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-116",
+      "anterior": {
+        "fecha": "2000",
+        "tipo": "politico",
+        "titulo": "Nueva Fuerza Republicana se retira de la coalición de gobierno",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "2000-02-02",
+        "tipo": "politico",
+        "titulo": "Nueva Fuerza Republicana se retira de la coalición de gobierno",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://noticiasfides.com/nacional/sociedad/lo-dijo-un-adenista-283948",
+        "id": "suceso-116",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-117",
+      "anterior": {
+        "fecha": "2000-04",
+        "tipo": "social",
+        "titulo": "La Guerra del Agua fuerza la reversión de la concesión en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_agua_(Bolivia)"
+      },
+      "actual": {
+        "fecha": "2000-04-10",
+        "tipo": "social",
+        "titulo": "Se rescinde la concesión de Aguas del Tunari tras la Guerra del Agua en Cochabamba",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_agua_(Bolivia)",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.pensamientocritico.org/primera-epoca/juaper1015.pdf#page=22",
+        "id": "suceso-117",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-119",
+      "anterior": {
+        "fecha": "2000-09",
+        "tipo": "social",
+        "titulo": "Movilizaciones campesinas y bloqueos se extienden por el altiplano",
+        "url": "https://www.vicepresidencia.gob.bo/IMG/pdf/migrana-19.pdf#page=31"
+      },
+      "actual": {
+        "fecha": "2000-09-18",
+        "tipo": "social",
+        "titulo": "Comienzan bloqueos campesinos en el altiplano en una nueva ola de movilizaciones",
+        "url": "https://www.vicepresidencia.gob.bo/IMG/pdf/migrana-19.pdf#page=31",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://bibliotecavirtual.del.org.bo/wp-content/uploads/2021/07/Betanzos-territorio-de-luchas.pdf#page=172",
+        "id": "suceso-119",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-120",
+      "anterior": {
+        "fecha": "2001",
+        "tipo": "politico",
+        "titulo": "Jorge Quiroga asume la presidencia tras la renuncia de Banzer",
+        "url": "https://es.wikipedia.org/wiki/Jorge_Quiroga_Ram%C3%ADrez"
+      },
+      "actual": {
+        "fecha": "2001-08-07",
+        "tipo": "politico",
+        "titulo": "Jorge Quiroga asume la presidencia tras la renuncia de Banzer",
+        "url": "https://es.wikipedia.org/wiki/Jorge_Quiroga_Ram%C3%ADrez",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.cooperativa.cl/noticias/site/artic/20010807/pags-amp/20010807195200.html",
+        "nota_fecha": "Juramento de posesión del 7 de agosto; la renuncia de Banzer se presentó el día anterior.",
+        "id": "suceso-120",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-121",
+      "anterior": {
+        "fecha": "2001-05",
+        "tipo": "internacional",
+        "titulo": "La Unesco proclama el Carnaval de Oruro obra maestra del patrimonio oral e inmaterial",
+        "url": "https://ich.unesco.org/en/RL/carnival-of-oruro-00003"
+      },
+      "actual": {
+        "fecha": "2001-05-18",
+        "tipo": "internacional",
+        "titulo": "La Unesco proclama el Carnaval de Oruro obra maestra del patrimonio oral e inmaterial",
+        "url": "https://ich.unesco.org/en/RL/carnival-of-oruro-00003",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.youtube.com/watch?v=6v07nhmS4Gc",
+        "id": "suceso-121",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-122",
+      "anterior": {
+        "fecha": "2001-06",
+        "tipo": "internacional",
+        "titulo": "Bolivia alcanza el punto de culminación de la iniciativa ampliada de alivio de deuda HIPC",
+        "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr0127"
+      },
+      "actual": {
+        "fecha": "2001-06-08",
+        "tipo": "internacional",
+        "titulo": "Bolivia alcanza el punto de culminación de la iniciativa ampliada de alivio de deuda HIPC",
+        "url": "https://www.imf.org/en/News/Articles/2015/09/14/01/49/pr0127",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.imf.org/external/np/sec/pr/2001/pr0129.htm",
+        "id": "suceso-122",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-125",
+      "anterior": {
+        "fecha": "2002",
+        "tipo": "social",
+        "titulo": "El nuevo Gobierno implanta el Seguro Universal Materno Infantil",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "2002-11-21",
+        "tipo": "social",
+        "titulo": "El nuevo Gobierno implanta el Seguro Universal Materno Infantil",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/18979#page=1",
+        "id": "suceso-125",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-126",
+      "anterior": {
+        "fecha": "2002",
+        "tipo": "politico",
+        "titulo": "Sánchez de Lozada gana las elecciones por estrecho margen",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2002"
+      },
+      "actual": {
+        "fecha": "2002-06-30",
+        "tipo": "politico",
+        "titulo": "Sánchez de Lozada gana las elecciones por estrecho margen",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2002",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2002",
+        "id": "suceso-126",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-128",
+      "anterior": {
+        "fecha": "2002-05",
+        "tipo": "social",
+        "titulo": "Marcha indígena reclama una Asamblea Constituyente y cambios en la distribución de tierras",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2002-05-13",
+        "tipo": "social",
+        "titulo": "Marcha indígena reclama una Asamblea Constituyente y cambios en la distribución de tierras",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.vicepresidencia.gob.bo/IMG/pdf/tomoi_v1.pdf#page=17",
+        "fecha_fin": "2002-06-19",
+        "id": "suceso-128",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-131",
+      "anterior": {
+        "fecha": "2003",
+        "tipo": "internacional",
+        "titulo": "La controversia por la exportación de gas a Estados Unidos a través de Chile escala durante la Guerra del Gas",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2003-09",
+        "tipo": "internacional",
+        "titulo": "La controversia por la exportación de gas a Estados Unidos a través de Chile escala durante la Guerra del Gas",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000200169&script=sci_arttext",
+        "fecha_fin": "2003-10",
+        "nota_fecha": "Proceso prolongado; los extremos conservan la precisión temporal de la fuente y no representan días concretos.",
+        "id": "suceso-131",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-132",
+      "anterior": {
+        "fecha": "2003-02",
+        "tipo": "social",
+        "titulo": "Protestas por el proyecto de impuesto al ingreso y un motín policial desembocan en Febrero Negro",
+        "url": "https://es.wikipedia.org/wiki/Febrero_Negro"
+      },
+      "actual": {
+        "fecha": "2003-02-12",
+        "tipo": "social",
+        "titulo": "Protestas por el proyecto de impuesto al ingreso y un motín policial desembocan en Febrero Negro",
+        "url": "https://es.wikipedia.org/wiki/Febrero_Negro",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Febrero_Negro",
+        "fecha_fin": "2003-02-13",
+        "id": "suceso-132",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-134",
+      "anterior": {
+        "fecha": "2003-09",
+        "tipo": "social",
+        "titulo": "Un operativo militar en Warisata agrava la movilización que desemboca en la Guerra del Gas",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2003-09-20",
+        "tipo": "social",
+        "titulo": "Un operativo militar en Warisata agrava la movilización que desemboca en la Guerra del Gas",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://biblioteca.gregorias.org.bo/repositorio/pmb_documents/18%20Memorias_de_la_Guerra_del_Gas.pdf#page=82",
+        "id": "suceso-134",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-135",
+      "anterior": {
+        "fecha": "2003-10",
+        "tipo": "social",
+        "titulo": "La Guerra del Gas provoca protestas y la renuncia presidencial",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_Gas_(Bolivia)"
+      },
+      "actual": {
+        "fecha": "2003-10-17",
+        "tipo": "social",
+        "titulo": "La movilización de la Guerra del Gas culmina con la renuncia de Sánchez de Lozada",
+        "url": "https://es.wikipedia.org/wiki/Guerra_del_Gas_(Bolivia)",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Guerra_del_Gas_(Bolivia)",
+        "id": "suceso-135",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-137",
+      "anterior": {
+        "fecha": "2004-02",
+        "tipo": "politico",
+        "titulo": "La reforma constitucional incorpora el referéndum y la Asamblea Constituyente",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "2004-02-20",
+        "tipo": "politico",
+        "titulo": "La reforma constitucional incorpora el referéndum y la Asamblea Constituyente",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-L-2631.html",
+        "id": "suceso-137",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-140",
+      "anterior": {
+        "fecha": "2004-07",
+        "tipo": "politico",
+        "titulo": "Una ley da a agrupaciones ciudadanas y pueblos indígenas acceso a las elecciones",
+        "url": "https://www.lexivox.org/norms/BO-L-2771.html"
+      },
+      "actual": {
+        "fecha": "2004-07-07",
+        "tipo": "politico",
+        "titulo": "Una ley da a agrupaciones ciudadanas y pueblos indígenas acceso a las elecciones",
+        "url": "https://www.lexivox.org/norms/BO-L-2771.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-L-2771.html",
+        "nota_fecha": "Fecha de promulgación; la sanción legislativa corresponde al 6 de julio.",
+        "id": "suceso-140",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-142",
+      "anterior": {
+        "fecha": "2004-12",
+        "tipo": "politico",
+        "titulo": "Las elecciones municipales incluyen candidaturas de agrupaciones ciudadanas y pueblos indígenas",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_II.pdf#page=128"
+      },
+      "actual": {
+        "fecha": "2004-12-05",
+        "tipo": "politico",
+        "titulo": "Las elecciones municipales incluyen candidaturas de agrupaciones ciudadanas y pueblos indígenas",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_II.pdf#page=128",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.corteidh.or.cr/tablas/r23620.pdf#page=13",
+        "id": "suceso-142",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-143",
+      "anterior": {
+        "fecha": "2005",
+        "tipo": "politico",
+        "titulo": "Evo Morales gana las elecciones presidenciales",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2005"
+      },
+      "actual": {
+        "fecha": "2005-12-18",
+        "tipo": "politico",
+        "titulo": "Evo Morales gana las elecciones presidenciales",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2005",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://pdba.georgetown.edu/Elecdata/Bolivia/pres05.html",
+        "id": "suceso-143",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-144",
+      "anterior": {
+        "fecha": "2005-01",
+        "tipo": "politico",
+        "titulo": "Santa Cruz constituye una asamblea provisional autonómica",
+        "url": "https://mail.historia.com.bo/2005"
+      },
+      "actual": {
+        "fecha": "2005-01-28",
+        "tipo": "politico",
+        "titulo": "Santa Cruz constituye una asamblea provisional autonómica",
+        "url": "https://mail.historia.com.bo/2005",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.historia.com.bo/2005/enero/28/conformacion-de-la-asamblea-provisional-autonomica",
+        "id": "suceso-144",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-146",
+      "anterior": {
+        "fecha": "2005-06",
+        "tipo": "politico",
+        "titulo": "Eduardo Rodríguez Veltzé asume la presidencia tras la renuncia de Carlos Mesa",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/"
+      },
+      "actual": {
+        "fecha": "2005-06-09",
+        "tipo": "politico",
+        "titulo": "Eduardo Rodríguez Veltzé asume la presidencia tras la renuncia de Carlos Mesa",
+        "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Gobierno_de_Eduardo_Rodr%C3%ADguez_Veltz%C3%A9",
+        "id": "suceso-146",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-152",
+      "anterior": {
+        "fecha": "2006-08",
+        "tipo": "politico",
+        "titulo": "Se instala la Asamblea Constituyente",
+        "url": "https://es.wikipedia.org/wiki/Asamblea_Constituyente_de_Bolivia_de_2006"
+      },
+      "actual": {
+        "fecha": "2006-08-06",
+        "tipo": "politico",
+        "titulo": "Se instala la Asamblea Constituyente",
+        "url": "https://es.wikipedia.org/wiki/Asamblea_Constituyente_de_Bolivia_de_2006",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf#page=1",
+        "id": "suceso-152",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-155",
+      "anterior": {
+        "fecha": "2007",
+        "tipo": "social",
+        "titulo": "La disputa por la capitalidad profundiza la crisis constituyente",
+        "url": "https://es.wikipedia.org/wiki/Asamblea_Constituyente_de_Bolivia_de_2006"
+      },
+      "actual": {
+        "fecha": "2007-08-15",
+        "tipo": "social",
+        "titulo": "La Asamblea Constituyente excluye el debate de la capitalidad plena, profundizando el conflicto con Sucre",
+        "url": "https://es.wikipedia.org/wiki/Asamblea_Constituyente_de_Bolivia_de_2006",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://juristeca.com/bo/tcp/sentencias/2010/8/sentencia-constitucional-1078-2010-r",
+        "id": "suceso-155",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-157",
+      "anterior": {
+        "fecha": "2007-11",
+        "tipo": "economico",
+        "titulo": "Se crea la Renta Dignidad para personas mayores",
+        "url": "https://www.lexivox.org/norms/BO-L-3791.html"
+      },
+      "actual": {
+        "fecha": "2007-11-28",
+        "tipo": "economico",
+        "titulo": "Se crea la Renta Dignidad para personas mayores",
+        "url": "https://www.lexivox.org/norms/BO-L-3791.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.aps.gob.bo/files/webdocs/DJ/normativa/renta_dignidad/PRINCIPALES/Ley_3791.pdf",
+        "id": "suceso-157",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-159",
+      "anterior": {
+        "fecha": "2007-12",
+        "tipo": "politico",
+        "titulo": "La Asamblea Constituyente aprueba su proyecto de Constitución en Oruro",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2007-12-09",
+        "tipo": "politico",
+        "titulo": "La Asamblea Constituyente aprueba su proyecto de Constitución en Oruro",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.diputados.gob.mx/sedia/sia/spe/SPE-CI-A-13-10.pdf#page=19",
+        "id": "suceso-159",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-161",
+      "anterior": {
+        "fecha": "2008",
+        "tipo": "politico",
+        "titulo": "El referéndum revocatorio ratifica a Evo Morales y a varios prefectos",
+        "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_revocatorio_de_Bolivia_de_2008"
+      },
+      "actual": {
+        "fecha": "2008-08-10",
+        "tipo": "politico",
+        "titulo": "El referéndum revocatorio ratifica a Evo Morales y a varios prefectos",
+        "url": "https://es.wikipedia.org/wiki/Refer%C3%A9ndum_revocatorio_de_Bolivia_de_2008",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/descargarPdf/27276#page=1",
+        "id": "suceso-161",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-162",
+      "anterior": {
+        "fecha": "2008-02",
+        "tipo": "social",
+        "titulo": "Inundaciones asociadas a La Niña golpean a comunidades y actividades productivas",
+        "url": "https://www.fao.org/4/ai467s/ai467s00.htm"
+      },
+      "actual": {
+        "fecha": "2008-02-12",
+        "tipo": "social",
+        "titulo": "Se declara desastre nacional por los efectos de La Niña y las inundaciones",
+        "url": "https://www.fao.org/4/ai467s/ai467s00.htm",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/26952",
+        "id": "suceso-162",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-164",
+      "anterior": {
+        "fecha": "2008-09",
+        "tipo": "politico",
+        "titulo": "Bolivia declara persona no grata al embajador estadounidense Philip Goldberg",
+        "url": "https://www.rtve.es/noticias/20080913/cronologia-crisis-bolivia/155965.shtml"
+      },
+      "actual": {
+        "fecha": "2008-09-10",
+        "tipo": "politico",
+        "titulo": "Bolivia declara persona no grata al embajador estadounidense Philip Goldberg",
+        "url": "https://www.rtve.es/noticias/20080913/cronologia-crisis-bolivia/155965.shtml",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.rtve.es/noticias/20080913/cronologia-crisis-bolivia/155965.shtml",
+        "id": "suceso-164",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-165",
+      "anterior": {
+        "fecha": "2008-09",
+        "tipo": "internacional",
+        "titulo": "La crisis boliviana lleva a una reunión extraordinaria de presidentes sudamericanos",
+        "url": "https://www.rtve.es/noticias/20080913/cronologia-crisis-bolivia/155965.shtml"
+      },
+      "actual": {
+        "fecha": "2008-09-15",
+        "tipo": "internacional",
+        "titulo": "La crisis boliviana lleva a una reunión extraordinaria de presidentes sudamericanos",
+        "url": "https://www.rtve.es/noticias/20080913/cronologia-crisis-bolivia/155965.shtml",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/I_Cumbre_de_Unasur",
+        "id": "suceso-165",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-166",
+      "anterior": {
+        "fecha": "2008-09",
+        "tipo": "social",
+        "titulo": "La crisis política y los hechos de Porvenir elevan la tensión nacional",
+        "url": "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2008"
+      },
+      "actual": {
+        "fecha": "2008-09-11",
+        "tipo": "social",
+        "titulo": "Los hechos de violencia de Porvenir dejan víctimas mortales durante la crisis política",
+        "url": "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2008",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Masacre_de_Porvenir",
+        "id": "suceso-166",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-167",
+      "anterior": {
+        "fecha": "2008-10",
+        "tipo": "politico",
+        "titulo": "Un acuerdo en el Congreso habilita el referéndum constitucional y modifica el proyecto de texto",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2008-10-21",
+        "tipo": "politico",
+        "titulo": "Un acuerdo en el Congreso habilita el referéndum constitucional y modifica el proyecto de texto",
+        "url": "https://www.scielo.org.bo/scielo.php?pid=s1990-74512008000100008&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.inra.gob.bo/wp-content/uploads/2023/10/BreveHistoria2010.pdf#page=72",
+        "id": "suceso-167",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-170",
+      "anterior": {
+        "fecha": "2009-04",
+        "tipo": "politico",
+        "titulo": "El Congreso aprueba el Régimen Electoral Transitorio tras una negociación con la oposición",
+        "url": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf"
+      },
+      "actual": {
+        "fecha": "2009-04-14",
+        "tipo": "politico",
+        "titulo": "El Congreso aprueba el Régimen Electoral Transitorio tras una negociación con la oposición",
+        "url": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf#page=1",
+        "id": "suceso-170",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-172",
+      "anterior": {
+        "fecha": "2009-12",
+        "tipo": "politico",
+        "titulo": "Cinco departamentos votan por acceder a la autonomía departamental",
+        "url": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf"
+      },
+      "actual": {
+        "fecha": "2009-12-06",
+        "tipo": "politico",
+        "titulo": "Cinco departamentos votan por acceder a la autonomía departamental",
+        "url": "https://www.sea.gob.bo/wp-content/uploads/2020/04/Plegable-Linea-de-Tiempo-2016.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://dgsc.gob.bo/normativa/leyes/pdf/DOC_FINAL_CONSTITUCION_POLITICA_DEL_ESTADO.pdf#page=125",
+        "id": "suceso-172",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-173",
+      "anterior": {
+        "fecha": "2009-12",
+        "tipo": "politico",
+        "titulo": "Evo Morales es reelegido con amplia mayoría",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2009"
+      },
+      "actual": {
+        "fecha": "2009-12-06",
+        "tipo": "politico",
+        "titulo": "Evo Morales es reelegido con amplia mayoría",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2009",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/56984#page=1",
+        "id": "suceso-173",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-177",
+      "anterior": {
+        "fecha": "2010-12",
+        "tipo": "politico",
+        "titulo": "Bolivia reconoce por ley los derechos de la Madre Tierra",
+        "url": "https://es.wikipedia.org/wiki/Ley_de_Derechos_de_la_Madre_Tierra"
+      },
+      "actual": {
+        "fecha": "2010-12-21",
+        "tipo": "politico",
+        "titulo": "Bolivia reconoce por ley los derechos de la Madre Tierra",
+        "url": "https://es.wikipedia.org/wiki/Ley_de_Derechos_de_la_Madre_Tierra",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/138877",
+        "id": "suceso-177",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-180",
+      "anterior": {
+        "fecha": "2011",
+        "tipo": "social",
+        "titulo": "La marcha indígena contra la carretera del TIPNIS llega a La Paz",
+        "url": "https://es.wikipedia.org/wiki/Protestas_por_el_TIPNIS_en_Bolivia_de_2011"
+      },
+      "actual": {
+        "fecha": "2011-10-19",
+        "tipo": "social",
+        "titulo": "La marcha indígena contra la carretera del TIPNIS llega a La Paz",
+        "url": "https://es.wikipedia.org/wiki/Protestas_por_el_TIPNIS_en_Bolivia_de_2011",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-respecto-a-la-violacion-de-los-derechos-humanos-en-la-marcha-indigena.pdf#page=44",
+        "id": "suceso-180",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-181",
+      "anterior": {
+        "fecha": "2011-06",
+        "tipo": "internacional",
+        "titulo": "Bolivia denuncia la Convención Única sobre Estupefacientes para volver con una reserva sobre el masticado de coca",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en"
+      },
+      "actual": {
+        "fecha": "2011-06-29",
+        "tipo": "internacional",
+        "titulo": "Bolivia deposita la denuncia de la Convención Única sobre Estupefacientes para readherirse con una reserva sobre la coca",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://hojadecoca.cancilleria.gob.bo/wp-content/uploads/2023/09/Coca-Examen-Dossier-Anexo-revisado-VP-240523.pdf#page=10",
+        "id": "suceso-181",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-183",
+      "anterior": {
+        "fecha": "2011-10",
+        "tipo": "politico",
+        "titulo": "Se promulga una ley que declara intangible el TIPNIS",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2012000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2011-10-24",
+        "tipo": "politico",
+        "titulo": "Se promulga una ley que declara intangible el TIPNIS",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2012000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://comunidad.org.bo/index.php/boletin/detalle/numero/23",
+        "id": "suceso-183",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-185",
+      "anterior": {
+        "fecha": "2012",
+        "tipo": "social",
+        "titulo": "El censo nacional registra a la población boliviana",
+        "url": "https://es.wikipedia.org/wiki/Censo_boliviano_de_2012"
+      },
+      "actual": {
+        "fecha": "2012-11-21",
+        "tipo": "social",
+        "titulo": "El censo nacional registra a la población boliviana",
+        "url": "https://es.wikipedia.org/wiki/Censo_boliviano_de_2012",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/140549",
+        "id": "suceso-185",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-186",
+      "anterior": {
+        "fecha": "2012",
+        "tipo": "social",
+        "titulo": "El proyecto de carretera por el TIPNIS provoca una nueva marcha indígena",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2012-04-27",
+        "tipo": "social",
+        "titulo": "El proyecto de carretera por el TIPNIS provoca una nueva marcha indígena",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://tipnisboliviaorg.wordpress.com/wp-content/uploads/2018/11/inf-ddhh-subt-00495-2013.pdf#page=3",
+        "fecha_fin": "2012-06-27",
+        "id": "suceso-186",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-187",
+      "anterior": {
+        "fecha": "2012",
+        "tipo": "social",
+        "titulo": "Una huelga del sector salud se opone a la ampliación de la jornada laboral",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2012-03-28",
+        "tipo": "social",
+        "titulo": "Los médicos inician un paro indefinido contra la ampliación de la jornada laboral",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.opinion.com.bo/noticias1/el-pais/trabajadores-salud-unen-medicos-paro-llega-hospitales/20120329055600410529.html",
+        "id": "suceso-187",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-188",
+      "anterior": {
+        "fecha": "2012-05",
+        "tipo": "social",
+        "titulo": "El conflicto por la mina de Mallku Khota moviliza a comunidades del norte de Potosí",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2012-06-07",
+        "tipo": "social",
+        "titulo": "La marcha de comunidades de Mallku Khota llega a La Paz para pedir la reversión de las concesiones",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.procuraduria.gob.bo/ckfinder/userfiles/files/PGE-WEB/_Subs/Sub1/06_Corte_Permanente_de_Arbitraje/Caso_Mallku_Khota/20150331_Memorial_de_objeciones_jurisdiccion_y_contestacion.pdf#page=63",
+        "nota_fecha": "Hito dentro del conflicto de mayo–julio de 2012.",
+        "id": "suceso-188",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-190",
+      "anterior": {
+        "fecha": "2012-10",
+        "tipo": "economico",
+        "titulo": "Bolivia vuelve al mercado internacional de bonos soberanos con una emisión en Nueva York",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2012-10-22",
+        "tipo": "economico",
+        "titulo": "Bolivia vuelve al mercado internacional de bonos soberanos con una emisión en Nueva York",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2013000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.bcb.gob.bo/webdocs/informes_deudaexterna/INF_DIC2012.pdf#page=14",
+        "id": "suceso-190",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-191",
+      "anterior": {
+        "fecha": "2012-12",
+        "tipo": "economico",
+        "titulo": "El Gobierno nacionaliza distribuidoras de electricidad controladas por Iberdrola",
+        "url": "https://www.latercera.com/noticia/las-expropiaciones-mas-relevantes-de-morales-en-sus-siete-anos-de-gobierno-en-bolivia/"
+      },
+      "actual": {
+        "fecha": "2012-12-29",
+        "tipo": "economico",
+        "titulo": "El Gobierno nacionaliza distribuidoras de electricidad controladas por Iberdrola",
+        "url": "https://www.latercera.com/noticia/las-expropiaciones-mas-relevantes-de-morales-en-sus-siete-anos-de-gobierno-en-bolivia/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://observatorio.dicyt.uto.edu.bo/wp-content/uploads/2019/04/PEI-Ministerio-de-Energ%C3%ADas-2016-2020.pdf#page=23",
+        "id": "suceso-191",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-192",
+      "anterior": {
+        "fecha": "2013",
+        "tipo": "economico",
+        "titulo": "Aumentan los ingresos públicos vinculados a hidrocarburos en un año de fuerte crecimiento",
+        "url": "https://www.economiayfinanzas.gob.bo/sites/default/files/2022-11/Memoria_Fiscal_2013.pdf#page=135"
+      },
+      "actual": {
+        "fecha": "2013",
+        "tipo": "economico",
+        "titulo": "Aumentan los ingresos públicos vinculados a hidrocarburos en un año de fuerte crecimiento",
+        "url": "https://www.economiayfinanzas.gob.bo/sites/default/files/2022-11/Memoria_Fiscal_2013.pdf#page=135",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.economiayfinanzas.gob.bo/sites/default/files/2022-11/Memoria_Fiscal_2013.pdf#page=135",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-192",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-193",
+      "anterior": {
+        "fecha": "2013",
+        "tipo": "internacional",
+        "titulo": "Bolivia afronta una crisis diplomática tras el incidente aéreo de Evo Morales",
+        "url": "https://es.wikipedia.org/wiki/Conflicto_diplom%C3%A1tico_entre_Bolivia_y_Europa_Occidental_de_2013"
+      },
+      "actual": {
+        "fecha": "2013-07-02",
+        "tipo": "internacional",
+        "titulo": "Bolivia afronta una crisis diplomática tras el incidente aéreo de Evo Morales",
+        "url": "https://es.wikipedia.org/wiki/Conflicto_diplom%C3%A1tico_entre_Bolivia_y_Europa_Occidental_de_2013",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.oas.org/es/centro_noticias/comunicado_prensa.asp?sCodigo=C-267%2F13",
+        "id": "suceso-193",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-194",
+      "anterior": {
+        "fecha": "2013-02",
+        "tipo": "internacional",
+        "titulo": "Bolivia vuelve a la Convención Única sobre Estupefacientes con una reserva sobre la hoja de coca",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en"
+      },
+      "actual": {
+        "fecha": "2013-02-10",
+        "tipo": "internacional",
+        "titulo": "Bolivia vuelve a la Convención Única sobre Estupefacientes con una reserva sobre la hoja de coca",
+        "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=VI-18&chapter=6&clang=_en",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://cancilleria.gob.bo/mre/wp-content/uploads/2025/08/1_-POA-2013-SEGUIMIENTO-ENERO-MARZO.pdf#page=15",
+        "id": "suceso-194",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-199",
+      "anterior": {
+        "fecha": "2014",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe el Qhapaq Ñan, sistema vial andino compartido por Bolivia y otros cinco países",
+        "url": "https://whc.unesco.org/en/list/1459/"
+      },
+      "actual": {
+        "fecha": "2014-06-21",
+        "tipo": "internacional",
+        "titulo": "La Unesco inscribe el Qhapaq Ñan, sistema vial andino compartido por Bolivia y otros cinco países",
+        "url": "https://whc.unesco.org/en/list/1459/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://cancilleria.gob.bo/mre/2024/06/21/15880/",
+        "id": "suceso-199",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-200",
+      "anterior": {
+        "fecha": "2014",
+        "tipo": "social",
+        "titulo": "Las lluvias e inundaciones afectan a varios departamentos, con daños graves en Beni",
+        "url": "https://www.udape.gob.bo/wp-content/uploads/2025/12/Evaluacion-de-danos-y-perdidas-por-eventos-climaticos-1.pdf#page=17"
+      },
+      "actual": {
+        "fecha": "2014-01-27",
+        "tipo": "social",
+        "titulo": "Se declara emergencia nacional por lluvias e inundaciones que afectan a varios departamentos",
+        "url": "https://www.udape.gob.bo/wp-content/uploads/2025/12/Evaluacion-de-danos-y-perdidas-por-eventos-climaticos-1.pdf#page=17",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-N1878.html",
+        "id": "suceso-200",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-201",
+      "anterior": {
+        "fecha": "2014-01",
+        "tipo": "internacional",
+        "titulo": "Bolivia recibe por primera vez etapas del Rally Dakar",
+        "url": "https://es.wikipedia.org/wiki/Rally_Dakar_de_2014"
+      },
+      "actual": {
+        "fecha": "2014-01-12",
+        "tipo": "internacional",
+        "titulo": "Bolivia recibe por primera vez etapas del Rally Dakar",
+        "url": "https://es.wikipedia.org/wiki/Rally_Dakar_de_2014",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://hemeroteca.larazon.bo/marcas/2014/01/12/el-dakar-llega-por-primera-vez/",
+        "id": "suceso-201",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-202",
+      "anterior": {
+        "fecha": "2014-05",
+        "tipo": "social",
+        "titulo": "La Línea Roja inicia el servicio de Mi Teleférico entre La Paz y El Alto",
+        "url": "https://es.wikipedia.org/wiki/Mi_Telef%C3%A9rico"
+      },
+      "actual": {
+        "fecha": "2014-05-30",
+        "tipo": "social",
+        "titulo": "La Línea Roja inicia el servicio de Mi Teleférico entre La Paz y El Alto",
+        "url": "https://es.wikipedia.org/wiki/Mi_Telef%C3%A9rico",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://adminweb.miteleferico.bo/uploads/1_Plan_Estrategico_Empresarial_8991a017a9.pdf#page=13",
+        "id": "suceso-202",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-203",
+      "anterior": {
+        "fecha": "2014-06",
+        "tipo": "internacional",
+        "titulo": "Santa Cruz de la Sierra acoge la Cumbre del G77 más China",
+        "url": "https://cancilleria.gob.bo/mre/2014/01/14/9189/"
+      },
+      "actual": {
+        "fecha": "2014-06-14",
+        "tipo": "internacional",
+        "titulo": "Santa Cruz de la Sierra acoge la Cumbre del G77 más China",
+        "url": "https://cancilleria.gob.bo/mre/2014/01/14/9189/",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.g77.org/doc/A-68-948%28S%29.pdf#page=4",
+        "fecha_fin": "2014-06-15",
+        "id": "suceso-203",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-204",
+      "anterior": {
+        "fecha": "2014-10",
+        "tipo": "politico",
+        "titulo": "Evo Morales obtiene un tercer mandato presidencial",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2014"
+      },
+      "actual": {
+        "fecha": "2014-10-12",
+        "tipo": "politico",
+        "titulo": "Evo Morales obtiene un tercer mandato presidencial",
+        "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Bolivia_de_2014",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/descargarPdf/152924#page=1",
+        "id": "suceso-204",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-205",
+      "anterior": {
+        "fecha": "2015",
+        "tipo": "economico",
+        "titulo": "Cae el valor de las exportaciones bolivianas en un contexto de menores precios de materias primas",
+        "url": "https://repositorio.cepal.org/bitstream/handle/11362/38713/19/Bolivia_es.pdf#page=1"
+      },
+      "actual": {
+        "fecha": "2015",
+        "tipo": "economico",
+        "titulo": "Cae el valor de las exportaciones bolivianas en un contexto de menores precios de materias primas",
+        "url": "https://repositorio.cepal.org/bitstream/handle/11362/38713/19/Bolivia_es.pdf#page=1",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://repositorio.cepal.org/bitstream/handle/11362/38713/19/Bolivia_es.pdf#page=1",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-205",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-206",
+      "anterior": {
+        "fecha": "2015",
+        "tipo": "politico",
+        "titulo": "Denuncias de irregularidades en proyectos llevan a la liquidación del Fondo Indígena",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2016000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2015-08-26",
+        "tipo": "politico",
+        "titulo": "El Decreto 2493 ordena la liquidación del Fondo Indígena y crea el Fondo de Desarrollo Indígena",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2016000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-DS-N2493.html",
+        "id": "suceso-206",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-207",
+      "anterior": {
+        "fecha": "2015",
+        "tipo": "social",
+        "titulo": "El papa Francisco visita Bolivia y participa en actos públicos",
+        "url": "https://es.wikipedia.org/wiki/Visita_del_papa_Francisco_a_Bolivia"
+      },
+      "actual": {
+        "fecha": "2015-07-08",
+        "tipo": "social",
+        "titulo": "El papa Francisco visita Bolivia y participa en actos públicos",
+        "url": "https://es.wikipedia.org/wiki/Visita_del_papa_Francisco_a_Bolivia",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://cancilleria.gob.bo/mre/wp-content/uploads/2025/08/POA-2015-SEGUIMIENTO-Y-EVALUACION-FINAL.pdf#page=50",
+        "fecha_fin": "2015-07-10",
+        "id": "suceso-207",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-209",
+      "anterior": {
+        "fecha": "2015-09",
+        "tipo": "politico",
+        "titulo": "Un referéndum rechaza los estatutos autonómicos de cinco departamentos",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2016000100002&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2015-09-20",
+        "tipo": "politico",
+        "titulo": "Un referéndum rechaza los estatutos autonómicos de cinco departamentos",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2016000100002&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/procesos-electorales-y-consultas/referendos/referendo-aprobatorio-de-estatutos-y-cartas-organicas-2015/",
+        "id": "suceso-209",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-211",
+      "anterior": {
+        "fecha": "2016",
+        "tipo": "economico",
+        "titulo": "Se aprueba el Plan de Desarrollo Económico y Social 2016–2020",
+        "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153587"
+      },
+      "actual": {
+        "fecha": "2016-03-09",
+        "tipo": "economico",
+        "titulo": "Se aprueba el Plan de Desarrollo Económico y Social 2016–2020",
+        "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153587",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/153587",
+        "id": "suceso-211",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-212",
+      "anterior": {
+        "fecha": "2016-01",
+        "tipo": "internacional",
+        "titulo": "El Dakar vuelve a pasar por Bolivia, con etapas en el altiplano",
+        "url": "https://es.wikipedia.org/wiki/Rally_Dakar_de_2016"
+      },
+      "actual": {
+        "fecha": "2016-01-07",
+        "tipo": "internacional",
+        "titulo": "El Dakar ingresa a Bolivia en la etapa de Jujuy a Uyuni",
+        "url": "https://es.wikipedia.org/wiki/Rally_Dakar_de_2016",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.losandes.com.ar/dakar-2016-la-etapa-5-va-de-jujuy-al-ingreso-a-bolivia-con-4600-metros-de-altura-en-uyuni",
+        "id": "suceso-212",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-214",
+      "anterior": {
+        "fecha": "2016-06",
+        "tipo": "internacional",
+        "titulo": "Chile presenta una demanda ante la Corte Internacional de Justicia sobre el Silala",
+        "url": "https://www.icj-cij.org/case/162"
+      },
+      "actual": {
+        "fecha": "2016-06-06",
+        "tipo": "internacional",
+        "titulo": "Chile presenta una demanda ante la Corte Internacional de Justicia sobre el Silala",
+        "url": "https://www.icj-cij.org/case/162",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.chileantelahaya.gob.cl/chile-demanda",
+        "id": "suceso-214",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-215",
+      "anterior": {
+        "fecha": "2016-08",
+        "tipo": "social",
+        "titulo": "El conflicto entre cooperativistas mineros y el Gobierno deja varias víctimas, entre ellas el viceministro Rodolfo Illanes",
+        "url": "https://www.defensoria.gob.bo/uploads/files/informe-defensorial-sobre-los-hechos-de-agosto-de-2016-conflicto-por-demandas-de-los-cooperativistas-mineros.pdf"
+      },
+      "actual": {
+        "fecha": "2016-08-25",
+        "tipo": "social",
+        "titulo": "El conflicto entre cooperativistas mineros y el Gobierno deja varias víctimas, entre ellas el viceministro Rodolfo Illanes",
+        "url": "https://www.defensoria.gob.bo/uploads/files/informe-defensorial-sobre-los-hechos-de-agosto-de-2016-conflicto-por-demandas-de-los-cooperativistas-mineros.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/xix-informe-de-la-defensori%CC%81a-del-pueblo-a-la-asamblea-legislativa-plurinacional-gestion-2016.pdf#page=63",
+        "id": "suceso-215",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-216",
+      "anterior": {
+        "fecha": "2016-11",
+        "tipo": "social",
+        "titulo": "La Paz afronta racionamiento de agua tras el descenso de sus reservas",
+        "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Bolivia"
+      },
+      "actual": {
+        "fecha": "2016-11-08",
+        "tipo": "social",
+        "titulo": "EPSAS anuncia el racionamiento de agua en 94 barrios de La Paz",
+        "url": "https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Bolivia",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://hemeroteca.larazon.bo/sociedad/2016/11/15/defensor-constata-incumplimiento-del-cronograma-en-racionamiento-de-agua-en-la-paz/",
+        "id": "suceso-216",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-218",
+      "anterior": {
+        "fecha": "2017-08",
+        "tipo": "politico",
+        "titulo": "Una nueva ley suprime la intangibilidad del TIPNIS y permite obras de infraestructura",
+        "url": "https://cipca.org.bo/docs/publications/es/198_memoria-2017.pdf#page=12"
+      },
+      "actual": {
+        "fecha": "2017-08-13",
+        "tipo": "politico",
+        "titulo": "Una nueva ley suprime la intangibilidad del TIPNIS y permite obras de infraestructura",
+        "url": "https://cipca.org.bo/docs/publications/es/198_memoria-2017.pdf#page=12",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/156203",
+        "id": "suceso-218",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-219",
+      "anterior": {
+        "fecha": "2017-09",
+        "tipo": "economico",
+        "titulo": "Empieza a operar la planta de amoniaco y urea de Bulo Bulo",
+        "url": "https://www.lostiempos.com/actualidad/economia/20170915/urea-abre-camino-era-industrial"
+      },
+      "actual": {
+        "fecha": "2017-09-14",
+        "tipo": "economico",
+        "titulo": "Empieza a operar la planta de amoniaco y urea de Bulo Bulo",
+        "url": "https://www.lostiempos.com/actualidad/economia/20170915/urea-abre-camino-era-industrial",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.noticiasfides.com/economia/evo-inaugura-planta-de-amoniaco-y-urea-e-inicia-etapa-de-industrializacion-del-gas-381711",
+        "id": "suceso-219",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-220",
+      "anterior": {
+        "fecha": "2017-11",
+        "tipo": "social",
+        "titulo": "Los médicos se declaran en huelga contra disposiciones del proyecto de Código del Sistema Penal",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2017-11-23",
+        "tipo": "social",
+        "titulo": "Comienza el paro médico contra el proyecto del Código del Sistema Penal y la autoridad de fiscalización",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.noticiasfides.com/nacional/sociedad/neurocirujanos-anuncian-que-se-declararan-en-huelga-de-hambre",
+        "id": "suceso-220",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-223",
+      "anterior": {
+        "fecha": "2018",
+        "tipo": "economico",
+        "titulo": "El Gobierno confirma el pago del segundo aguinaldo",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2018-10-10",
+        "tipo": "economico",
+        "titulo": "El Gobierno confirma el pago del segundo aguinaldo",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.opinion.com.bo/noticias1/el-pais/evo-confirma-pago-doble-aguinaldo-2018-informe-crecimiento-econ-oacute-mico/20181010043400628878.html",
+        "id": "suceso-223",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-224",
+      "anterior": {
+        "fecha": "2018-01",
+        "tipo": "politico",
+        "titulo": "El Gobierno impulsa la abrogación del Código del Sistema Penal tras protestas",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2018-01-25",
+        "tipo": "politico",
+        "titulo": "El Gobierno impulsa la abrogación del Código del Sistema Penal tras protestas",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://magistratura.organojudicial.gob.bo/wp-content/uploads/2024/04/AUTOS-SALA-PLENA.pdf#page=355",
+        "id": "suceso-224",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-225",
+      "anterior": {
+        "fecha": "2018-05",
+        "tipo": "social",
+        "titulo": "El conflicto entre Chuquisaca y Santa Cruz por el campo gasífero Incahuasi provoca movilizaciones",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext"
+      },
+      "actual": {
+        "fecha": "2018-04-30",
+        "tipo": "social",
+        "titulo": "Chuquisaca inicia un paro indefinido por el conflicto del campo gasífero Incahuasi",
+        "url": "https://www.scielo.cl/scielo.php?pid=S0718-090X2019000200147&script=sci_arttext",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://pub.eldiario.net/noticias/2018/2018_05/nt180510/politica.php?-cronologia-del-conflicto-por-incahuasi=&n=44",
+        "id": "suceso-225",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-227",
+      "anterior": {
+        "fecha": "2018-12",
+        "tipo": "politico",
+        "titulo": "El TSE habilita a Evo Morales y Álvaro García Linera para las primarias",
+        "url": "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2019"
+      },
+      "actual": {
+        "fecha": "2018-12-04",
+        "tipo": "politico",
+        "titulo": "El TSE habilita a Evo Morales y Álvaro García Linera para las primarias",
+        "url": "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2019",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.noticiasfides.com/nacional/politica/tse-habilita-a-evo-morales-y-garcia-linera-para-las-elecciones-de-2019-393373",
+        "id": "suceso-227",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-229",
+      "anterior": {
+        "fecha": "2019-08",
+        "tipo": "social",
+        "titulo": "Incendios de gran extensión devastan la Chiquitanía",
+        "url": "https://www.noticiasfides.com/economia/cronologia-de-un-decreto-que-desbordo-los-incendios-en-la-chiquitania-y-provoco-el-mayor-desastre"
+      },
+      "actual": {
+        "fecha": "2019-08-17",
+        "tipo": "social",
+        "titulo": "Santa Cruz declara desastre departamental por incendios forestales, con graves daños en la Chiquitanía",
+        "url": "https://www.noticiasfides.com/economia/cronologia-de-un-decreto-que-desbordo-los-incendios-en-la-chiquitania-y-provoco-el-mayor-desastre",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficial.santacruz.gob.bo/norma/decreto-departamental-288/pdf",
+        "id": "suceso-229",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-230",
+      "anterior": {
+        "fecha": "2019-10",
+        "tipo": "politico",
+        "titulo": "La interrupción de la transmisión preliminar de resultados agudiza las protestas poselectorales",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf"
+      },
+      "actual": {
+        "fecha": "2019-10-20",
+        "tipo": "politico",
+        "titulo": "La interrupción de la transmisión preliminar de resultados agudiza las protestas poselectorales",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/noticias/informe-defensorial-concluye-que-el-gobierno-transitorio-cometio-delitos-de-lesa-humanidad-durante-el-conflicto-poselectoral-de-2019",
+        "id": "suceso-230",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-232",
+      "anterior": {
+        "fecha": "2019-11",
+        "tipo": "politico",
+        "titulo": "Jeanine Áñez asume la presidencia tras las renuncias en la sucesión de mando",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf"
+      },
+      "actual": {
+        "fecha": "2019-11-12",
+        "tipo": "politico",
+        "titulo": "Jeanine Áñez asume la presidencia tras las renuncias en la sucesión de mando",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://historico.abi.bo/index.php/reportajes/22909-en-38-anos-ocho-presidentes-y-tres-administraciones-de-sucesion-cumplieron-la-constitucion-jeanine-anez-asumio-de-facto",
+        "id": "suceso-232",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-233",
+      "anterior": {
+        "fecha": "2019-11",
+        "tipo": "social",
+        "titulo": "Operativos en Sacaba y Senkata dejan víctimas mortales durante la crisis poselectoral",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf"
+      },
+      "actual": {
+        "fecha": "2019-11-15",
+        "tipo": "social",
+        "titulo": "El operativo de Sacaba deja víctimas mortales durante la crisis poselectoral",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf",
+        "nota_fecha": "Senkata se registra por separado el 19 de noviembre.",
+        "id": "suceso-233",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-234",
+      "anterior": {
+        "fecha": "2019-11",
+        "tipo": "politico",
+        "titulo": "Se aprueba un régimen electoral excepcional para organizar nuevas elecciones generales",
+        "url": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/166998"
+      },
+      "actual": {
+        "fecha": "2019-11-24",
+        "tipo": "politico",
+        "titulo": "Se aprueba un régimen electoral excepcional para organizar nuevas elecciones generales",
+        "url": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/166998",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N1266.html?dcmi_identifier=BO-L-N1266&format=html",
+        "id": "suceso-234",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-236",
+      "anterior": {
+        "fecha": "2020-03",
+        "tipo": "social",
+        "titulo": "Bolivia confirma los primeros casos de COVID-19",
+        "url": "https://economiayfinanzas.gob.bo/sites/default/files/2024-07/ATENCI%C3%93N%20DEL%20COVID-19%20EN%20BOLIVIA.pdf#page=6"
+      },
+      "actual": {
+        "fecha": "2020-03-10",
+        "tipo": "social",
+        "titulo": "Bolivia confirma los primeros casos de COVID-19",
+        "url": "https://economiayfinanzas.gob.bo/sites/default/files/2024-07/ATENCI%C3%93N%20DEL%20COVID-19%20EN%20BOLIVIA.pdf#page=6",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.minsalud.gob.bo/5361-1erano-pandemia-bolivia",
+        "id": "suceso-236",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-237",
+      "anterior": {
+        "fecha": "2020-03",
+        "tipo": "economico",
+        "titulo": "Comienza la cuarentena nacional y se restringen actividades económicas y de transporte",
+        "url": "https://economiayfinanzas.gob.bo/sites/default/files/2024-07/ATENCI%C3%93N%20DEL%20COVID-19%20EN%20BOLIVIA.pdf#page=6"
+      },
+      "actual": {
+        "fecha": "2020-03-22",
+        "tipo": "economico",
+        "titulo": "Comienza la cuarentena nacional y se restringen actividades económicas y de transporte",
+        "url": "https://economiayfinanzas.gob.bo/sites/default/files/2024-07/ATENCI%C3%93N%20DEL%20COVID-19%20EN%20BOLIVIA.pdf#page=6",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/168164",
+        "id": "suceso-237",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-238",
+      "anterior": {
+        "fecha": "2020-08",
+        "tipo": "social",
+        "titulo": "Organizaciones sociales bloquean vías tras el aplazamiento de las elecciones generales",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2024/03/Informe-Democracia-Intercultural-2009-2022.pdf#page=175"
+      },
+      "actual": {
+        "fecha": "2020-08-03",
+        "tipo": "social",
+        "titulo": "Organizaciones sociales bloquean vías tras el aplazamiento de las elecciones generales",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2024/03/Informe-Democracia-Intercultural-2009-2022.pdf#page=175",
+        "naturaleza": "proceso",
+        "precision": "intervalo",
+        "fuente_fecha": "https://www.noticiasfides.com/nacional/sociedad/la-pandemia-de-covid-19-y-los-bloqueos-dejan-agonica-a-la-capital-del-estano-407131",
+        "fecha_fin": "2020-08-14",
+        "id": "suceso-238",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-239",
+      "anterior": {
+        "fecha": "2020-08",
+        "tipo": "social",
+        "titulo": "Se clausura el año escolar en el marco de la pandemia",
+        "url": "https://as.com/diarioas/2020/08/03/actualidad/1596479055_800588.html"
+      },
+      "actual": {
+        "fecha": "2020-08-02",
+        "tipo": "social",
+        "titulo": "Se clausura el año escolar en el marco de la pandemia",
+        "url": "https://as.com/diarioas/2020/08/03/actualidad/1596479055_800588.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://as.com/diarioas/2020/08/03/actualidad/1596479055_800588.html",
+        "id": "suceso-239",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-241",
+      "anterior": {
+        "fecha": "2020-11",
+        "tipo": "politico",
+        "titulo": "Luis Arce asume la presidencia y se instala el nuevo gobierno",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2024/03/Informe-Democracia-Intercultural-2009-2022.pdf#page=175"
+      },
+      "actual": {
+        "fecha": "2020-11-08",
+        "tipo": "politico",
+        "titulo": "Luis Arce asume la presidencia y se instala el nuevo gobierno",
+        "url": "https://web.oep.org.bo/wp-content/uploads/2024/03/Informe-Democracia-Intercultural-2009-2022.pdf#page=175",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://spanish.xinhuanet.com/2020-11/09/c_139501355.htm",
+        "id": "suceso-241",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-243",
+      "anterior": {
+        "fecha": "2021",
+        "tipo": "economico",
+        "titulo": "La economía registra un rebote tras la contracción de 2020",
+        "url": "https://historico.abi.bo/index.php/anuario2/15822-2021-el-ano-de-la-vacunacion-la-reconstruccion-economica-y-la-defensa-de-la-democracia"
+      },
+      "actual": {
+        "fecha": "2021",
+        "tipo": "economico",
+        "titulo": "La economía registra un rebote tras la contracción de 2020",
+        "url": "https://historico.abi.bo/index.php/anuario2/15822-2021-el-ano-de-la-vacunacion-la-reconstruccion-economica-y-la-defensa-de-la-democracia",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://historico.abi.bo/index.php/anuario2/15822-2021-el-ano-de-la-vacunacion-la-reconstruccion-economica-y-la-defensa-de-la-democracia",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-243",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-244",
+      "anterior": {
+        "fecha": "2021",
+        "tipo": "politico",
+        "titulo": "Se realizan elecciones subnacionales en marzo y segundas vueltas departamentales en abril",
+        "url": "https://web.oep.org.bo/informacion-publica/atlas-electoral-de-bolivia-tomo-iv/"
+      },
+      "actual": {
+        "fecha": "2021-03-07",
+        "tipo": "politico",
+        "titulo": "Se realizan elecciones subnacionales en marzo y segundas vueltas departamentales en abril",
+        "url": "https://web.oep.org.bo/informacion-publica/atlas-electoral-de-bolivia-tomo-iv/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/institucional-institucional/el-tse-define-que-las-elecciones-subnacionales-seran-el-7-de-marzo-de-2021/",
+        "id": "suceso-244",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-245",
+      "anterior": {
+        "fecha": "2021-01",
+        "tipo": "social",
+        "titulo": "Bolivia inicia la vacunación contra el COVID-19",
+        "url": "https://historico.abi.bo/index.php/anuario2/15822-2021-el-ano-de-la-vacunacion-la-reconstruccion-economica-y-la-defensa-de-la-democracia"
+      },
+      "actual": {
+        "fecha": "2021-01-29",
+        "tipo": "social",
+        "titulo": "Bolivia inicia la vacunación contra el COVID-19",
+        "url": "https://historico.abi.bo/index.php/anuario2/15822-2021-el-ano-de-la-vacunacion-la-reconstruccion-economica-y-la-defensa-de-la-democracia",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://biblioteca.upal.edu.bo/htdocs/TextosCompletos/TE03048-UPAL.pdf#page=58",
+        "id": "suceso-245",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-246",
+      "anterior": {
+        "fecha": "2021-03",
+        "tipo": "politico",
+        "titulo": "La detención de Jeanine Áñez abre un proceso judicial de alto perfil",
+        "url": "https://es.wikipedia.org/wiki/Jeanine_%C3%81%C3%B1ez"
+      },
+      "actual": {
+        "fecha": "2021-03-13",
+        "tipo": "politico",
+        "titulo": "La detención de Jeanine Áñez abre un proceso judicial de alto perfil",
+        "url": "https://es.wikipedia.org/wiki/Jeanine_%C3%81%C3%B1ez",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.noticiasfides.com/nacional/seguridad/jeanine-anez-cumple-4-meses-detenida-desde-entonces-le-abrieron-al-menos-siete-procesos-410674",
+        "id": "suceso-246",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-247",
+      "anterior": {
+        "fecha": "2021-08",
+        "tipo": "internacional",
+        "titulo": "Se presenta el informe del GIEI sobre la violencia y las vulneraciones de derechos de 2019",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf"
+      },
+      "actual": {
+        "fecha": "2021-08-17",
+        "tipo": "internacional",
+        "titulo": "Se presenta el informe del GIEI sobre la violencia y las vulneraciones de derechos de 2019",
+        "url": "https://gieibolivia.org/wp-content/uploads/2021/08/informe_GIEI_BOLIVIA_final.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://hemeroteca.larazon.bo/voces/2021/08/27/minuto-de-silencio/",
+        "id": "suceso-247",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-249",
+      "anterior": {
+        "fecha": "2021-11",
+        "tipo": "social",
+        "titulo": "Un paro multisectorial contra la Ley 1386 desemboca en su abrogación",
+        "url": "https://www.oas.org/es/CIDH/jsForm/?File=%2Fes%2Fcidh%2Fprensa%2Fcomunicados%2F2021%2F311.asp"
+      },
+      "actual": {
+        "fecha": "2021-11-16",
+        "tipo": "social",
+        "titulo": "Un paro multisectorial contra la Ley 1386 desemboca en su abrogación",
+        "url": "https://www.oas.org/es/CIDH/jsForm/?File=%2Fes%2Fcidh%2Fprensa%2Fcomunicados%2F2021%2F311.asp",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2021",
+        "id": "suceso-249",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-250",
+      "anterior": {
+        "fecha": "2022",
+        "tipo": "economico",
+        "titulo": "Cae la producción agrícola en volumen frente a 2021",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007"
+      },
+      "actual": {
+        "fecha": "2022",
+        "tipo": "economico",
+        "titulo": "Cae la producción agrícola en volumen frente a 2021",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-250",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-251",
+      "anterior": {
+        "fecha": "2022-05",
+        "tipo": "social",
+        "titulo": "Una avalancha durante una asamblea estudiantil en Potosí causa muertes",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007"
+      },
+      "actual": {
+        "fecha": "2022-05-09",
+        "tipo": "social",
+        "titulo": "Una avalancha durante una asamblea estudiantil en Potosí causa muertes",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.udem.edu.mx/sites/default/files/2022-08/Bolivia-May-9-KILLINGS-AND-VIOLENCE.pdf#page=1",
+        "id": "suceso-251",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-252",
+      "anterior": {
+        "fecha": "2022-06",
+        "tipo": "politico",
+        "titulo": "La justicia condena a Jeanine Áñez en el proceso denominado Golpe II",
+        "url": "https://www.oas.org/es/cidh/docs/anual/2022/capitulos/6-IA2022_Cap_4A_ES.pdf#page=35"
+      },
+      "actual": {
+        "fecha": "2022-06-10",
+        "tipo": "politico",
+        "titulo": "La justicia condena a Jeanine Áñez en el proceso denominado Golpe II",
+        "url": "https://www.oas.org/es/cidh/docs/anual/2022/capitulos/6-IA2022_Cap_4A_ES.pdf#page=35",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Jeanine_%C3%81%C3%B1ez",
+        "id": "suceso-252",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-253",
+      "anterior": {
+        "fecha": "2022-09",
+        "tipo": "politico",
+        "titulo": "La Asamblea elige a Pedro Callisaya como defensor del Pueblo",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007"
+      },
+      "actual": {
+        "fecha": "2022-09-23",
+        "tipo": "politico",
+        "titulo": "La Asamblea elige a Pedro Callisaya como defensor del Pueblo",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-ginebra.pdf#page=43",
+        "id": "suceso-253",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-254",
+      "anterior": {
+        "fecha": "2022-10",
+        "tipo": "social",
+        "titulo": "Comienza en Santa Cruz un paro de 36 días por la fecha del censo y el uso de sus resultados",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007"
+      },
+      "actual": {
+        "fecha": "2022-10-22",
+        "tipo": "social",
+        "titulo": "Comienza en Santa Cruz un paro de 36 días por la fecha del censo y el uso de sus resultados",
+        "url": "https://noticias.unitel.bo/sociedad/los-10-acontecimientos-que-marcaron-la-agenda-noticiosa-en-2022-en-bolivia-FN5807007",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-preliminar-situacion-de-la-vulneracion-de-los-derechos-humanos-en-el-paro-por-el-censo-en-santa-cruz.pdf#page=4",
+        "id": "suceso-254",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-255",
+      "anterior": {
+        "fecha": "2022-12",
+        "tipo": "politico",
+        "titulo": "Se promulga una ley que fija la aplicación de los datos del censo a la redistribución de recursos y escaños",
+        "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/168962"
+      },
+      "actual": {
+        "fecha": "2022-12-02",
+        "tipo": "politico",
+        "titulo": "Se promulga una ley que fija la aplicación de los datos del censo a la redistribución de recursos y escaños",
+        "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/168962",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://eldeber.com.bo/edicion-impresa/conflicto-por-el-censo-2023_309665/",
+        "id": "suceso-255",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-258",
+      "anterior": {
+        "fecha": "2023",
+        "tipo": "social",
+        "titulo": "Incendios forestales afectan a múltiples regiones y deterioran la calidad del aire",
+        "url": "https://www.lidema.org.bo/wp-content/uploads/2023/11/DIAGNOSTICO-SOCIOAMBIENTAL-BOLIVIA-2023.pdf#page=110"
+      },
+      "actual": {
+        "fecha": "2023",
+        "tipo": "social",
+        "titulo": "Incendios forestales afectan a múltiples regiones y deterioran la calidad del aire",
+        "url": "https://www.lidema.org.bo/wp-content/uploads/2023/11/DIAGNOSTICO-SOCIOAMBIENTAL-BOLIVIA-2023.pdf#page=110",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.lidema.org.bo/wp-content/uploads/2023/11/DIAGNOSTICO-SOCIOAMBIENTAL-BOLIVIA-2023.pdf#page=110",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-258",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-259",
+      "anterior": {
+        "fecha": "2023",
+        "tipo": "economico",
+        "titulo": "La escasez de dólares presiona las operaciones financieras y comerciales",
+        "url": "https://es.wikipedia.org/wiki/Crisis_del_d%C3%B3lar_durante_el_gobierno_de_Luis_Arce"
+      },
+      "actual": {
+        "fecha": "2023",
+        "tipo": "economico",
+        "titulo": "La escasez de dólares presiona las operaciones financieras y comerciales",
+        "url": "https://es.wikipedia.org/wiki/Crisis_del_d%C3%B3lar_durante_el_gobierno_de_Luis_Arce",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Crisis_del_d%C3%B3lar_durante_el_gobierno_de_Luis_Arce",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-259",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-260",
+      "anterior": {
+        "fecha": "2023-01",
+        "tipo": "economico",
+        "titulo": "YLB firma con el consorcio CBC un convenio para desarrollar extracción directa de litio",
+        "url": "https://historico.abi.bo/index.php/noticias/economia/32646-ylb-firma-convenio-para-instalar-complejos-industriales-con-tecnologia-edl-en-los-salares-de-potosi-y-oruro-amplia"
+      },
+      "actual": {
+        "fecha": "2023-01-20",
+        "tipo": "economico",
+        "titulo": "YLB firma con el consorcio CBC un convenio para desarrollar extracción directa de litio",
+        "url": "https://historico.abi.bo/index.php/noticias/economia/32646-ylb-firma-convenio-para-instalar-complejos-industriales-con-tecnologia-edl-en-los-salares-de-potosi-y-oruro-amplia",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://historico.abi.bo/index.php/noticias/economia/32646-ylb-firma-convenio-para-instalar-complejos-industriales-con-tecnologia-edl-en-los-salares-de-potosi-y-oruro-amplia",
+        "id": "suceso-260",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-261",
+      "anterior": {
+        "fecha": "2023-04",
+        "tipo": "economico",
+        "titulo": "La ASFI interviene Banco Fassil y dispone la transferencia de sus depósitos",
+        "url": "https://www.asfi.gob.bo/sites/default/files/2025-07/MEMORIA_2023.pdf#page=17"
+      },
+      "actual": {
+        "fecha": "2023-04-26",
+        "tipo": "economico",
+        "titulo": "La ASFI interviene Banco Fassil y dispone la transferencia de sus depósitos",
+        "url": "https://www.asfi.gob.bo/sites/default/files/2025-07/MEMORIA_2023.pdf#page=17",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://historico.abi.bo/index.php/noticias/gobierno/36-notas/noticias/economia/36369-la-asfi-interviene-el-banco-fassil-y-ratifica-que-los-ahorros-de-los-depositantes-estan-protegidos",
+        "id": "suceso-261",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-262",
+      "anterior": {
+        "fecha": "2023-05",
+        "tipo": "economico",
+        "titulo": "Se promulga una ley que habilita operaciones del Banco Central con oro para fortalecer reservas",
+        "url": "https://www.lexivox.org/norms/BO-L-N1503.html"
+      },
+      "actual": {
+        "fecha": "2023-05-05",
+        "tipo": "economico",
+        "titulo": "Se promulga una ley que habilita operaciones del Banco Central con oro para fortalecer reservas",
+        "url": "https://www.lexivox.org/norms/BO-L-N1503.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N1503.html",
+        "id": "suceso-262",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-263",
+      "anterior": {
+        "fecha": "2023-09",
+        "tipo": "internacional",
+        "titulo": "La CIDH publica el seguimiento de sus recomendaciones sobre la crisis de 2019",
+        "url": "https://www.oas.org/es/cidh/informes/pdfs/2023/Informe_Seguimiento_GIEI-Bolivia_ES.pdf"
+      },
+      "actual": {
+        "fecha": "2023-10-04",
+        "tipo": "internacional",
+        "titulo": "La CIDH publica el seguimiento de sus recomendaciones sobre la crisis de 2019",
+        "url": "https://www.oas.org/es/cidh/informes/pdfs/2023/Informe_Seguimiento_GIEI-Bolivia_ES.pdf",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/prensa/comunicados/2023/238.asp",
+        "nota_fecha": "Publicación anunciada el 4 de octubre; el informe fue aprobado el 18 de septiembre.",
+        "id": "suceso-263",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-264",
+      "anterior": {
+        "fecha": "2024",
+        "tipo": "economico",
+        "titulo": "La escasez de combustibles genera filas y dificultades de abastecimiento",
+        "url": "https://unitel.bo/noticias/politica/que-paso-el-2024-las-claves-del-ano-que-se-va-y-lo-que-viene-en-2025-BD14531088"
+      },
+      "actual": {
+        "fecha": "2024",
+        "tipo": "economico",
+        "titulo": "La escasez de combustibles genera filas y dificultades de abastecimiento",
+        "url": "https://unitel.bo/noticias/politica/que-paso-el-2024-las-claves-del-ano-que-se-va-y-lo-que-viene-en-2025-BD14531088",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://unitel.bo/noticias/politica/que-paso-el-2024-las-claves-del-ano-que-se-va-y-lo-que-viene-en-2025-BD14531088",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-264",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-267",
+      "anterior": {
+        "fecha": "2024-07",
+        "tipo": "internacional",
+        "titulo": "Bolivia completa la ratificación de su adhesión al Mercosur",
+        "url": "https://es.wikipedia.org/wiki/Mercosur"
+      },
+      "actual": {
+        "fecha": "2024-07-04",
+        "tipo": "internacional",
+        "titulo": "Bolivia completa la ratificación de su adhesión al Mercosur",
+        "url": "https://es.wikipedia.org/wiki/Mercosur",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://cancilleria.gob.bo/mre/2024/07/05/16383/",
+        "id": "suceso-267",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-269",
+      "anterior": {
+        "fecha": "2024-11",
+        "tipo": "social",
+        "titulo": "Bloqueos y protestas afectan varias regiones del país",
+        "url": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2024-2025"
+      },
+      "actual": {
+        "fecha": "2024-10-14",
+        "tipo": "social",
+        "titulo": "Seguidores de Evo Morales inician bloqueos de carreteras",
+        "url": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2024-2025",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-defensorial-24-di%CC%81assituacio%CC%81n-de-conflictividad-en-bolivia-entre-octubre-y-noviembre-de-2024.pdf#page=30",
+        "id": "suceso-269",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-271",
+      "anterior": {
+        "fecha": "2025",
+        "tipo": "politico",
+        "titulo": "Evo Morales queda fuera de la papeleta de las elecciones generales",
+        "url": "https://apnews.com/article/8fa148f61cadaf4b59a5e9bbd91b1349"
+      },
+      "actual": {
+        "fecha": "2025-05-20",
+        "tipo": "politico",
+        "titulo": "El TSE confirma que Evo Morales queda fuera de las elecciones generales al no inscribir su candidatura",
+        "url": "https://apnews.com/article/8fa148f61cadaf4b59a5e9bbd91b1349",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://efe.com/mundo/2025-05-20/evo-morales-candidatura-elecciones-bolivia/",
+        "id": "suceso-271",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-272",
+      "anterior": {
+        "fecha": "2025",
+        "tipo": "social",
+        "titulo": "Fuertes lluvias afectan a familias en varios departamentos del país",
+        "url": "https://hemeroteca.larazon.bo/sociedad/2025/05/07/las-lluvias-golpearon-este-ano-500-000-familias-mas-que-en-2024/"
+      },
+      "actual": {
+        "fecha": "2025-03-26",
+        "tipo": "social",
+        "titulo": "Arce declara emergencia nacional ante las inundaciones que afectan a varios departamentos",
+        "url": "https://hemeroteca.larazon.bo/sociedad/2025/05/07/las-lluvias-golpearon-este-ano-500-000-familias-mas-que-en-2024/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://noticiasfides.com/nacional/sociedad/presidente-arce-emite-decreto-para-declarar-al-pais-en-emergencia-nacional-por-inundaciones",
+        "id": "suceso-272",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-273",
+      "anterior": {
+        "fecha": "2025",
+        "tipo": "social",
+        "titulo": "La Defensoría registra conflictos en el país por abastecimiento, costo de vida y demandas laborales",
+        "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblobolivia-atraveso-841-conflictos-en-2025-con-mayor-afectacion-a-derechos-economicos-y-laborales"
+      },
+      "actual": {
+        "fecha": "2025",
+        "tipo": "social",
+        "titulo": "La Defensoría registra conflictos en el país por abastecimiento, costo de vida y demandas laborales",
+        "url": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblobolivia-atraveso-841-conflictos-en-2025-con-mayor-afectacion-a-derechos-economicos-y-laborales",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://www.defensoria.gob.bo/noticias/defensoria-del-pueblobolivia-atraveso-841-conflictos-en-2025-con-mayor-afectacion-a-derechos-economicos-y-laborales",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-273",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-274",
+      "anterior": {
+        "fecha": "2025",
+        "tipo": "economico",
+        "titulo": "La escasez de combustibles y divisas marca la agenda económica",
+        "url": "https://es.wikipedia.org/wiki/Econom%C3%ADa_de_Bolivia"
+      },
+      "actual": {
+        "fecha": "2025",
+        "tipo": "economico",
+        "titulo": "La escasez de combustibles y divisas marca la agenda económica",
+        "url": "https://es.wikipedia.org/wiki/Econom%C3%ADa_de_Bolivia",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Econom%C3%ADa_de_Bolivia",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-274",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-275",
+      "anterior": {
+        "fecha": "2025",
+        "tipo": "economico",
+        "titulo": "La inflación se acelera y el costo de vida se convierte en un asunto central de la campaña",
+        "url": "https://efe.com/economia/2026-01-01/bolivia-economia-2025-2/"
+      },
+      "actual": {
+        "fecha": "2025",
+        "tipo": "economico",
+        "titulo": "La inflación se acelera y el costo de vida se convierte en un asunto central de la campaña",
+        "url": "https://efe.com/economia/2026-01-01/bolivia-economia-2025-2/",
+        "naturaleza": "balance_anual",
+        "precision": "anio",
+        "fuente_fecha": "https://efe.com/economia/2026-01-01/bolivia-economia-2025-2/",
+        "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
+        "id": "suceso-275",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-276",
+      "anterior": {
+        "fecha": "2025-01",
+        "tipo": "internacional",
+        "titulo": "Bolivia participa en los BRICS como país socio",
+        "url": "https://cancilleria.gob.bo/mre/2025/07/10/21919/"
+      },
+      "actual": {
+        "fecha": "2025-01-01",
+        "tipo": "internacional",
+        "titulo": "Bolivia participa en los BRICS como país socio",
+        "url": "https://cancilleria.gob.bo/mre/2025/07/10/21919/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://historico.abi.bo/index.php/noticias/economia/59098-bolivia-ingresa-este-1-de-enero-como-socio-formal-a-los-brics-y-abre-oportunidades-de-desarrollo-y-mercado",
+        "id": "suceso-276",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-277",
+      "anterior": {
+        "fecha": "2025-06",
+        "tipo": "social",
+        "titulo": "Los enfrentamientos en Llallagua dejan policías fallecidos",
+        "url": "https://es.wikipedia.org/wiki/Enfrentamientos_en_Llallagua_de_2025"
+      },
+      "actual": {
+        "fecha": "2025-06-10",
+        "tipo": "social",
+        "titulo": "Estallan enfrentamientos en Llallagua con saqueos, personas heridas y daños a dependencias policiales",
+        "url": "https://es.wikipedia.org/wiki/Enfrentamientos_en_Llallagua_de_2025",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-preliminar-situacion-de-conflictividad-en-bolivia-junio-2025.pdf#page=51",
+        "id": "suceso-277",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-282",
+      "anterior": {
+        "fecha": "2026-01",
+        "tipo": "economico",
+        "titulo": "Tras protestas y negociaciones, el gobierno sustituye el Decreto 5503 por el 5516 y mantiene los nuevos precios de los combustibles",
+        "url": "https://larazon.bo/economia-y-empresa/2026/07/10/del-tipo-de-cambio-al-pge-las-30-medidas-que-aplico-el-gobierno-en-siete-meses/"
+      },
+      "actual": {
+        "fecha": "2026-01-13",
+        "tipo": "economico",
+        "titulo": "Tras protestas y negociaciones, el gobierno sustituye el Decreto 5503 por el 5516 y mantiene los nuevos precios de los combustibles",
+        "url": "https://larazon.bo/economia-y-empresa/2026/07/10/del-tipo-de-cambio-al-pge-las-30-medidas-que-aplico-el-gobierno-en-siete-meses/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://economiayfinanzas.gob.bo/sites/default/files/2026-01/Informe%20%E2%80%9CDe%20la%20crisis%20a%20la%20estabilidad%20econo%CC%81mica%E2%80%9D.pdf#page=7",
+        "id": "suceso-282",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-283",
+      "anterior": {
+        "fecha": "2026-03",
+        "tipo": "internacional",
+        "titulo": "Capturan en Santa Cruz al uruguayo Sebastián Marset en una operación que culmina en su traslado a Estados Unidos",
+        "url": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Marset"
+      },
+      "actual": {
+        "fecha": "2026-03-13",
+        "tipo": "internacional",
+        "titulo": "Capturan en Santa Cruz al uruguayo Sebastián Marset en una operación que culmina en su traslado a Estados Unidos",
+        "url": "https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Marset",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://eldeber.com.bo/santa-cruz/captura-santa-cruz-sebastian-marset-trasladado-agentes-dea-estados-unidos_1773409654",
+        "id": "suceso-283",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-284",
+      "anterior": {
+        "fecha": "2026-03",
+        "tipo": "internacional",
+        "titulo": "Rodrigo Paz se reúne con Donald Trump en Washington en el marco de un acercamiento bilateral",
+        "url": "https://elpais.com/america/2026-03-08/rodrigo-paz-recupera-en-washington-un-crucifijo-que-su-padre-entrego-a-bush-y-sella-asi-el-deshielo-con-estados-unidos.html"
+      },
+      "actual": {
+        "fecha": "2026-03-07",
+        "tipo": "internacional",
+        "titulo": "Rodrigo Paz participa en Miami en la cumbre Escudo de las Américas y se reúne con Marco Rubio",
+        "url": "https://elpais.com/america/2026-03-08/rodrigo-paz-recupera-en-washington-un-crucifijo-que-su-padre-entrego-a-bush-y-sella-asi-el-deshielo-con-estados-unidos.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/america/2026-03-08/rodrigo-paz-recupera-en-washington-un-crucifijo-que-su-padre-entrego-a-bush-y-sella-asi-el-deshielo-con-estados-unidos.html",
+        "id": "suceso-284",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-286",
+      "anterior": {
+        "fecha": "2026-04",
+        "tipo": "social",
+        "titulo": "Organizaciones indígenas del oriente inician una marcha para pedir la derogación de la Ley 1720",
+        "url": "https://www.defensoria.gob.bo/uploads/files/segundo-reporte-preliminar-sobre-la-conflictividad-social-en-bolivia-del-1%C2%B0-de-mayo-al-2-de-junio-2026.pdf#page=8"
+      },
+      "actual": {
+        "fecha": "2026-04-08",
+        "tipo": "social",
+        "titulo": "Organizaciones indígenas del oriente inician una marcha para pedir la derogación de la Ley 1720",
+        "url": "https://www.defensoria.gob.bo/uploads/files/segundo-reporte-preliminar-sobre-la-conflictividad-social-en-bolivia-del-1%C2%B0-de-mayo-al-2-de-junio-2026.pdf#page=8",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://eju.tv/2026/05/las-reflexiones-que-deja-la-marcha-campesina-e-indigena-contra-la-ley-1720/",
+        "id": "suceso-286",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-287",
+      "anterior": {
+        "fecha": "2026-04",
+        "tipo": "politico",
+        "titulo": "Segundas vueltas departamentales completan la elección de gobernadores donde no hubo ganador en marzo",
+        "url": "https://www.oep.org.bo/elecciones-subnacionales-2026/elecciones-subnacionales-2026-2v/"
+      },
+      "actual": {
+        "fecha": "2026-04-19",
+        "tipo": "politico",
+        "titulo": "Segundas vueltas departamentales completan la elección de gobernadores donde no hubo ganador en marzo",
+        "url": "https://www.oep.org.bo/elecciones-subnacionales-2026/elecciones-subnacionales-2026-2v/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://web.oep.org.bo/wp-content/uploads/2026/03/31-03-2026-Calendario-Electoral-Sub-Nac-2da-V2.pdf#page=3",
+        "id": "suceso-287",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-288",
+      "anterior": {
+        "fecha": "2026-05",
+        "tipo": "social",
+        "titulo": "Comienzan movilizaciones y bloqueos de carreteras con epicentro en La Paz y El Alto",
+        "url": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2026"
+      },
+      "actual": {
+        "fecha": "2026-05-01",
+        "tipo": "social",
+        "titulo": "La COB convoca un paro indefinido y comienza la ola de protestas de mayo",
+        "url": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2026",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://es.wikipedia.org/wiki/Protestas_en_Bolivia_de_2026",
+        "nota_fecha": "La convocatoria del 1 de mayo precedió a la intensificación de los bloqueos el día 4.",
+        "id": "suceso-288",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-290",
+      "anterior": {
+        "fecha": "2026-07",
+        "tipo": "internacional",
+        "titulo": "España y Bolivia dan aplicación provisional al acuerdo de reciprocidad para el voto municipal",
+        "url": "https://www.boe.es/eli/es/res/2026/07/08/%282%29"
+      },
+      "actual": {
+        "fecha": "2026-06-22",
+        "tipo": "internacional",
+        "titulo": "Bolivia notifica a Naciones Unidas el estado de excepción declarado por el Decreto 5636",
+        "url": "https://www.boe.es/eli/es/res/2026/07/08/%282%29",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://www.boe.es/eli/es/res/2026/07/08/(2)",
+        "nota_fecha": "La fuente citada no corresponde a un acuerdo de voto municipal; se corrige el acontecimiento.",
+        "id": "suceso-290",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-291",
+      "anterior": {
+        "fecha": "2026-11",
+        "tipo": "economico",
+        "titulo": "El Gobierno anuncia un acuerdo técnico con el FMI en el marco de la revisión del programa de financiamiento",
+        "url": "https://economiayfinanzas.gob.bo/node/24923"
+      },
+      "actual": {
+        "fecha": "2026-11-25",
+        "tipo": "economico",
+        "titulo": "El Gobierno anuncia un acuerdo técnico con el FMI en el marco de la revisión del programa de financiamiento",
+        "url": "https://economiayfinanzas.gob.bo/node/24923",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://unitel.bo/noticias/economia/bolivia-aprueba-el-primer-examen-de-las-reformas-y-el-fmi-analiza-el-segundo-desembolso-de-us-212-millones-DG25101112",
+        "id": "suceso-291",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-292",
+      "anterior": {
+        "fecha": "2026-12",
+        "tipo": "internacional",
+        "titulo": "El Gobierno presenta una hoja de ruta para completar su incorporación al Mercosur hasta 2028",
+        "url": "https://cancilleria.gob.bo/mre/2026/12/03/26625/"
+      },
+      "actual": {
+        "fecha": "2026-12-03",
+        "tipo": "internacional",
+        "titulo": "El Gobierno presenta una hoja de ruta para completar su incorporación al Mercosur hasta 2028",
+        "url": "https://cancilleria.gob.bo/mre/2026/12/03/26625/",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://cancilleria.gob.bo/mre/2026/12/03/26625/",
+        "id": "suceso-292",
+        "revisado": "2026-12-12"
+      }
+    },
+    {
+      "id": "suceso-293",
+      "anterior": {
+        "fecha": "2026-12",
+        "tipo": "economico",
+        "titulo": "La caída de las exportaciones de gas centra el debate sobre el impulso a la minería",
+        "url": "https://elpais.com/america/2026-12-08/bolivia-apunta-a-la-mineria-para-salir-de-la-crisis-por-la-caida-de-las-exportaciones-de-gas.html"
+      },
+      "actual": {
+        "fecha": "2026-12-08",
+        "tipo": "economico",
+        "titulo": "Un reportaje documenta la apuesta por la minería ante la caída de las exportaciones de gas",
+        "url": "https://elpais.com/america/2026-12-08/bolivia-apunta-a-la-mineria-para-salir-de-la-crisis-por-la-caida-de-las-exportaciones-de-gas.html",
+        "naturaleza": "hito",
+        "precision": "dia",
+        "fuente_fecha": "https://elpais.com/america/2026-12-08/bolivia-apunta-a-la-mineria-para-salir-de-la-crisis-por-la-caida-de-las-exportaciones-de-gas.html",
+        "nota_fecha": "Fecha de publicación del análisis, no inicio de la caída del gas.",
+        "id": "suceso-293",
+        "revisado": "2026-12-12"
+      }
+    }
+  ]
+}

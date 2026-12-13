@@ -1,4 +1,34 @@
-  <section class="atlas-timeline" aria-labelledby="timeline-title">
-   <div class="timeline-heading"><h3 id="timeline-title">Sucesos políticos e hitos</h3><div id="timeline-switch" role="group" aria-label="Cambiar línea de tiempo"></div></div>
-   <div class="timeline-empty" id="timeline-empty" role="status" aria-live="polite"><span>Sin sucesos configurados</span></div>
-  </section>
+---
+import {eventTypes} from '../lib/cronologia.js';
+const factors = Object.entries(eventTypes).map(([key,type])=>[key,type.plural]);
+---
+<section id="history" aria-label="Cronología de Bolivia" hidden>
+ <div class="history-top">
+  <h2>Legislatura <span id="term"></span></h2>
+ </div>
+ <div class="scales">
+  <div id="years-scroll">
+   <div class="tracks">
+    {[['sucesos','Sucesos'],['leyes','Leyes, proyectos de ley y censuras a ministros']].map(([id,label])=>
+     <div class="track" role="group" aria-label={label} data-track={id}></div>
+    )}
+    <div class="ticks" aria-hidden="true"></div>
+   </div>
+  </div>
+  <div class="factor-picker">
+   <button id="factor-toggle" type="button" aria-label="Filtrar sucesos" aria-expanded="false" aria-controls="factor-options">
+    <svg viewBox="0 0 20 20" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m4 7 6 6 6-6"/></svg>
+   </button>
+   <button id="expand-years" type="button" aria-label="Ver registros del año" title="Ver registros del año" aria-expanded="false" aria-controls="history-detail">
+    <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5h11M5 10h11M5 15h11M2 5h1M2 10h1M2 15h1"/></svg>
+   </button>
+   <fieldset id="factor-options" hidden>
+    <legend class="sr-only">Filtrar sucesos</legend>
+    {factors.filter(([key])=>key!=='censura').map(([key,label])=><label><input type="checkbox" value={key} checked/>{label}</label>)}
+    <button type="button" id="all-factors">Mostrar todos</button>
+   </fieldset>
+  </div>
+ </div>
+ <div id="history-tooltip" role="tooltip" hidden><small></small><strong></strong></div>
+ <div id="history-detail" aria-live="polite" hidden></div>
+</section>
