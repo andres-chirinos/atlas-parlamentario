@@ -5,6 +5,7 @@ import {filterPeople,periodForYear,seatPositions,safeURL} from '../src/lib/model
 import {eventDateLabel,eventYears,compareEvents,validDate,periodForRecord,yearsForPeriod} from '../src/lib/cronologia.js';
 import {venueForYear,planForVenue} from '../src/lib/recintos.js';
 import {partyInfo,partyKey} from '../src/lib/partidos.js';
+import {loadOdknBundle,parseCsv,renderSafeMarkdown} from '../src/lib/odkn.js';
 const load=async path=>JSON.parse(await readFile(new URL(`../public/${path}`,import.meta.url),'utf8'));
 const manifest=await load('data/manifest.json');
 const periods=await Promise.all(manifest.gestiones.map(p=>load(p.archivo)));
@@ -301,5 +302,80 @@ test('conjuntos de calidad, recintos y catálogo legislativo tienen esquemas vá
   assert.ok(Number.isInteger(row.anio)&&row.comision.trim()&&row.nombre.trim()&&safeURL(row.url));
  }
 });
+
+test('loadOdknBundle carga el paquete ODKN v0.4 completo con contratos Plane 0 y sidecars Plane 2',()=>{
+ const bundle=loadOdknBundle();
+ assert.equal(bundle.root.okfVersion,'0.3');
+ assert.equal(bundle.root.license,'CC-BY-4.0');
+ assert.equal(bundle.root.xOdkn.tlpCeiling,'TLP:CLEAR');
+ assert.equal(bundle.root.xOdkn.typeMap.Classification,'data');
+ assert.equal(bundle.root.xOdkn.typeMap.Crosswalk,'data');
+
+ assert.equal(bundle.datasets.length,6);
+ assert.equal(bundle.classifications.length,3);
+ assert.equal(bundle.crosswalks.length,2);
+ assert.equal(bundle.variables.length,6);
+ assert.equal(bundle.rules.length,5);
+ assert.equal(bundle.computations.length,2);
+ assert.equal(bundle.stats.totalConcepts,24);
+
+ assert.equal(bundle.stats.policyCount,6);
+ assert.equal(bundle.stats.accessCount,6);
+ assert.equal(bundle.stats.driftCount,11);
+ assert.equal(bundle.sidecars.driftRun.concepts_checked,11);
+ assert.equal(bundle.sidecars.driftRun.drifted_count,0);
+ assert.equal(bundle.sidecars.driftRun.error_count,0);
+ assert.equal(bundle.stats.allNoPersonalData,true);
+ assert.equal(bundle.stats.accessTier,'L0');
+ assert.ok(bundle.log.length>=4);
+ assert.equal(bundle.log[0].date,'2026-12-13');
+
+ for(const ds of bundle.datasets){
+  assert.ok(ds.contracts.length>=1,`Dataset sin contratos Plane 0: ${ds.id}`);
+  assert.ok(ds.contracts.every(c=>c.fields.length>0),`Contrato sin campos en ${ds.id}`);
+  assert.ok(ds.spatial&&ds.spatial.ref.includes('Q750'),`Dataset sin vínculo Q750: ${ds.id}`);
+  assert.equal(ds.policy?.access_tier_hint,'L0');
+  assert.equal(ds.policy?.client_guardrails?.has_personal_data,false);
+  assert.equal(ds.drift?.status,'ok');
+  assert.ok(ds.totalRows>0,`Dataset sin filas perfiladas: ${ds.id}`);
+  assert.deepEqual(ds.maturity,{discovery:true,contract:true,lineage:true,semantics:true});
+ }
+
+ const fuerzas=bundle.classifications.find(c=>c.slug==='fuerzas_politicas');
+ assert.ok(fuerzas?.table);
+ assert.equal(fuerzas.table.rowCount,49);
+ const ap1993=fuerzas.table.rows.find(r=>r.code==='AP-1993');
+ const ap2025=fuerzas.table.rows.find(r=>r.code==='AP-2025');
+ assert.ok(ap1993&&ap2025);
+ assert.equal(ap1993.valid_from,'1993-06-06');
+ assert.equal(ap1993.valid_to,'1997-08-06');
+ assert.equal(ap2025.valid_from,'2025-08-17');
+
+ const homologacion=bundle.crosswalks.find(c=>c.slug==='homologacion_siglas_historicas');
+ assert.ok(homologacion?.table&&homologacion.table.rowCount===11);
+ assert.equal(homologacion.maturity.lineage,true);
+ const reforma=bundle.crosswalks.find(c=>c.slug==='reforma_senado_2009');
+ assert.ok(reforma?.table&&reforma.table.rowCount===3);
+
+ for(const v of bundle.variables){
+  assert.ok(v.binding?.resourceName&&v.binding?.fieldName,`Variable sin enlace a datapackage: ${v.id}`);
+  assert.ok(v.conformsTo?.path,`Variable sin dct:conformsTo: ${v.id}`);
+ }
+ for(const comp of bundle.computations){
+  assert.equal(comp.runtime,'python');
+  assert.ok(comp.codeBlock?.code.includes('def '),`Cómputo sin bloque Python: ${comp.id}`);
+ }
+});
+
+test('renderSafeMarkdown escapa HTML crudo y parseCsv respeta comillas con comas',()=>{
+ const {html}=renderSafeMarkdown('# Título\n\nTexto con <script>alert(1)</script> y [malicioso](javascript:alert(2)).');
+ assert.doesNotMatch(html,/<script>/i);
+ assert.match(html,/&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
+ assert.doesNotMatch(html,/javascript:/i);
+ const parsed=parseCsv('a,b\n1,"dos, con ""comillas"""\n');
+ assert.equal(parsed.rowCount,1);
+ assert.equal(parsed.rows[0].b,'dos, con "comillas"');
+});
+
 
 
