@@ -125,6 +125,30 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1982-10",
+    "tipo": "politico",
+    "titulo": "La justicia militar abre un proceso de honor contra antiguos jefes del Ejército",
+    "url": "https://elpais.com/diario/1982/10/31/internacional/404866817_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1982/10/31/internacional/404866817_850215.html",
+    "id": "ep-77",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1982-10-31. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1982-10",
+    "tipo": "politico",
+    "titulo": "Las autoridades detienen a un militante neofascista vinculado a un plan contra Siles Zuazo",
+    "url": "https://elpais.com/diario/1982/10/24/internacional/404262011_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1982/10/24/internacional/404262011_850215.html",
+    "id": "ep-72",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1982-10-24. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1982-10-05",
     "tipo": "politico",
     "titulo": "El Congreso elige a Hernán Siles Zuazo y Jaime Paz Zamora",
@@ -215,6 +239,18 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1983-01",
+    "tipo": "politico",
+    "titulo": "Estalla la primera crisis interna del gobierno de la UDP",
+    "url": "https://elpais.com/diario/1983/01/10/internacional/411001209_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/01/10/internacional/411001209_850215.html",
+    "id": "ep-86",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-01-10. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-416",
     "fecha": "1983-02",
     "tipo": "censura",
@@ -224,6 +260,18 @@
     "naturaleza": "hito",
     "precision": "mes",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1983-02",
+    "tipo": "economico",
+    "titulo": "Bolivia inicia gestiones para renegociar su deuda externa",
+    "url": "https://elpais.com/diario/1983/02/23/economia/414802812_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/02/23/economia/414802812_850215.html",
+    "id": "ep-103",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-02-23. Se indica el mes de la noticia."
   },
   {
     "fecha": "1983-02-04",
@@ -259,6 +307,30 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1983-04",
+    "tipo": "social",
+    "titulo": "Se rompe el entendimiento entre la dirigencia de la COB y el Ejecutivo",
+    "url": "https://elpais.com/diario/1983/04/29/internacional/420415214_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/04/29/internacional/420415214_850215.html",
+    "id": "ep-111",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-04-29. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1983-05",
+    "tipo": "politico",
+    "titulo": "La detención de un alto mando militar genera tensión en La Paz",
+    "url": "https://elpais.com/diario/1983/05/23/internacional/422488807_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/05/23/internacional/422488807_850215.html",
+    "id": "ep-116",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-05-23. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-418",
     "fecha": "1983-05-17",
     "tipo": "internacional",
@@ -268,6 +340,18 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1983-06",
+    "tipo": "politico",
+    "titulo": "Siles rechaza convocar elecciones municipales durante la gestión",
+    "url": "https://elpais.com/diario/1983/06/13/internacional/424303215_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/06/13/internacional/424303215_850215.html",
+    "id": "ep-117",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-06-13. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-419",
@@ -281,15 +365,16 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "1983-08-06",
-    "tipo": "social",
-    "titulo": "Se forma el Grupo Femenino Bolivia, conjunto de música folclórica",
-    "url": "https://mail.historia.com.bo/1983",
+    "fecha": "1983-08",
+    "tipo": "politico",
+    "titulo": "Siles descarta integrar a los sindicatos en el gabinete",
+    "url": "https://elpais.com/diario/1983/08/18/internacional/430005607_850215.html",
     "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://www.historia.com.bo/1983/agosto/6/fundacion-del-grupo-femenino-bolivia",
-    "id": "suceso-013",
-    "revisado": "2026-12-12"
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/08/18/internacional/430005607_850215.html",
+    "id": "ep-129",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-08-18. Se indica el mes de la noticia."
   },
   {
     "fecha": "1983-09-24",
@@ -302,6 +387,30 @@
     "nota_fecha": "Ceremonia de 1983; distinta de la inauguración operativa citada para julio de 1984.",
     "id": "suceso-010",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1983-10",
+    "tipo": "economico",
+    "titulo": "El Gobierno plantea recurrir al FMI para afrontar la crisis",
+    "url": "https://elpais.com/diario/1983/10/11/economia/434674807_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/10/11/economia/434674807_850215.html",
+    "id": "ep-133",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-10-11. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1983-10",
+    "tipo": "politico",
+    "titulo": "Salen a la luz preparativos para interrumpir el orden constitucional",
+    "url": "https://elpais.com/diario/1983/10/14/internacional/434934006_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/10/14/internacional/434934006_850215.html",
+    "id": "ep-134",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-10-14. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-422",
@@ -337,6 +446,18 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1983-12",
+    "tipo": "social",
+    "titulo": "La COB convoca una huelga general contra la política del Ejecutivo",
+    "url": "https://elpais.com/diario/1983/12/09/internacional/439772426_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1983/12/09/internacional/439772426_850215.html",
+    "id": "ep-143",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1983-12-09. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-296",
     "fecha": "1983-12-14",
     "tipo": "politico",
@@ -357,6 +478,30 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1984-02",
+    "tipo": "politico",
+    "titulo": "Las Fuerzas Armadas ratifican su respaldo al orden constitucional",
+    "url": "https://elpais.com/diario/1984/02/18/internacional/445906817_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/02/18/internacional/445906817_850215.html",
+    "id": "ep-156",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-02-18. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-02",
+    "tipo": "social",
+    "titulo": "La COB suspende la convocatoria a una huelga nacional",
+    "url": "https://elpais.com/diario/1984/02/22/internacional/446252411_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/02/22/internacional/446252411_850215.html",
+    "id": "ep-157",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-02-22. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-424",
@@ -405,6 +550,42 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1984-04",
+    "tipo": "politico",
+    "titulo": "Renuncias ministeriales abren una crisis en el gabinete de Siles",
+    "url": "https://elpais.com/diario/1984/04/08/internacional/450223217_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/04/08/internacional/450223217_850215.html",
+    "id": "ep-166",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-04-08. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-04",
+    "tipo": "social",
+    "titulo": "Juan Lechín anuncia su salida de la conducción sindical",
+    "url": "https://elpais.com/diario/1984/04/18/internacional/451087212_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/04/18/internacional/451087212_850215.html",
+    "id": "ep-171",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-04-18. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-04",
+    "tipo": "politico",
+    "titulo": "El Ejecutivo anuncia un proceso contra el general Haroldo Pinto por rebeldía",
+    "url": "https://elpais.com/diario/1984/04/26/internacional/451778405_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/04/26/internacional/451778405_850215.html",
+    "id": "ep-177",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-04-26. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-426",
     "fecha": "1984-04-11",
     "tipo": "politico",
@@ -449,6 +630,18 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1984-05",
+    "tipo": "social",
+    "titulo": "La COB rompe las conversaciones con el Gobierno sobre la crisis económica",
+    "url": "https://elpais.com/diario/1984/05/06/internacional/452642416_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/05/06/internacional/452642416_850215.html",
+    "id": "ep-185",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-05-06. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1984-05-30",
     "tipo": "economico",
     "titulo": "El Gobierno anuncia una moratoria en los pagos a bancos extranjeros",
@@ -482,16 +675,40 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "1984-07-08",
+    "fecha": "1984-07",
     "tipo": "social",
-    "titulo": "Un acuerdo entre el Gobierno y la COB pone fin a la huelga general",
-    "url": "https://www.ine.gob.bo/index.php/bolivia/aspectos-historicos/",
+    "titulo": "Una movilización respalda al gobierno constitucional tras el secuestro presidencial",
+    "url": "https://elpais.com/diario/1984/07/04/internacional/457740005_850215.html",
     "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://elpais.com/diario/1984/07/09/internacional/458172001_850215.html",
-    "nota_fecha": "La referencia anterior a una toma minera en marzo de 1984 no tenía día corroborado y se confundía con las jornadas de 1985; se sustituye por este hito documentado de 1984.",
-    "id": "suceso-015",
-    "revisado": "2026-12-12"
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/07/04/internacional/457740005_850215.html",
+    "id": "ep-219",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-07-04. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-07",
+    "tipo": "social",
+    "titulo": "La COB paraliza el país pocos días después del intento de golpe",
+    "url": "https://elpais.com/diario/1984/07/06/internacional/457912804_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/07/06/internacional/457912804_850215.html",
+    "id": "ep-223",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-07-06. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-07",
+    "tipo": "politico",
+    "titulo": "Las autoridades sancionan a militares implicados en la asonada de junio",
+    "url": "https://elpais.com/diario/1984/07/21/internacional/459208815_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/07/21/internacional/459208815_850215.html",
+    "id": "ep-235",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-07-21. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-430",
@@ -538,6 +755,18 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1984-08",
+    "tipo": "politico",
+    "titulo": "El Ejército ocupa un centro de producción de cocaína en el Chapare",
+    "url": "https://elpais.com/diario/1984/08/15/internacional/461368808_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/08/15/internacional/461368808_850215.html",
+    "id": "ep-246",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-08-15. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-432",
     "fecha": "1984-08-01",
     "tipo": "social",
@@ -549,6 +778,54 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1984-09",
+    "tipo": "politico",
+    "titulo": "Los organismos de seguridad activan una alerta ante otra amenaza de golpe",
+    "url": "https://elpais.com/diario/1984/09/08/internacional/463442401_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/09/08/internacional/463442401_850215.html",
+    "id": "ep-255",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-09-08. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-09",
+    "tipo": "politico",
+    "titulo": "Legisladores exigen la salida de Siles Zuazo de la Presidencia",
+    "url": "https://elpais.com/diario/1984/09/29/internacional/465256809_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/09/29/internacional/465256809_850215.html",
+    "id": "ep-265",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-09-29. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-10",
+    "tipo": "internacional",
+    "titulo": "España acepta recibir a cinco implicados en el intento de golpe a solicitud de Bolivia y Venezuela",
+    "url": "https://elpais.com/diario/1984/10/06/internacional/465865210_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/10/06/internacional/465865210_850215.html",
+    "id": "ep-266",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-10-06. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-10",
+    "tipo": "politico",
+    "titulo": "Siles Zuazo levanta su huelga de hambre",
+    "url": "https://elpais.com/diario/1984/10/30/internacional/467938815_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/10/30/internacional/467938815_850215.html",
+    "id": "ep-278",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-10-30. Se indica el mes de la noticia."
+  },
+  {
     "id": "suceso-435",
     "fecha": "1984-10-26",
     "tipo": "politico",
@@ -558,6 +835,66 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1984-11",
+    "tipo": "social",
+    "titulo": "Una huelga nacional de 48 horas paraliza actividades en Bolivia",
+    "url": "https://elpais.com/diario/1984/11/11/internacional/468975617_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/11/11/internacional/468975617_850215.html",
+    "id": "ep-282",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-11-11. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-11",
+    "tipo": "social",
+    "titulo": "Los sindicatos pasan al paro indefinido en medio de la crisis económica",
+    "url": "https://elpais.com/diario/1984/11/15/internacional/469321204_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/11/15/internacional/469321204_850215.html",
+    "id": "ep-284",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-11-15. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-11",
+    "tipo": "politico",
+    "titulo": "El presidente acepta acortar su mandato y dejar el cargo en 1985",
+    "url": "https://elpais.com/diario/1984/11/20/internacional/469753222_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/11/20/internacional/469753222_850215.html",
+    "id": "ep-287",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-11-20. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-11",
+    "tipo": "social",
+    "titulo": "Los sindicatos suspenden la huelga general de noviembre",
+    "url": "https://elpais.com/diario/1984/11/24/internacional/470098821_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/11/24/internacional/470098821_850215.html",
+    "id": "ep-289",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-11-24. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1984-12",
+    "tipo": "politico",
+    "titulo": "La salida de varios ministros obliga a recomponer el gabinete",
+    "url": "https://elpais.com/diario/1984/12/18/internacional/472172405_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1984/12/18/internacional/472172405_850215.html",
+    "id": "ep-299",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1984-12-18. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-436",
@@ -593,17 +930,6 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "1984-12-30",
-    "tipo": "social",
-    "titulo": "Blooming gana su primer campeonato de la liga profesional",
-    "url": "https://mail.historia.com.bo/1984",
-    "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://mail.historia.com.bo/1984",
-    "id": "suceso-019",
-    "revisado": "2026-12-12"
-  },
-  {
     "id": "suceso-438",
     "fecha": "1984-12-30",
     "tipo": "politico",
@@ -613,6 +939,30 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1985-01",
+    "tipo": "politico",
+    "titulo": "Se dispone el pase a la reserva de seis comandantes insubordinados",
+    "url": "https://elpais.com/diario/1985/01/23/internacional/475282825_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/01/23/internacional/475282825_850215.html",
+    "id": "ep-310",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-01-23. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-02",
+    "tipo": "social",
+    "titulo": "El movimiento sindical convoca un paro general en febrero",
+    "url": "https://elpais.com/diario/1985/02/05/internacional/476406003_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/02/05/internacional/476406003_850215.html",
+    "id": "ep-315",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-02-05. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-439",
@@ -626,6 +976,30 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1985-03",
+    "tipo": "social",
+    "titulo": "Marchas de protesta contra la política económica llegan a la sede de gobierno",
+    "url": "https://elpais.com/diario/1985/03/05/internacional/478825214_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/03/05/internacional/478825214_850215.html",
+    "id": "ep-323",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-03-05. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-03",
+    "tipo": "politico",
+    "titulo": "El presidente ofrece a la COB participar en el gabinete",
+    "url": "https://elpais.com/diario/1985/03/17/internacional/479862003_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/03/17/internacional/479862003_850215.html",
+    "id": "ep-327",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-03-17. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1985-03-06",
     "tipo": "politico",
     "titulo": "La Ley 728 crea una sección municipal con capital en El Alto",
@@ -637,17 +1011,6 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "1985-03-24",
-    "tipo": "social",
-    "titulo": "Termina una huelga general de más de dos semanas contra la política económica de Siles Zuazo",
-    "url": "https://elpais.com/diario/1985/03/25/internacional/480553217_850215.html",
-    "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://elpais.com/diario/1985/03/25/internacional/480553217_850215.html",
-    "id": "suceso-022",
-    "revisado": "2026-12-12"
-  },
-  {
     "id": "suceso-440",
     "fecha": "1985-03-24",
     "tipo": "social",
@@ -657,6 +1020,66 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1985-04",
+    "tipo": "politico",
+    "titulo": "Víctor Paz Estenssoro se presenta como candidato a la Presidencia",
+    "url": "https://elpais.com/diario/1985/04/02/internacional/481240818_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/04/02/internacional/481240818_850215.html",
+    "id": "ep-338",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-04-02. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-07",
+    "tipo": "social",
+    "titulo": "Una ola de huelgas compromete la organización de las elecciones anticipadas",
+    "url": "https://elpais.com/diario/1985/07/01/internacional/489016820_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/07/01/internacional/489016820_850215.html",
+    "id": "ep-350",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-07-01. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-07",
+    "tipo": "politico",
+    "titulo": "El Ejecutivo convoca al Congreso para pedir que se difieran los comicios",
+    "url": "https://elpais.com/diario/1985/07/10/internacional/489794416_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/07/10/internacional/489794416_850215.html",
+    "id": "ep-358",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-07-10. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-07",
+    "tipo": "politico",
+    "titulo": "El establecimiento de relaciones con China precipita la salida del canciller boliviano",
+    "url": "https://elpais.com/diario/1985/07/15/internacional/490226411_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/07/15/internacional/490226411_850215.html",
+    "id": "ep-365",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-07-15. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-07",
+    "tipo": "politico",
+    "titulo": "La autoridad electoral anula escrutinios de mesas con irregularidades",
+    "url": "https://elpais.com/diario/1985/07/19/internacional/490572019_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/07/19/internacional/490572019_850215.html",
+    "id": "ep-375",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-07-19. Se indica el mes de la noticia."
   },
   {
     "id": "suceso-441",
@@ -681,6 +1104,53 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1985-08",
+    "tipo": "politico",
+    "titulo": "El nuevo gobierno ratifica a la cúpula militar",
+    "url": "https://elpais.com/diario/1985/08/08/internacional/492300023_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/08/08/internacional/492300023_850215.html",
+    "id": "ep-394",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-08-08. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-08",
+    "tipo": "economico",
+    "titulo": "El Ejecutivo anuncia que reanudará los pagos de la deuda externa",
+    "url": "https://elpais.com/diario/1985/08/26/economia/493855204_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/08/26/economia/493855204_850215.html",
+    "id": "ep-404",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-08-26. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-08",
+    "tipo": "politico",
+    "titulo": "Fallece Federico Kaune, ministro del Interior del nuevo gabinete",
+    "url": "https://elpais.com/diario/1985/08/27/internacional/493941622_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/08/27/internacional/493941622_850215.html",
+    "id": "ep-406",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-08-27. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-08-06",
+    "tipo": "politico",
+    "titulo": "Víctor Paz Estenssoro asume la Presidencia para su cuarto mandato",
+    "url": "https://elpais.com/diario/1985/08/07/internacional/492213620_850215.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://elpais.com/diario/1985/08/07/internacional/492213620_850215.html",
+    "id": "investidura-1985",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1985-08-29",
     "tipo": "economico",
     "titulo": "El Decreto 21060 inaugura la Nueva Política Económica",
@@ -692,15 +1162,52 @@
     "revisado": "2026-12-12"
   },
   {
-    "id": "suceso-298",
     "fecha": "1985-09",
     "tipo": "politico",
-    "titulo": "El Gobierno impone el estado de sitio durante las protestas contra el programa de ajuste",
-    "url": "https://elpais.com/diario/1985/09/21/internacional/496101627_850215.html",
-    "fuente_fecha": "https://elpais.com/diario/1985/09/21/internacional/496101627_850215.html",
+    "titulo": "El Gobierno acuartela al Ejército ante las protestas por el ajuste económico",
+    "url": "https://elpais.com/diario/1985/09/02/internacional/494460017_850215.html",
     "naturaleza": "hito",
     "precision": "mes",
-    "revisado": "2026-12-13"
+    "fuente_fecha": "https://elpais.com/diario/1985/09/02/internacional/494460017_850215.html",
+    "id": "ep-408",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-09-02. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-09",
+    "tipo": "social",
+    "titulo": "La COB convoca una huelga de dos días contra la Nueva Política Económica",
+    "url": "https://elpais.com/diario/1985/09/05/internacional/494719210_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/09/05/internacional/494719210_850215.html",
+    "id": "ep-410",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-09-05. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-09",
+    "tipo": "social",
+    "titulo": "La dirigencia sindical prolonga por tres días la huelga nacional",
+    "url": "https://elpais.com/diario/1985/09/07/internacional/494892025_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/09/07/internacional/494892025_850215.html",
+    "id": "ep-412",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-09-07. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1985-09",
+    "tipo": "social",
+    "titulo": "Las zonas mineras mantienen las protestas bajo el estado de sitio",
+    "url": "https://elpais.com/diario/1985/09/22/internacional/496188009_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/09/22/internacional/496188009_850215.html",
+    "id": "ep-417",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-09-22. Se indica el mes de la noticia."
   },
   {
     "fecha": "1985-09-19",
@@ -714,6 +1221,18 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1985-10",
+    "tipo": "social",
+    "titulo": "Termina el paro general contra las medidas de estabilización",
+    "url": "https://elpais.com/diario/1985/10/04/internacional/497228428_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/10/04/internacional/497228428_850215.html",
+    "id": "ep-421",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-10-04. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1985-10-16",
     "tipo": "politico",
     "titulo": "El MNR y ADN acuerdan el Pacto por la Democracia",
@@ -723,6 +1242,30 @@
     "fuente_fecha": "https://cebem.org/biblioteca/uploads/files/6508e8705a4841.80446769.pdf#page=36",
     "id": "suceso-026",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1985-11",
+    "tipo": "social",
+    "titulo": "Las organizaciones sindicales rechazan el plan de erradicación de cultivos de coca",
+    "url": "https://elpais.com/diario/1985/11/24/internacional/501634814_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1985/11/24/internacional/501634814_850215.html",
+    "id": "ep-423",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1985-11-24. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1986-01",
+    "tipo": "social",
+    "titulo": "Una huelga nacional de 24 horas coincide con la reorganización del gabinete",
+    "url": "https://elpais.com/diario/1986/01/24/internacional/506905224_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/01/24/internacional/506905224_850215.html",
+    "id": "ep-431",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-01-24. Se indica el mes de la noticia."
   },
   {
     "fecha": "1986-02-25",
@@ -747,6 +1290,40 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1986-05-20",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 55 millones de dólares para financiar importaciones para la reconstrucción económica",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006164",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006164",
+    "id": "bm-P006164",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1986-06-23",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para el proyecto de reciclaje de gas de Vuelta Grande",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006154",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006154",
+    "id": "bm-P006154",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1986-07",
+    "tipo": "politico",
+    "titulo": "La oposición cuestiona la legalidad del ingreso de fuerzas estadounidenses",
+    "url": "https://elpais.com/diario/1986/07/19/internacional/522108020_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/07/19/internacional/522108020_850215.html",
+    "id": "ep-442",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-07-19. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1986-07-14",
     "tipo": "internacional",
     "titulo": "Llega el contingente estadounidense para la operación antidrogas Blast Furnace",
@@ -756,6 +1333,30 @@
     "fuente_fecha": "https://elpais.com/diario/1986/10/15/internacional/529714804_850215.html",
     "id": "suceso-029",
     "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1986-08",
+    "tipo": "social",
+    "titulo": "La COB organiza un paro nacional contra la política económica del Gobierno",
+    "url": "https://elpais.com/diario/1986/08/23/internacional/525132023_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/08/23/internacional/525132023_850215.html",
+    "id": "ep-453",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-08-23. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1986-08",
+    "tipo": "social",
+    "titulo": "El Gobierno declara ilegal la huelga convocada tras el cerco a la marcha minera",
+    "url": "https://elpais.com/diario/1986/08/31/internacional/525823213_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/08/31/internacional/525823213_850215.html",
+    "id": "ep-459",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-08-31. Se indica el mes de la noticia."
   },
   {
     "fecha": "1986-08-21",
@@ -792,6 +1393,18 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1986-09",
+    "tipo": "politico",
+    "titulo": "El Ejército abre una investigación por las muertes de la expedición de Huanchaca",
+    "url": "https://elpais.com/diario/1986/09/11/internacional/526773615_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/09/11/internacional/526773615_850215.html",
+    "id": "ep-464",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-09-11. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1986-09-05",
     "tipo": "social",
     "titulo": "Noel Kempff Mercado muere en el caso Huanchaca",
@@ -801,6 +1414,18 @@
     "fuente_fecha": "https://mail.historia.com.bo/1986",
     "id": "suceso-032",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1986-10",
+    "tipo": "politico",
+    "titulo": "Una investigación del Congreso cuestiona la responsabilidad policial en el avance del narcotráfico",
+    "url": "https://elpais.com/diario/1986/10/18/internacional/529974030_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1986/10/18/internacional/529974030_850215.html",
+    "id": "ep-472",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1986-10-18. Se indica el mes de la noticia."
   },
   {
     "fecha": "1987-01-01",
@@ -814,15 +1439,39 @@
     "revisado": "2026-12-12"
   },
   {
-    "fecha": "1987-02-06",
+    "fecha": "1987-05",
     "tipo": "social",
-    "titulo": "Tarija abre la Escuela Municipal de Música y Arte Regional Pastor Achá",
-    "url": "https://mail.historia.com.bo/1987",
+    "titulo": "Juan Lechín encabeza una huelga de hambre en medio del conflicto sindical",
+    "url": "https://elpais.com/diario/1987/05/20/internacional/548460019_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1987/05/20/internacional/548460019_850215.html",
+    "id": "ep-491",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1987-05-20. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1987-05",
+    "tipo": "social",
+    "titulo": "Mineros y policías se enfrentan durante la visita de los reyes de España",
+    "url": "https://elpais.com/diario/1987/05/22/portada/548632804_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1987/05/22/portada/548632804_850215.html",
+    "id": "ep-494",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1987-05-22. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1987-05-28",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 11,5 millones de dólares para mejorar la administración de las finanzas públicas",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006160",
     "naturaleza": "hito",
     "precision": "dia",
-    "fuente_fecha": "https://elpais.bo/tarija/20190206_escuela-municipal-de-musica-regional-cumple-32-anos.html",
-    "id": "suceso-037",
-    "revisado": "2026-12-12"
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006160",
+    "id": "bm-P006160",
+    "revisado": "2026-12-13"
   },
   {
     "id": "suceso-300",
@@ -833,6 +1482,39 @@
     "fuente_fecha": "https://media.biobiochile.cl/wp-content/uploads/2015/04/Librodelmar.pdf#page=32",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1987-06-09",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 6,8 millones de dólares para rehabilitar la infraestructura eléctrica",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006163",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006163",
+    "id": "bm-P006163",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1987-06-23",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 10 millones de dólares para el Fondo Social de Emergencia",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006176",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006176",
+    "id": "bm-P006176",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1987-06-23",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 47,1 millones de dólares para un segundo crédito de importaciones para la reconstrucción",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006168",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006168",
+    "id": "bm-P006168",
     "revisado": "2026-12-13"
   },
   {
@@ -860,6 +1542,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1987-08-04",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para el desarrollo municipal de La Paz",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006165",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006165",
+    "id": "bm-P006165",
+    "revisado": "2026-12-13"
+  },
+  {
     "id": "suceso-442",
     "fecha": "1987-10",
     "tipo": "internacional",
@@ -873,17 +1566,6 @@
   {
     "fecha": "1987-12-06",
     "tipo": "politico",
-    "titulo": "Humberto Coronel gana las elecciones municipales en Cochabamba",
-    "url": "https://es.wikipedia.org/wiki/Humberto_Coronel",
-    "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://web.oep.org.bo/wp-content/uploads/2017/03/Atlas_Electoral_tomo-III_Cap_I.pdf#page=46",
-    "id": "suceso-033",
-    "revisado": "2026-12-12"
-  },
-  {
-    "fecha": "1987-12-06",
-    "tipo": "politico",
     "titulo": "Se celebran comicios municipales directos en el país",
     "url": "https://gacetaoficialdebolivia.gob.bo/normas/descargarPdf/18051#page=1",
     "naturaleza": "hito",
@@ -891,6 +1573,29 @@
     "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/descargarPdf/18051#page=1",
     "id": "suceso-039",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1988-03",
+    "tipo": "social",
+    "titulo": "Huelgas y marchas contra la crisis económica afectan a varios sectores del país",
+    "url": "https://elpais.com/diario/1988/03/16/internacional/574470003_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1988/03/16/internacional/574470003_850215.html",
+    "id": "ep-531",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1988-03-16. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1988-03-01",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 27 millones de dólares para la segunda fase del Fondo Social de Emergencia",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006175",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006175",
+    "id": "bm-P006175",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1988-03-18",
@@ -902,6 +1607,17 @@
     "fuente_fecha": "https://documents1.worldbank.org/curated/en/609961468741324433/pdf/multi0page.pdf#page=9",
     "id": "suceso-040",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1988-06-16",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 70 millones de dólares para el ajuste del sector financiero",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006159",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006159",
+    "id": "bm-P006159",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1988-07-19",
@@ -948,6 +1664,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1988-12-22",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 9,7 millones de dólares para fortalecer la gestión económica del Estado",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006170",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006170",
+    "id": "bm-P006170",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1989",
     "tipo": "economico",
     "titulo": "El PIB real boliviano registra un crecimiento reducido",
@@ -960,6 +1687,42 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1989-01",
+    "tipo": "politico",
+    "titulo": "Una denuncia de protección al narcotráfico alcanza al canciller boliviano",
+    "url": "https://elpais.com/diario/1989/01/15/internacional/600822002_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1989/01/15/internacional/600822002_850215.html",
+    "id": "ep-561",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1989-01-15. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1989-04",
+    "tipo": "social",
+    "titulo": "Se rompe la negociación entre los mineros relocalizados en huelga y el Gobierno",
+    "url": "https://elpais.com/diario/1989/04/23/internacional/609285609_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1989/04/23/internacional/609285609_850215.html",
+    "id": "ep-568",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1989-04-23. Se indica el mes de la noticia."
+  },
+  {
+    "fecha": "1989-05",
+    "tipo": "social",
+    "titulo": "La Policía entra en huelga en vísperas de las elecciones generales",
+    "url": "https://elpais.com/diario/1989/05/06/internacional/610408809_850215.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "fuente_fecha": "https://elpais.com/diario/1989/05/06/internacional/610408809_850215.html",
+    "id": "ep-575",
+    "revisado": "2026-12-13",
+    "nota_fecha": "Cobertura de El País del 1989-05-06. Se indica el mes de la noticia."
+  },
+  {
     "fecha": "1989-05-07",
     "tipo": "politico",
     "titulo": "Gonzalo Sánchez de Lozada obtiene la primera mayoría relativa en las elecciones generales",
@@ -969,6 +1732,28 @@
     "fuente_fecha": "https://mail.historia.com.bo/1989",
     "id": "suceso-049",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1989-05-11",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 35 millones de dólares para rehabilitar el sector minero",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006161",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006161",
+    "id": "bm-P006161",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1989-05-11",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 37 millones de dólares para los corredores de exportación",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006167",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006167",
+    "id": "bm-P006167",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1989-08-02",
@@ -1027,6 +1812,28 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1990-02-08",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para el desarrollo integrado de los servicios de salud",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006166",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006166",
+    "id": "bm-P006166",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1990-03-29",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 35 millones de dólares para el desarrollo de las tierras bajas del oriente",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006152",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006152",
+    "id": "bm-P006152",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1990-04-22",
     "tipo": "internacional",
     "titulo": "Jaime Paz Zamora inicia su visita a España para tratar la cooperación bilateral",
@@ -1038,6 +1845,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1990-04-24",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para el Fondo de Inversión Social",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006182",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006182",
+    "id": "bm-P006182",
+    "revisado": "2026-12-13"
+  },
+  {
     "id": "suceso-322",
     "fecha": "1990-05-14",
     "tipo": "internacional",
@@ -1046,6 +1864,17 @@
     "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/22716",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1990-05-17",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 16,1 millones de dólares para el desarrollo de la empresa privada",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006179",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006179",
+    "id": "bm-P006179",
     "revisado": "2026-12-13"
   },
   {
@@ -1104,6 +1933,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1990-11-06",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 14,5 millones de dólares para complementar el ajuste del sector financiero",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006192",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006192",
+    "id": "bm-P006192",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1990-12-04",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 35 millones de dólares para rehabilitar las redes de agua y alcantarillado de las principales ciudades",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006172",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006172",
+    "id": "bm-P006172",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1990-12-05",
     "tipo": "social",
     "titulo": "Muere Jorge Lonsdale durante el operativo de rescate",
@@ -1113,6 +1964,17 @@
     "fuente_fecha": "https://mail.historia.com.bo/1990",
     "id": "suceso-058",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1991-03-14",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 21 millones de dólares para el desarrollo tecnológico agropecuario",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006188",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006188",
+    "id": "bm-P006188",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1991-06-21",
@@ -1126,6 +1988,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1991-06-26",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 11,3 millones de dólares para la segunda fase de gestión financiera pública",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006189",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006189",
+    "id": "bm-P006189",
+    "revisado": "2026-12-13"
+  },
+  {
     "id": "suceso-320",
     "fecha": "1991-07-05",
     "tipo": "politico",
@@ -1134,6 +2007,17 @@
     "fuente_fecha": "https://web.oep.org.bo/institucional/historia/",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1991-09-17",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 40 millones de dólares para un crédito de ajuste estructural",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006184",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006184",
+    "id": "bm-P006184",
     "revisado": "2026-12-13"
   },
   {
@@ -1178,6 +2062,17 @@
     "fuente_fecha": "https://normlex.ilo.org/dyn/nrmlx_es/f?p=NORMLEXPUB%3A50012%3A0%3A%3ANO%3A%3AP50012_COMPLAINT_PROCEDURE_ID%2CP50012_LANG_CODE%3A2507170%2Ces",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1991-12-19",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 22,5 millones de dólares para el programa de agroexportaciones",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006153",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006153",
+    "id": "bm-P006153",
     "revisado": "2026-12-13"
   },
   {
@@ -1258,6 +2153,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1992-06-18",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 80 millones de dólares para la segunda fase del mantenimiento de carreteras",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006180",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006180",
+    "id": "bm-P006180",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1992-07-09",
     "tipo": "politico",
     "titulo": "Los partidos suscriben el Acuerdo para la Modernización del Estado",
@@ -1267,6 +2173,17 @@
     "fuente_fecha": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/9925",
     "id": "suceso-065",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1992-12-10",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 4,8 millones de dólares para asistencia técnica en gestión ambiental",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006194",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006194",
+    "id": "bm-P006194",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1993-01-15",
@@ -1325,6 +2242,28 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1993-06-29",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 50,7 millones de dólares para el programa de desarrollo infantil integral",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006196",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006196",
+    "id": "bm-P006196",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1993-06-29",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 40 millones de dólares para una segunda operación del Fondo de Inversión Social",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006200",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006200",
+    "id": "bm-P006200",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1993-08-06",
     "tipo": "politico",
     "titulo": "Gonzalo Sánchez de Lozada y Víctor Hugo Cárdenas toman posesión tras las elecciones generales",
@@ -1336,15 +2275,15 @@
     "revisado": "2026-12-12"
   },
   {
-    "fecha": "1993-09-30",
-    "tipo": "social",
-    "titulo": "Nace la Liga de Fútbol Femenino de Santa Cruz",
-    "url": "https://mail.historia.com.bo/1993",
+    "fecha": "1994-02-08",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 42 millones de dólares para fortalecer la gestión municipal",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006190",
     "naturaleza": "hito",
     "precision": "dia",
-    "fuente_fecha": "https://mail.historia.com.bo/1993",
-    "id": "suceso-076",
-    "revisado": "2026-12-12"
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006190",
+    "id": "bm-P006190",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "1994-03-11",
@@ -1388,6 +2327,17 @@
     "precision": "dia",
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-1565.html",
     "id": "suceso-081",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1994-08-05",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 40 millones de dólares para la reforma educativa boliviana",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006181",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006181",
+    "id": "bm-P006181",
     "revisado": "2026-12-13"
   },
   {
@@ -1435,6 +2385,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1995-04-13",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 11 millones de dólares para la reforma judicial",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006205",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006205",
+    "id": "bm-P006205",
+    "revisado": "2026-12-13"
+  },
+  {
     "id": "suceso-303",
     "fecha": "1995-04-18",
     "tipo": "politico",
@@ -1443,6 +2404,17 @@
     "fuente_fecha": "https://elpais.com/diario/1995/04/20/internacional/798328811_850215.html",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1995-06-13",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20,4 millones de dólares para la administración nacional de tierras",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006197",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006197",
+    "id": "bm-P006197",
     "revisado": "2026-12-13"
   },
   {
@@ -1457,6 +2429,28 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1995-07-06",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 50 millones de dólares para el programa de capitalización",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006173",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006173",
+    "id": "bm-P006173",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1995-07-06",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 10,6 millones de dólares para asistencia técnica para reformar y capitalizar el sector de hidrocarburos",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006178",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006178",
+    "id": "bm-P006178",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1995-07-28",
     "tipo": "politico",
     "titulo": "La descentralización administrativa establece consejos departamentales",
@@ -1466,6 +2460,17 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-1654.html",
     "id": "suceso-085",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1995-08-03",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para el desarrollo de comunidades rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006202",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006202",
+    "id": "bm-P006202",
+    "revisado": "2026-12-13"
   },
   {
     "id": "suceso-304",
@@ -1510,6 +2515,50 @@
     "fuente_fecha": "https://mail.historia.com.bo/1995",
     "id": "suceso-088",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "1995-11-30",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 9 millones de dólares para asistencia técnica para reformar las pensiones y los mercados financieros",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P034606",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P034606",
+    "id": "bm-P034606",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1995-11-30",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 5,1 millones de dólares para apoyar la reforma del sector eléctrico",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006191",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006191",
+    "id": "bm-P006191",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1995-12-21",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 11 millones de dólares para la gestión ambiental en la industria y la minería",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006186",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006186",
+    "id": "bm-P006186",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1996-01-16",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para agua y saneamiento rural",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006206",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006206",
+    "id": "bm-P006206",
+    "revisado": "2026-12-13"
   },
   {
     "id": "suceso-326",
@@ -1637,6 +2686,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "1997-08-05",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para la descentralización financiera y la rendición de cuentas",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P040110",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P040110",
+    "id": "bm-P040110",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1997-08-06",
     "tipo": "politico",
     "titulo": "Hugo Banzer asume la presidencia por vía electoral",
@@ -1717,6 +2777,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "1998-04-14",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 25 millones de dólares para atender la emergencia por El Niño",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P055974",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P055974",
+    "id": "bm-P055974",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "1998-05-22",
     "tipo": "social",
     "titulo": "El terremoto de Aiquile y Totora causa graves daños en Cochabamba",
@@ -1736,6 +2807,28 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-1864.html",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1998-06-16",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 75 millones de dólares para mejorar la calidad y la equidad de la educación",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P006204",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P006204",
+    "id": "bm-P006204",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1998-06-30",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para asistencia técnica en regulación y privatización",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P057396",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P057396",
+    "id": "bm-P057396",
     "revisado": "2026-12-13"
   },
   {
@@ -1769,6 +2862,17 @@
     "precision": "dia",
     "fuente_fecha": "https://www.lostiempos.com/actualidad/nacional/20090805/tribunal-constitucional-recuerda-hoy-su-creacion",
     "id": "suceso-107",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1998-11-19",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 40 millones de dólares para financiar la reforma regulatoria",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P057030",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P057030",
+    "id": "bm-P057030",
     "revisado": "2026-12-13"
   },
   {
@@ -1814,6 +2918,39 @@
     "precision": "dia",
     "fuente_fecha": "https://www.noticiasfides.com/nacional/sociedad/se-acorto-el-vacatio-legis-254023",
     "id": "suceso-110",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1999-06-03",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 88 millones de dólares para la carretera Abapó–Camiri",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P055230",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P055230",
+    "id": "bm-P055230",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1999-06-15",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 32 millones de dólares para la reforma institucional del Estado",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P062790",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P062790",
+    "id": "bm-P062790",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "1999-06-15",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 25 millones de dólares para la reforma sanitaria",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P060392",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P060392",
+    "id": "bm-P060392",
     "revisado": "2026-12-13"
   },
   {
@@ -1927,6 +3064,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2000-06-05",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 4,8 millones de dólares para fortalecer la gestión ambiental de los hidrocarburos",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P065902",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P065902",
+    "id": "bm-P065902",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2000-06-06",
     "tipo": "politico",
     "titulo": "El Gobierno desarrolla un diálogo nacional sobre la reducción de la pobreza",
@@ -1951,6 +3099,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "2001-05-22",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 60 millones de dólares para la descentralización",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P068134",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P068134",
+    "id": "bm-P068134",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2001-06-08",
     "tipo": "internacional",
     "titulo": "Bolivia alcanza el punto de culminación de la iniciativa ampliada de alivio de deuda HIPC",
@@ -1960,6 +3119,17 @@
     "fuente_fecha": "https://www.imf.org/external/np/sec/pr/2001/pr0129.htm",
     "id": "suceso-122",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2001-06-28",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 35 millones de dólares para la segunda fase de la reforma sanitaria",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P074212",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P074212",
+    "id": "bm-P074212",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2001-07-31",
@@ -2016,6 +3186,17 @@
     "fuente_fecha": "https://mail.historia.com.bo/2002",
     "id": "suceso-127",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2002-04-16",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 77 millones de dólares para rehabilitar y mantener carreteras",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P068968",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P068968",
+    "id": "bm-P068968",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2002-05-13",
@@ -2109,6 +3290,39 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2003-06-17",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 35 millones de dólares para una red de protección social",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P082700",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P082700",
+    "id": "bm-P082700",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2003-06-17",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 25 millones de dólares para una segunda operación de apoyo a la descentralización",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P081402",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P081402",
+    "id": "bm-P081402",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2003-06-17",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para infraestructura rural descentralizada",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P073367",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P073367",
+    "id": "bm-P073367",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2003-08-02",
     "tipo": "economico",
     "titulo": "Se promulga el nuevo Código Tributario",
@@ -2166,6 +3380,28 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "2003-12-16",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 14 millones de dólares para la recuperación económica de emergencia",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P087661",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P087661",
+    "id": "bm-P087661",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2004-02-10",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 30 millones de dólares para reestructurar los sectores bancario y empresarial",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P082781",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P082781",
+    "id": "bm-P082781",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2004-02-20",
     "tipo": "politico",
     "titulo": "La reforma constitucional incorpora el referéndum y la Asamblea Constituyente",
@@ -2197,6 +3433,17 @@
     "fuente_fecha": "https://mail.historia.com.bo/2004",
     "id": "suceso-139",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2004-06-29",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 25 millones de dólares para políticas del sector social",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P087841",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P087841",
+    "id": "bm-P087841",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2004-07-07",
@@ -2253,6 +3500,28 @@
     "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/10163",
     "id": "suceso-145",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2005-05-26",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 28,4 millones de dólares para el programa Alianzas Rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P083051",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P083051",
+    "id": "bm-P083051",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2005-05-26",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para la segunda operación de apoyo a políticas sociales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P091365",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P091365",
+    "id": "bm-P091365",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2005-06-09",
@@ -2376,6 +3645,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "2006-11-21",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 30 millones de dólares para infraestructura urbana",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P083979",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P083979",
+    "id": "bm-P083979",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2006-12-15",
     "tipo": "politico",
     "titulo": "Un cabildo en Santa Cruz exige que se aplique el resultado del referéndum autonómico",
@@ -2407,6 +3687,28 @@
     "fuente_fecha": "https://juristeca.com/bo/tcp/sentencias/2010/8/sentencia-constitucional-1078-2010-r",
     "id": "suceso-155",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2007-10-09",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 10 millones de dólares para la transformación de la educación secundaria",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P083965",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P083965",
+    "id": "bm-P083965",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2007-10-30",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 15 millones de dólares para el acceso a tierras para el desarrollo agrícola",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P087925",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P087925",
+    "id": "bm-P087925",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2007-11-24",
@@ -2464,6 +3766,39 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "2007-12-20",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para la segunda fase de inversión rural participativa",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P101298",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P101298",
+    "id": "bm-P101298",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2007-12-20",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para el desarrollo sostenible en el lago Titicaca",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P101426",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P101426",
+    "id": "bm-P101426",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2008-01-24",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 18,5 millones de dólares para reducir las desigualdades de acceso a la salud",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P101206",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P101206",
+    "id": "bm-P101206",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2008-02-12",
     "tipo": "social",
     "titulo": "Se declara desastre nacional por los efectos de La Niña y las inundaciones",
@@ -2473,6 +3808,17 @@
     "fuente_fecha": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/26952",
     "id": "suceso-162",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2008-03-11",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 17 millones de dólares para programas de inversión en infancia y juventud",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P101084",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P101084",
+    "id": "bm-P101084",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2008-05-04",
@@ -2574,6 +3920,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "fecha": "2009-04-07",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 30 millones de dólares para ampliar el programa Alianzas Rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P111863",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P111863",
+    "id": "bm-P111863",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2009-04-14",
     "tipo": "politico",
     "titulo": "El Congreso aprueba el Régimen Electoral Transitorio tras una negociación con la oposición",
@@ -2583,17 +3940,6 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-4021.html",
     "id": "suceso-170",
     "revisado": "2026-12-13"
-  },
-  {
-    "fecha": "2009-10-08",
-    "tipo": "social",
-    "titulo": "Se inaugura la Escuela Boliviana Intercultural de Música en Oruro",
-    "url": "https://mail.historia.com.bo/2009",
-    "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://mail.historia.com.bo/2009",
-    "id": "suceso-171",
-    "revisado": "2026-12-12"
   },
   {
     "fecha": "2009-12-06",
@@ -2717,6 +4063,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2011-01-13",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 50 millones de dólares para fortalecer la capacidad estadística del Estado",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P101336",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P101336",
+    "id": "bm-P101336",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2011-05-05",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 109,5 millones de dólares para carreteras nacionales e infraestructura aeroportuaria",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P122007",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P122007",
+    "id": "bm-P122007",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2011-06-29",
     "tipo": "internacional",
     "titulo": "Bolivia deposita la denuncia de la Convención Única sobre Estupefacientes para readherirse con una reserva sobre la coca",
@@ -2726,6 +4094,28 @@
     "fuente_fecha": "https://hojadecoca.cancilleria.gob.bo/wp-content/uploads/2023/09/Coca-Examen-Dossier-Anexo-revisado-VP-240523.pdf#page=10",
     "id": "suceso-181",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2011-07-21",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 39 millones de dólares para innovación y servicios agropecuarios",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P106700",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P106700",
+    "id": "bm-P106700",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2011-07-21",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 40 millones de dólares para inversión comunitaria en áreas rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P107137",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P107137",
+    "id": "bm-P107137",
+    "revisado": "2026-12-13"
   },
   {
     "id": "suceso-340",
@@ -2862,6 +4252,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2012-10-23",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 24 millones de dólares para ampliar la infraestructura urbana",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P130528",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P130528",
+    "id": "bm-P130528",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2012-10-23",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 50 millones de dólares para la segunda fase de Alianzas Rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P127743",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P127743",
+    "id": "bm-P127743",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2012-11-21",
     "tipo": "social",
     "titulo": "El censo nacional registra a la población boliviana",
@@ -2984,6 +4396,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2014-05-15",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 20 millones de dólares para mejorar el acceso de jóvenes al empleo y sus ingresos laborales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P143995",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P143995",
+    "id": "bm-P143995",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2014-05-30",
     "tipo": "social",
     "titulo": "La Línea Roja inicia el servicio de Mi Teleférico entre La Paz y El Alto",
@@ -3063,6 +4486,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "fecha": "2015-02-24",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 200 millones de dólares para la gestión del riesgo de desastres",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P150751",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P150751",
+    "id": "bm-P150751",
+    "revisado": "2026-12-13"
+  },
+  {
     "fecha": "2015-03-29",
     "tipo": "politico",
     "titulo": "Se celebran elecciones departamentales, regionales y municipales",
@@ -3084,6 +4518,17 @@
     "fecha_fin": "2015-07-10",
     "id": "suceso-207",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2015-08-04",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 60 millones de dólares para ampliar la inversión comunitaria rural",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P154854",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P154854",
+    "id": "bm-P154854",
+    "revisado": "2026-12-13"
   },
   {
     "fecha": "2015-08-26",
@@ -3127,6 +4572,17 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N755.html",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2015-11-12",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 225 millones de dólares para fortalecer la gestión de la red vial",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P144597",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P144597",
+    "id": "bm-P144597",
     "revisado": "2026-12-13"
   },
   {
@@ -3204,6 +4660,28 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N879.html",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2017-01-11",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 230 millones de dólares para conectar San Ignacio y San José en Santa Cruz",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P152281",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P152281",
+    "id": "bm-P152281",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2017-04-13",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 100 millones de dólares para ampliar la segunda fase de Alianzas Rurales",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P158532",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P158532",
+    "id": "bm-P158532",
     "revisado": "2026-12-13"
   },
   {
@@ -3292,6 +4770,17 @@
     "precision": "dia",
     "fuente_fecha": "https://pub.eldiario.net/noticias/2018/2018_05/nt180510/politica.php?-cronologia-del-conflicto-por-incahuasi=&n=44",
     "id": "suceso-225",
+    "revisado": "2026-12-13"
+  },
+  {
+    "fecha": "2018-06-14",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 300 millones de dólares para fortalecer las redes de servicios de salud",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P164453",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P164453",
+    "id": "bm-P164453",
     "revisado": "2026-12-13"
   },
   {
@@ -3406,7 +4895,7 @@
   },
   {
     "fecha": "2019-11-10",
-    "tipo": "social",
+    "tipo": "politico",
     "titulo": "Evo Morales anuncia su renuncia a la presidencia",
     "url": "https://es.wikipedia.org/wiki/Crisis_pol%C3%ADtica_en_Bolivia_de_2019",
     "naturaleza": "hito",
@@ -3459,6 +4948,17 @@
     "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N1266.html?dcmi_identifier=BO-L-N1266&format=html",
     "id": "suceso-234",
     "revisado": "2026-12-12"
+  },
+  {
+    "fecha": "2020-02-19",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 70 millones de dólares para mejorar la resistencia de las ciudades ante desastres",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P165861",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://projects.worldbank.org/en/projects-operations/project-detail/P165861",
+    "id": "bm-P165861",
+    "revisado": "2026-12-13"
   },
   {
     "id": "suceso-310",
@@ -3561,15 +5061,15 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "2020-12-28",
-    "tipo": "economico",
-    "titulo": "Se promulga el Impuesto a las Grandes Fortunas",
-    "url": "https://www.lexivox.org/norms/BO-L-N1357.html",
+    "id": "prensa-4062",
+    "fecha": "2020-11-09",
+    "tipo": "politico",
+    "titulo": "Evo Morales regresa a Bolivia desde Argentina tras once meses de exilio",
+    "url": "https://elpais.com/internacional/2020-11-09/evo-morales-regresa-a-bolivia-tras-un-ano-de-exilio.html",
     "naturaleza": "hito",
     "precision": "dia",
-    "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N1357.html",
-    "id": "suceso-242",
-    "revisado": "2026-12-12"
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2020-11-09/evo-morales-regresa-a-bolivia-tras-un-ano-de-exilio.html"
   },
   {
     "id": "suceso-354",
@@ -3581,6 +5081,17 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q2-3",
+    "fecha": "2020-12-30",
+    "tipo": "social",
+    "titulo": "El Estado contrata 5,2 millones de dosis de la vacuna Sputnik V contra la COVID-19",
+    "url": "https://cancilleria.gob.bo/mre/2020/12/30/7079/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://cancilleria.gob.bo/mre/2020/12/30/7079/"
   },
   {
     "fecha": "2021",
@@ -3617,6 +5128,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4092",
+    "fecha": "2021-02-17",
+    "tipo": "economico",
+    "titulo": "El Gobierno anuncia la devolución de los 327 millones de dólares que recibió del FMI durante la pandemia",
+    "url": "https://elpais.com/internacional/2021-02-19/bolivia-devuelve-al-fmi-un-credito-de-327-millones-de-dolares-otorgado-al-gobierno-transitorio.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-02-19/bolivia-devuelve-al-fmi-un-credito-de-327-millones-de-dolares-otorgado-al-gobierno-transitorio.html"
+  },
+  {
+    "id": "prensa-4094",
+    "fecha": "2021-03-02",
+    "tipo": "social",
+    "titulo": "El colapso de una baranda durante una asamblea estudiantil en la Universidad Pública de El Alto causa varias muertes",
+    "url": "https://elpais.com/sociedad/2021-03-03/tres-detenidos-por-la-muerte-de-siete-alumnos-al-ceder-una-barandilla-en-una-asamblea-universitaria-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/sociedad/2021-03-03/tres-detenidos-por-la-muerte-de-siete-alumnos-al-ceder-una-barandilla-en-una-asamblea-universitaria-en-bolivia.html"
+  },
+  {
     "fecha": "2021-03-07",
     "tipo": "politico",
     "titulo": "Se realizan elecciones subnacionales en marzo y segundas vueltas departamentales en abril",
@@ -3637,6 +5170,50 @@
     "fuente_fecha": "https://www.noticiasfides.com/nacional/seguridad/jeanine-anez-cumple-4-meses-detenida-desde-entonces-le-abrieron-al-menos-siete-procesos-410674",
     "id": "suceso-246",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4103",
+    "fecha": "2021-03-15",
+    "tipo": "social",
+    "titulo": "Comités cívicos de seis ciudades se movilizan contra la detención de Jeanine Áñez",
+    "url": "https://elpais.com/internacional/2021-03-16/la-oposicion-en-bolivia-se-moviliza-contra-la-detencion-de-la-expresidenta-jeanine-anez.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-03-16/la-oposicion-en-bolivia-se-moviliza-contra-la-detencion-de-la-expresidenta-jeanine-anez.html"
+  },
+  {
+    "id": "prensa-4120",
+    "fecha": "2021-04",
+    "tipo": "politico",
+    "titulo": "La Policía detiene al ministro de Desarrollo Rural, Edwin Characayo, por un presunto soborno relacionado con tierras",
+    "url": "https://elpais.com/internacional/2021-04-14/el-presidente-de-bolivia-pierde-a-su-ministro-de-desarrollo-rural-detenido-por-soborno.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-04-14/el-presidente-de-bolivia-pierde-a-su-ministro-de-desarrollo-rural-detenido-por-soborno.html"
+  },
+  {
+    "id": "prensa-4137",
+    "fecha": "2021-07",
+    "tipo": "internacional",
+    "titulo": "Argentina presenta disculpas a Bolivia por el envío de material antidisturbios en 2019",
+    "url": "https://elpais.com/internacional/2021-07-09/bolivia-acusa-al-expresidente-argentino-mauricio-macri-de-colaborar-con-la-destitucion-de-evo-morales.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-07-09/bolivia-acusa-al-expresidente-argentino-mauricio-macri-de-colaborar-con-la-destitucion-de-evo-morales.html"
+  },
+  {
+    "id": "prensa-4145",
+    "fecha": "2021-08",
+    "tipo": "internacional",
+    "titulo": "Se difunde la opinión de la Corte Interamericana que descarta un derecho a la reelección presidencial indefinida, invocado en Bolivia",
+    "url": "https://elpais.com/internacional/2021-08-16/la-cidh-establece-que-la-reeleccion-indefinida-no-es-un-derecho-humano.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-08-16/la-cidh-establece-que-la-reeleccion-indefinida-no-es-un-derecho-humano.html"
   },
   {
     "fecha": "2021-08-02",
@@ -3661,6 +5238,17 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-q3-0-5",
+    "fecha": "2021-09",
+    "tipo": "economico",
+    "titulo": "YPFB reanuda la producción de amoniaco y urea en Bulo Bulo tras 21 meses de paralización",
+    "url": "https://eldeber.com.bo/economia/se-reabre-la-planta-de-urea-con-un-preacuerdo-para-exportar-10000-toneladas-de-fertilizante_246110",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://eldeber.com.bo/economia/se-reabre-la-planta-de-urea-con-un-preacuerdo-para-exportar-10000-toneladas-de-fertilizante_246110"
+  },
+  {
     "id": "suceso-356",
     "fecha": "2021-10-01",
     "tipo": "economico",
@@ -3683,6 +5271,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4175",
+    "fecha": "2021-11-29",
+    "tipo": "social",
+    "titulo": "La marcha encabezada por Evo Morales llega a La Paz en respaldo al Gobierno de Luis Arce",
+    "url": "https://elpais.com/internacional/2021-11-30/evo-morales-se-da-un-bano-de-masas-con-la-vista-en-2025-y-en-apoyo-a-arce-no-te-van-a-dar-un-golpe-de-estado.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2021-11-30/evo-morales-se-da-un-bano-de-masas-con-la-vista-en-2025-y-en-apoyo-a-arce-no-te-van-a-dar-un-golpe-de-estado.html"
+  },
+  {
     "fecha": "2022",
     "tipo": "economico",
     "titulo": "Cae la producción agrícola en volumen frente a 2021",
@@ -3693,6 +5292,39 @@
     "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
     "id": "suceso-250",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4200",
+    "fecha": "2022-02",
+    "tipo": "internacional",
+    "titulo": "El relator de la ONU cuestiona la independencia judicial tras su visita oficial a Bolivia",
+    "url": "https://elpais.com/internacional/2022-02-23/el-relator-de-la-onu-alerta-sobre-la-falta-de-independencia-de-la-justicia-boliviana.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2022-02-23/el-relator-de-la-onu-alerta-sobre-la-falta-de-independencia-de-la-justicia-boliviana.html"
+  },
+  {
+    "id": "prensa-q3-1-3",
+    "fecha": "2022-03",
+    "tipo": "economico",
+    "titulo": "Bolivia coloca bonos soberanos por 850 millones de dólares a ocho años con una tasa del 7,5 %",
+    "url": "https://historico.abi.bo/index.php/noticias/internacional/36-notas/noticias/economia/19969-bolivia-retorna-de-manera-exitosa-a-los-mercados-de-capitales-internacionales-y-coloca-us-850-millones",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://historico.abi.bo/index.php/noticias/internacional/36-notas/noticias/economia/19969-bolivia-retorna-de-manera-exitosa-a-los-mercados-de-capitales-internacionales-y-coloca-us-850-millones"
+  },
+  {
+    "id": "prensa-q2-2",
+    "fecha": "2022-04-07",
+    "tipo": "internacional",
+    "titulo": "Bolivia y Argentina acuerdan los volúmenes de gas natural para el invierno de 2022",
+    "url": "https://www.argentina.gob.ar/noticias/argentina-y-bolivia-acordaron-un-suministro-de-gas-en-volumenes-significativos-durante-2022",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.argentina.gob.ar/noticias/argentina-y-bolivia-acordaron-un-suministro-de-gas-en-volumenes-significativos-durante-2022"
   },
   {
     "fecha": "2022-05-09",
@@ -3706,6 +5338,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4231",
+    "fecha": "2022-06",
+    "tipo": "economico",
+    "titulo": "El Gobierno preselecciona a seis empresas para desarrollar la extracción directa de litio",
+    "url": "https://elpais.com/america/economia/2022-06-16/seis-empresas-podran-competir-por-contratos-de-explotacion-de-litio-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/economia/2022-06-16/seis-empresas-podran-competir-por-contratos-de-explotacion-de-litio-en-bolivia.html"
+  },
+  {
     "fecha": "2022-06-10",
     "tipo": "politico",
     "titulo": "La justicia condena a Jeanine Áñez en el proceso denominado Golpe II",
@@ -3715,6 +5358,28 @@
     "fuente_fecha": "https://es.wikipedia.org/wiki/Jeanine_%C3%81%C3%B1ez",
     "id": "suceso-252",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q2-0-3",
+    "fecha": "2022-07-12",
+    "tipo": "politico",
+    "titulo": "El INE anuncia que el censo se aplaza hasta 2024 a pedido del Consejo Nacional de Autonomías",
+    "url": "https://www.ine.gob.bo/index.php/se-reprograma-fecha-del-censo-a-solicitud-de-gobiernos-subnacionales-y-representaciones-indigenas/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.ine.gob.bo/index.php/se-reprograma-fecha-del-censo-a-solicitud-de-gobiernos-subnacionales-y-representaciones-indigenas/"
+  },
+  {
+    "id": "prensa-q2-1",
+    "fecha": "2022-09-08",
+    "tipo": "social",
+    "titulo": "Cocaleros de los Yungas toman e incendian el mercado paralelo de coca en Villa El Carmen, La Paz",
+    "url": "https://www.noticiasfides.com/nacional/seguridad/reportan-dos-cocaleros-heridos-en-el-enfrentamiento-por-la-toma-y-quema-del-mercado-ilegal-417592",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.noticiasfides.com/nacional/seguridad/reportan-dos-cocaleros-heridos-en-el-enfrentamiento-por-la-toma-y-quema-del-mercado-ilegal-417592"
   },
   {
     "fecha": "2022-09-23",
@@ -3772,6 +5437,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4288",
+    "fecha": "2022-12-30",
+    "tipo": "social",
+    "titulo": "Santa Cruz acata un paro cívico en protesta por la detención del gobernador Luis Fernando Camacho",
+    "url": "https://elpais.com/internacional/2022-12-30/la-region-boliviana-de-santa-cruz-paralizada-tras-la-detencion-del-gobernador-luis-fernando-camacho.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2022-12-30/la-region-boliviana-de-santa-cruz-paralizada-tras-la-detencion-del-gobernador-luis-fernando-camacho.html"
+  },
+  {
     "fecha": "2023",
     "tipo": "social",
     "titulo": "Incendios forestales afectan a múltiples regiones y deterioran la calidad del aire",
@@ -3796,6 +5472,39 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4299",
+    "fecha": "2023-01",
+    "tipo": "internacional",
+    "titulo": "Se hace pública la condena de la Corte Interamericana a Bolivia por la respuesta judicial en el caso Brisa de Angulo",
+    "url": "https://elpais.com/internacional/2023-01-19/la-corte-idh-sanciona-a-bolivia-por-no-investigar-ni-castigar-la-violacion-de-una-nina-por-parte-de-su-primo.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-01-19/la-corte-idh-sanciona-a-bolivia-por-no-investigar-ni-castigar-la-violacion-de-una-nina-por-parte-de-su-primo.html"
+  },
+  {
+    "id": "prensa-4291",
+    "fecha": "2023-01-04",
+    "tipo": "internacional",
+    "titulo": "Un tribunal de Estados Unidos condena al exministro Arturo Murillo por sobornos en una compra estatal boliviana",
+    "url": "https://elpais.com/internacional/2023-01-05/condenado-en-ee-uu-a-5-anos-y-10-meses-de-carcel-arturo-murillo-exministro-de-gobierno-de-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-01-05/condenado-en-ee-uu-a-5-anos-y-10-meses-de-carcel-arturo-murillo-exministro-de-gobierno-de-bolivia.html"
+  },
+  {
+    "id": "prensa-q3-2",
+    "fecha": "2023-01-18",
+    "tipo": "social",
+    "titulo": "El servicio de salud de Santa Cruz declara alerta roja sanitaria por el dengue",
+    "url": "https://gacetaoficial.santacruz.gob.bo/verpdf/decreto-departamental-407#page=4",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://gacetaoficial.santacruz.gob.bo/verpdf/decreto-departamental-407#page=4"
+  },
+  {
     "fecha": "2023-01-20",
     "tipo": "economico",
     "titulo": "YLB firma con el consorcio CBC un convenio para desarrollar extracción directa de litio",
@@ -3805,6 +5514,17 @@
     "fuente_fecha": "https://historico.abi.bo/index.php/noticias/economia/32646-ylb-firma-convenio-para-instalar-complejos-industriales-con-tecnologia-edl-en-los-salares-de-potosi-y-oruro-amplia",
     "id": "suceso-260",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4312",
+    "fecha": "2023-02",
+    "tipo": "internacional",
+    "titulo": "Chile despliega fuerzas militares en su frontera con Bolivia y Perú para reforzar el control migratorio",
+    "url": "https://elpais.com/internacional/2023-02-28/el-ejercito-chileno-se-despliega-en-la-frontera-norte-ante-la-crisis-migratoria.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-02-28/el-ejercito-chileno-se-despliega-en-la-frontera-norte-ante-la-crisis-migratoria.html"
   },
   {
     "fecha": "2023-04-26",
@@ -3818,15 +5538,26 @@
     "revisado": "2026-12-13"
   },
   {
-    "fecha": "2023-05-05",
-    "tipo": "economico",
-    "titulo": "Se promulga una ley que habilita operaciones del Banco Central con oro para fortalecer reservas",
-    "url": "https://www.lexivox.org/norms/BO-L-N1503.html",
+    "id": "prensa-4345",
+    "fecha": "2023-05",
+    "tipo": "social",
+    "titulo": "La Fiscalía toma declaración al provincial de los jesuitas en Bolivia por las denuncias de abusos sexuales en colegios",
+    "url": "https://elpais.com/sociedad/2023-05-05/el-provincial-de-los-jesuitas-de-bolivia-declara-ante-la-fiscalia-por-el-caso-del-diario-del-cura-pederasta.html",
     "naturaleza": "hito",
-    "precision": "dia",
-    "fuente_fecha": "https://www.lexivox.org/norms/BO-L-N1503.html",
-    "id": "suceso-262",
-    "revisado": "2026-12-12"
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/sociedad/2023-05-05/el-provincial-de-los-jesuitas-de-bolivia-declara-ante-la-fiscalia-por-el-caso-del-diario-del-cura-pederasta.html"
+  },
+  {
+    "id": "prensa-4362",
+    "fecha": "2023-05",
+    "tipo": "politico",
+    "titulo": "La investigación por presuntos sobornos en obras de agua lleva a prisión al exministro Juan Santos Cruz",
+    "url": "https://elpais.com/internacional/2023-05-18/un-nuevo-caso-de-corrupcion-acorrala-al-gobierno-de-luis-arce-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-05-18/un-nuevo-caso-de-corrupcion-acorrala-al-gobierno-de-luis-arce-en-bolivia.html"
   },
   {
     "id": "suceso-357",
@@ -3851,6 +5582,72 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4390",
+    "fecha": "2023-06-29",
+    "tipo": "economico",
+    "titulo": "Bolivia suscribe convenios con empresas de China y Rusia para extraer litio de los salares",
+    "url": "https://elpais.com/internacional/2023-06-30/bolivia-firma-convenios-con-una-empresa-china-y-otra-rusa-para-extraer-litio-de-sus-salares.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-06-30/bolivia-firma-convenios-con-una-empresa-china-y-otra-rusa-para-extraer-litio-de-sus-salares.html"
+  },
+  {
+    "id": "prensa-4397",
+    "fecha": "2023-07",
+    "tipo": "social",
+    "titulo": "Operativos contra la explotación ilegal de oro en la Amazonía boliviana provocan protestas de sindicatos y pobladores",
+    "url": "https://elpais.com/internacional/2023-07-20/el-gobierno-de-bolivia-arremete-contra-la-mineria-ilegal-y-genera-protestas-de-la-poblacion.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-07-20/el-gobierno-de-bolivia-arremete-contra-la-mineria-ilegal-y-genera-protestas-de-la-poblacion.html"
+  },
+  {
+    "id": "prensa-4398",
+    "fecha": "2023-07",
+    "tipo": "internacional",
+    "titulo": "Argentina pide explicaciones a Bolivia sobre el alcance de su convenio de defensa con Irán",
+    "url": "https://elpais.com/internacional/2023-07-26/un-acuerdo-de-defensa-entre-bolivia-e-iran-levanta-ampollas-en-argentina-y-chile.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-07-26/un-acuerdo-de-defensa-entre-bolivia-e-iran-levanta-ampollas-en-argentina-y-chile.html"
+  },
+  {
+    "id": "prensa-4429",
+    "fecha": "2023-10",
+    "tipo": "politico",
+    "titulo": "El congreso del MAS en Lauca Ñ desconoce la militancia de Luis Arce y profundiza la división del partido de gobierno",
+    "url": "https://elpais.com/internacional/2023-10-05/el-partido-de-evo-morales-expulsa-al-presidente-luis-arce-y-agrava-la-guerra-politica-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-10-05/el-partido-de-evo-morales-expulsa-al-presidente-luis-arce-y-agrava-la-guerra-politica-en-bolivia.html"
+  },
+  {
+    "id": "prensa-4433",
+    "fecha": "2023-10",
+    "tipo": "social",
+    "titulo": "El rechazo en Diputados de un proyecto contra la prescripción de delitos sexuales a menores provoca protestas",
+    "url": "https://elpais.com/internacional/2023-10-09/rechazo-de-ley-contra-abuso-sexual-de-menores-desata-protestas-en-bolivia.html?autoplay=1",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-10-09/rechazo-de-ley-contra-abuso-sexual-de-menores-desata-protestas-en-bolivia.html?autoplay=1"
+  },
+  {
+    "id": "prensa-4438",
+    "fecha": "2023-10",
+    "tipo": "social",
+    "titulo": "La contaminación por humo obliga a suspender clases en La Paz y Santa Cruz",
+    "url": "https://elpais.com/internacional/2023-10-24/contaminacion-del-aire-por-incendios-en-bolivia-hace-que-se-suspendan-las-clases.html?autoplay=1",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-10-24/contaminacion-del-aire-por-incendios-en-bolivia-hace-que-se-suspendan-las-clases.html?autoplay=1"
+  },
+  {
     "fecha": "2023-10-04",
     "tipo": "internacional",
     "titulo": "La CIDH publica el seguimiento de sus recomendaciones sobre la crisis de 2019",
@@ -3861,6 +5658,61 @@
     "nota_fecha": "Publicación anunciada el 4 de octubre; el informe fue aprobado el 18 de septiembre.",
     "id": "suceso-263",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4443",
+    "fecha": "2023-10-31",
+    "tipo": "internacional",
+    "titulo": "Bolivia rompe relaciones diplomáticas con Israel por la ofensiva en Gaza",
+    "url": "https://elpais.com/internacional/2023-11-01/bolivia-rompe-relaciones-diplomaticas-con-israel-por-la-ofensiva-en-gaza.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-11-01/bolivia-rompe-relaciones-diplomaticas-con-israel-por-la-ofensiva-en-gaza.html"
+  },
+  {
+    "id": "prensa-4449",
+    "fecha": "2023-11",
+    "tipo": "social",
+    "titulo": "Mineros auríferos se movilizan en La Paz para exigir acceso a áreas protegidas como el Madidi",
+    "url": "https://elpais.com/america/2023-11-08/violentas-protestas-de-los-mineros-del-oro-para-entrar-en-las-areas-protegidas-de-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2023-11-08/violentas-protestas-de-los-mineros-del-oro-para-entrar-en-las-areas-protegidas-de-bolivia.html"
+  },
+  {
+    "id": "prensa-4466",
+    "fecha": "2023-12",
+    "tipo": "politico",
+    "titulo": "El Tribunal Constitucional prorroga el mandato de las altas autoridades judiciales ante el retraso electoral",
+    "url": "https://elpais.com/internacional/2023-12-16/la-prorroga-indefinida-del-mandato-del-tribunal-constitucional-abre-una-crisis-politica-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2023-12-16/la-prorroga-indefinida-del-mandato-del-tribunal-constitucional-abre-una-crisis-politica-en-bolivia.html"
+  },
+  {
+    "id": "prensa-4471",
+    "fecha": "2023-12",
+    "tipo": "politico",
+    "titulo": "El Tribunal Constitucional limita la reelección presidencial y revierte el criterio que permitió la postulación indefinida",
+    "url": "https://elpais.com/america/2023-12-30/el-tribunal-constitucional-de-bolivia-anula-la-reeleccion-indefinida-e-inhabilita-a-evo-morales-para-2025.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2023-12-30/el-tribunal-constitucional-de-bolivia-anula-la-reeleccion-indefinida-e-inhabilita-a-evo-morales-para-2025.html"
+  },
+  {
+    "id": "prensa-4467",
+    "fecha": "2023-12-15",
+    "tipo": "economico",
+    "titulo": "Bolivia inaugura en Potosí su primera planta industrial de carbonato de litio",
+    "url": "https://elpais.com/america/2023-12-18/bolivia-inaugura-su-primera-planta-industrial-de-carbonato-de-litio.html?autoplay=1",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2023-12-18/bolivia-inaugura-su-primera-planta-industrial-de-carbonato-de-litio.html?autoplay=1"
   },
   {
     "fecha": "2024",
@@ -3875,6 +5727,39 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4475",
+    "fecha": "2024-01",
+    "tipo": "social",
+    "titulo": "Seguidores de Evo Morales bloquean rutas del Chapare en rechazo a las decisiones del Tribunal Constitucional",
+    "url": "https://elpais.com/internacional/2024-01-23/evo-morales-lidera-un-corte-de-carreteras-en-bolivia-en-contra-de-su-inhabilitacion-como-candidato-presidencial.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/internacional/2024-01-23/evo-morales-lidera-un-corte-de-carreteras-en-bolivia-en-contra-de-su-inhabilitacion-como-candidato-presidencial.html"
+  },
+  {
+    "id": "prensa-4479",
+    "fecha": "2024-02",
+    "tipo": "politico",
+    "titulo": "La Asamblea acuerda el procedimiento para convocar las elecciones judiciales tras dos semanas de bloqueos",
+    "url": "https://elpais.com/america/2024-02-08/dos-semanas-de-bloqueos-propiciados-por-evo-morales-logran-la-convocatoria-de-elecciones-judiciales-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-02-08/dos-semanas-de-bloqueos-propiciados-por-evo-morales-logran-la-convocatoria-de-elecciones-judiciales-en-bolivia.html"
+  },
+  {
+    "id": "prensa-4484",
+    "fecha": "2024-02",
+    "tipo": "economico",
+    "titulo": "El Gobierno acuerda con los empresarios flexibilizar controles a las exportaciones ante la escasez de dólares",
+    "url": "https://elpais.com/america/2024-02-21/bolivia-flexibiliza-su-modelo-economico-para-enfrentar-la-crisis-cambiaria.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-02-21/bolivia-flexibiliza-su-modelo-economico-para-enfrentar-la-crisis-cambiaria.html"
+  },
+  {
     "fecha": "2024-03-23",
     "tipo": "social",
     "titulo": "Bolivia realiza el Censo de Población y Vivienda",
@@ -3884,6 +5769,50 @@
     "fuente_fecha": "https://fm.ine.gob.bo/index.php/catalog/132",
     "id": "suceso-265",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4509",
+    "fecha": "2024-04",
+    "tipo": "politico",
+    "titulo": "La Policía detiene al exministro Alberto Echazú en la investigación por irregularidades en el programa del litio",
+    "url": "https://elpais.com/america/2024-04-23/detenido-el-exministro-de-evo-morales-que-estuvo-a-cargo-de-la-estrategia-de-industrializacion-del-litio-boliviano.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-04-23/detenido-el-exministro-de-evo-morales-que-estuvo-a-cargo-de-la-estrategia-de-industrializacion-del-litio-boliviano.html"
+  },
+  {
+    "id": "prensa-4507",
+    "fecha": "2024-04-16",
+    "tipo": "social",
+    "titulo": "El sector médico protesta contra el proyecto que limitaría el ejercicio laboral después de los 65 años",
+    "url": "https://elpais.com/america/2024-04-17/decenas-de-medicos-protestan-en-bolivia-contra-la-nueva-ley-de-jubilacion.html?autoplay=1",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-04-17/decenas-de-medicos-protestan-en-bolivia-contra-la-nueva-ley-de-jubilacion.html?autoplay=1"
+  },
+  {
+    "id": "prensa-4521",
+    "fecha": "2024-06",
+    "tipo": "politico",
+    "titulo": "Una sesión legislativa cuestionada por el Tribunal Constitucional vota a favor del cese de los magistrados prorrogados",
+    "url": "https://elpais.com/america/2024-06-08/el-parlamento-boliviano-suspende-a-los-magistrados-de-las-altas-cortes-en-una-sesion-declarada-ilegal-por-el-constitucional.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-06-08/el-parlamento-boliviano-suspende-a-los-magistrados-de-las-altas-cortes-en-una-sesion-declarada-ilegal-por-el-constitucional.html"
+  },
+  {
+    "id": "prensa-q3-3",
+    "fecha": "2024-06-25",
+    "tipo": "economico",
+    "titulo": "El Banco Central habilita medios electrónicos de pago para operaciones con activos virtuales",
+    "url": "https://www.bcb.gob.bo/webdocs/files_noticias/CP_35%20NormativaActivosVirtuales4.pdf#page=1",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.bcb.gob.bo/webdocs/files_noticias/CP_35%20NormativaActivosVirtuales4.pdf#page=1"
   },
   {
     "fecha": "2024-06-26",
@@ -3908,6 +5837,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4554",
+    "fecha": "2024-08-06",
+    "tipo": "politico",
+    "titulo": "Luis Arce anuncia una consulta sobre subsidios a los combustibles, reelección y distribución de escaños",
+    "url": "https://elpais.com/america/2024-08-06/luis-arce-anuncia-un-referendum-sobre-la-subvencion-de-los-combustibles-y-la-reeleccion-presidencial.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-08-06/luis-arce-anuncia-un-referendum-sobre-la-subvencion-de-los-combustibles-y-la-reeleccion-presidencial.html"
+  },
+  {
     "id": "suceso-358",
     "fecha": "2024-09",
     "tipo": "social",
@@ -3917,6 +5857,28 @@
     "naturaleza": "hito",
     "precision": "mes",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4562",
+    "fecha": "2024-09",
+    "tipo": "social",
+    "titulo": "En Santa Cruz se protesta contra los resultados preliminares del censo por su efecto en los recursos y la representación",
+    "url": "https://elpais.com/america/2024-09-03/protestas-en-santa-cruz-contra-el-censo-que-conto-pocos-bolivianos-en-la-region.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-09-03/protestas-en-santa-cruz-contra-el-censo-que-conto-pocos-bolivianos-en-la-region.html"
+  },
+  {
+    "id": "prensa-4567",
+    "fecha": "2024-09-17",
+    "tipo": "social",
+    "titulo": "Evo Morales inicia una marcha hacia La Paz con demandas económicas y de habilitación electoral",
+    "url": "https://elpais.com/america/2024-09-17/evo-morales-marcha-contra-luis-arce-y-reclama-su-habilitacion-en-las-elecciones-bolivianas.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-09-17/evo-morales-marcha-contra-luis-arce-y-reclama-su-habilitacion-en-las-elecciones-bolivianas.html"
   },
   {
     "fecha": "2024-09-30",
@@ -3939,6 +5901,28 @@
     "fuente_fecha": "https://www.defensoria.gob.bo/uploads/files/informe-defensorial-24-di%CC%81assituacio%CC%81n-de-conflictividad-en-bolivia-entre-octubre-y-noviembre-de-2024.pdf#page=30",
     "id": "suceso-269",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4592",
+    "fecha": "2024-11-01",
+    "tipo": "social",
+    "titulo": "Manifestantes toman instalaciones militares y retienen a uniformados durante los bloqueos en Cochabamba",
+    "url": "https://elpais.com/america/2024-11-01/un-grupo-de-seguidores-de-evo-morales-toma-a-militares-como-rehenes-en-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-11-01/un-grupo-de-seguidores-de-evo-morales-toma-a-militares-como-rehenes-en-bolivia.html"
+  },
+  {
+    "id": "prensa-4598",
+    "fecha": "2024-11-14",
+    "tipo": "politico",
+    "titulo": "Una sala constitucional reconoce a la dirección del MAS afín a Luis Arce y desplaza a Evo Morales",
+    "url": "https://elpais.com/america/2024-11-15/evo-morales-se-queda-sin-partido-politico-por-orden-de-un-tribunal-constitucional-boliviano.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2024-11-15/evo-morales-se-queda-sin-partido-politico-por-orden-de-un-tribunal-constitucional-boliviano.html"
   },
   {
     "fecha": "2024-12-15",
@@ -3986,6 +5970,17 @@
     "nota_fecha": "Balance del año de referencia; no corresponde a un acontecimiento de un solo día.",
     "id": "suceso-275",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-4618",
+    "fecha": "2025-01",
+    "tipo": "internacional",
+    "titulo": "Bolivia solicita diálogo bilateral ante el anuncio argentino de instalar una cerca fronteriza en Salta",
+    "url": "https://elpais.com/argentina/2025-01-28/el-gobierno-de-milei-levantara-una-cerca-de-alambre-en-la-frontera-con-bolivia-contra-el-narcotrafico.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/argentina/2025-01-28/el-gobierno-de-milei-levantara-una-cerca-de-alambre-en-la-frontera-con-bolivia-contra-el-narcotrafico.html"
   },
   {
     "fecha": "2025-01-01",
@@ -4208,6 +6203,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4782",
+    "fecha": "2025-11",
+    "tipo": "internacional",
+    "titulo": "El Gobierno anuncia que permitirá el retorno de la agencia antidrogas estadounidense, expulsada en 2008",
+    "url": "https://elpais.com/america/2025-11-14/el-presidente-de-bolivia-reabre-la-puerta-a-la-dea-estadounidense-despues-de-casi-20-anos.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2025-11-14/el-presidente-de-bolivia-reabre-la-puerta-a-la-dea-estadounidense-despues-de-casi-20-anos.html"
+  },
+  {
     "id": "suceso-380",
     "fecha": "2025-11-06",
     "tipo": "politico",
@@ -4250,6 +6256,39 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q6-2",
+    "fecha": "2025-11-17",
+    "tipo": "economico",
+    "titulo": "CAF aprueba un préstamo de liquidez de hasta 550 millones de dólares para Bolivia",
+    "url": "https://www.caf.com/es/actualidad/noticias/caf-aprueba-prestamo-de-liquidez-por-usd-550-millones-en-apoyo-a-bolivia/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.caf.com/es/actualidad/noticias/caf-aprueba-prestamo-de-liquidez-por-usd-550-millones-en-apoyo-a-bolivia/"
+  },
+  {
+    "id": "prensa-q5-1",
+    "fecha": "2025-11-20",
+    "tipo": "politico",
+    "titulo": "Rodrigo Paz cierra el Ministerio de Justicia y Transparencia Institucional",
+    "url": "https://historico.abi.bo/index.php/gobierno2/71145-presidente-paz-cierra-el-ministerio-de-justicia-y-transparencia-institucional-y-asegura-que-acaba-la-persecucion-e-injerencia",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://historico.abi.bo/index.php/gobierno2/71145-presidente-paz-cierra-el-ministerio-de-justicia-y-transparencia-institucional-y-asegura-que-acaba-la-persecucion-e-injerencia"
+  },
+  {
+    "id": "prensa-q14-0",
+    "fecha": "2025-11-24",
+    "tipo": "politico",
+    "titulo": "El Tribunal Constitucional fija el cese de siete magistrados con mandato prorrogado",
+    "url": "https://unitel.bo/noticias/seguridad/tribunal-constitucional-anuncia-el-fin-de-la-prorroga-de-mandato-de-magistrados-constitucionales-y-del-tsj-NK18301059",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://unitel.bo/noticias/seguridad/tribunal-constitucional-anuncia-el-fin-de-la-prorroga-de-mandato-de-magistrados-constitucionales-y-del-tsj-NK18301059"
   },
   {
     "id": "suceso-382",
@@ -4296,6 +6335,61 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4786",
+    "fecha": "2025-12",
+    "tipo": "internacional",
+    "titulo": "La OMS recomienda mantener la hoja de coca bajo control internacional tras la solicitud de revisión de Bolivia y Colombia",
+    "url": "https://elpais.com/america-colombia/2025-12-05/la-oms-rechaza-la-peticion-de-bolivia-y-colombia-para-sacar-la-hoja-de-coca-de-la-lista-de-sustancias-mas-perseguidas.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america-colombia/2025-12-05/la-oms-rechaza-la-peticion-de-bolivia-y-colombia-para-sacar-la-hoja-de-coca-de-la-lista-de-sustancias-mas-perseguidas.html"
+  },
+  {
+    "id": "prensa-4796",
+    "fecha": "2025-12",
+    "tipo": "social",
+    "titulo": "Los bloqueos contra el retiro de la subvención a la gasolina alcanzan a seis departamentos",
+    "url": "https://elpais.com/america/2025-12-23/protestas-y-bloqueos-de-carreteras-en-bolivia-contra-la-eliminacion-de-los-subsidios-a-la-gasolina.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2025-12-23/protestas-y-bloqueos-de-carreteras-en-bolivia-contra-la-eliminacion-de-los-subsidios-a-la-gasolina.html"
+  },
+  {
+    "id": "prensa-4797",
+    "fecha": "2025-12",
+    "tipo": "politico",
+    "titulo": "El vicepresidente Edmand Lara se declara opositor al Gobierno de Rodrigo Paz",
+    "url": "https://elpais.com/america/2025-12-29/el-vicepresidente-de-bolivia-rompe-con-paz-y-se-declara-oposicion.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2025-12-29/el-vicepresidente-de-bolivia-rompe-con-paz-y-se-declara-oposicion.html"
+  },
+  {
+    "id": "prensa-q6-0",
+    "fecha": "2025-12-01",
+    "tipo": "internacional",
+    "titulo": "La Cancillería anuncia la exención progresiva de visado para ciudadanos de ocho países",
+    "url": "https://cancilleria.gob.bo/mre/2025/12/01/23577/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://cancilleria.gob.bo/mre/2025/12/01/23577/"
+  },
+  {
+    "id": "prensa-q9-0",
+    "fecha": "2025-12-01",
+    "tipo": "economico",
+    "titulo": "El Banco Central empieza a publicar un valor diario de referencia del dólar basado en operaciones del sistema financiero",
+    "url": "https://www.bcb.gob.bo/webdocs/10_notas_prensa/COMUNICADO%20DE%20PRENSA%20BCB_DIC_ok.pdf#page=1",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.bcb.gob.bo/webdocs/10_notas_prensa/COMUNICADO%20DE%20PRENSA%20BCB_DIC_ok.pdf#page=1"
+  },
+  {
     "id": "suceso-315",
     "fecha": "2025-12-09",
     "tipo": "internacional",
@@ -4305,6 +6399,17 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4788",
+    "fecha": "2025-12-10",
+    "tipo": "politico",
+    "titulo": "El expresidente Luis Arce es detenido en La Paz en el marco de la investigación sobre el Fondo Indígena",
+    "url": "https://elpais.com/america/2025-12-10/detenido-el-expresidente-de-bolivia-luis-arce.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2025-12-10/detenido-el-expresidente-de-bolivia-luis-arce.html"
   },
   {
     "fecha": "2025-12-17",
@@ -4340,6 +6445,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4800",
+    "fecha": "2026-01-05",
+    "tipo": "social",
+    "titulo": "Organizaciones campesinas, mineras y del magisterio marchan en La Paz por la abrogación del Decreto 5503",
+    "url": "https://elpais.com/america/2026-01-05/campesinos-maestros-y-mineros-protestan-en-bolivia-contra-la-eliminacion-de-las-subvenciones-a-la-gasolina.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-01-05/campesinos-maestros-y-mineros-protestan-en-bolivia-contra-la-eliminacion-de-las-subvenciones-a-la-gasolina.html"
+  },
+  {
+    "id": "prensa-4802",
+    "fecha": "2026-01-08",
+    "tipo": "politico",
+    "titulo": "Asesinan a Mauricio Aramayo, exdirector del Senasag y coordinador de la campaña de Rodrigo Paz",
+    "url": "https://elpais.com/america/2026-01-09/asesinado-a-tiros-un-politico-cercano-al-presidente-de-bolivia-y-exdirector-de-una-empresa-publica.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-01-09/asesinado-a-tiros-un-politico-cercano-al-presidente-de-bolivia-y-exdirector-de-una-empresa-publica.html"
+  },
+  {
     "fecha": "2026-01-13",
     "tipo": "economico",
     "titulo": "Tras protestas y negociaciones, el gobierno sustituye el Decreto 5503 por el 5516 y mantiene los nuevos precios de los combustibles",
@@ -4349,6 +6476,17 @@
     "fuente_fecha": "https://economiayfinanzas.gob.bo/sites/default/files/2026-01/Informe%20%E2%80%9CDe%20la%20crisis%20a%20la%20estabilidad%20econo%CC%81mica%E2%80%9D.pdf#page=7",
     "id": "suceso-282",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-q7-0",
+    "fecha": "2026-01-26",
+    "tipo": "social",
+    "titulo": "Comienza el pago nacional del Programa Extraordinario de Protección y Equidad para familias vulnerables",
+    "url": "https://historico.abi.bo/index.php/noticias/sociedad/36-notas/noticias/economia/71368-habilitan-lineas-gratuitas-para-consultas-sobre-los-beneficiarios-del-bono-pepe",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://historico.abi.bo/index.php/noticias/sociedad/36-notas/noticias/economia/71368-habilitan-lineas-gratuitas-para-consultas-sobre-los-beneficiarios-del-bono-pepe"
   },
   {
     "id": "suceso-364",
@@ -4373,6 +6511,39 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-q7-2",
+    "fecha": "2026-02",
+    "tipo": "social",
+    "titulo": "Santa Cruz declara alerta roja sanitaria por el brote de chikunguña",
+    "url": "https://abi.bo/sedes-declara-alerta-roja-en-santa-cruz-por-brote-de-chikungunya/",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/sedes-declara-alerta-roja-en-santa-cruz-por-brote-de-chikungunya/"
+  },
+  {
+    "id": "prensa-4816",
+    "fecha": "2026-02",
+    "tipo": "social",
+    "titulo": "Bolivia crea una comisión para investigar casos de abuso sexual en la Iglesia, incluidos los prescritos",
+    "url": "https://elpais.com/sociedad/2026-02-16/bolivia-crea-una-comision-contra-la-impunidad-que-investigara-los-casos-de-pederastia-en-la-iglesia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/sociedad/2026-02-16/bolivia-crea-una-comision-contra-la-impunidad-que-investigara-los-casos-de-pederastia-en-la-iglesia.html"
+  },
+  {
+    "id": "prensa-q14-3",
+    "fecha": "2026-02",
+    "tipo": "economico",
+    "titulo": "Starlink comienza a prestar internet satelital en Bolivia con una licencia experimental",
+    "url": "https://www.oopp.gob.bo/nota_prensa/starlink-opera-con-una-licencia-experimental-en-bolivia-amazon-ya-hizo-su-solicitud/",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.oopp.gob.bo/nota_prensa/starlink-opera-con-una-licencia-experimental-en-bolivia-amazon-ya-hizo-su-solicitud/"
+  },
+  {
     "id": "suceso-386",
     "fecha": "2026-02-03",
     "tipo": "economico",
@@ -4382,6 +6553,28 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q8-1",
+    "fecha": "2026-02-04",
+    "tipo": "internacional",
+    "titulo": "El Banco Mundial aprueba 200 millones de dólares para reforzar el sistema boliviano de protección social",
+    "url": "https://www.bancomundial.org/es/news/press-release/2026/02/05/world-bank-group-approves-us-200-million-to-protect-vulnerable-bolivians-and-strengthen-social-protection",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.bancomundial.org/es/news/press-release/2026/02/05/world-bank-group-approves-us-200-million-to-protect-vulnerable-bolivians-and-strengthen-social-protection"
+  },
+  {
+    "id": "prensa-4821",
+    "fecha": "2026-02-26",
+    "tipo": "politico",
+    "titulo": "Una jueza dispone prisión preventiva para el alcalde de Santa Cruz de la Sierra por el caso de las obras de pavimentación",
+    "url": "https://elpais.com/america/2026-02-28/enviado-a-prision-por-corrupcion-el-acalde-de-la-capital-economica-de-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-02-28/enviado-a-prision-por-corrupcion-el-acalde-de-la-capital-economica-de-bolivia.html"
   },
   {
     "id": "suceso-387",
@@ -4417,6 +6610,28 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-q10-0",
+    "fecha": "2026-03-16",
+    "tipo": "internacional",
+    "titulo": "Bolivia y Brasil acuerdan reactivar los comités fronterizos de Puerto Suárez, Puerto Quijarro y San Matías",
+    "url": "https://cancilleria.gob.bo/mre/2026/03/16/24664/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://cancilleria.gob.bo/mre/2026/03/16/24664/"
+  },
+  {
+    "id": "prensa-q16-0",
+    "fecha": "2026-03-18",
+    "tipo": "economico",
+    "titulo": "YPFB anuncia el inicio de compensaciones para 2.634 afectados por las fallas del combustible",
+    "url": "https://abi.bo/ypfb-inicia-el-pago-de-compensaciones-a-2-634-afectados-por-el-combustible-desestabilizado/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/ypfb-inicia-el-pago-de-compensaciones-a-2-634-afectados-por-el-combustible-desestabilizado/"
+  },
+  {
     "fecha": "2026-03-22",
     "tipo": "politico",
     "titulo": "Bolivia celebra elecciones departamentales y municipales",
@@ -4437,6 +6652,50 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4845",
+    "fecha": "2026-03-31",
+    "tipo": "economico",
+    "titulo": "El presidente denuncia un presunto sistema de sustracción y adulteración de combustibles importados por YPFB",
+    "url": "https://elpais.com/america/2026-04-01/paz-denuncia-una-red-de-robo-y-adulteracion-de-gasolina-dentro-de-la-petrolera-estatal-de-bolivia.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-04-01/paz-denuncia-una-red-de-robo-y-adulteracion-de-gasolina-dentro-de-la-petrolera-estatal-de-bolivia.html"
+  },
+  {
+    "id": "prensa-4850",
+    "fecha": "2026-04",
+    "tipo": "economico",
+    "titulo": "La Ley 1720 abre la posibilidad de convertir pequeñas propiedades agrarias en medianas para acceder al crédito",
+    "url": "https://elpais.com/america/2026-04-15/la-mayor-reforma-agraria-del-siglo-en-bolivia-amenaza-las-pequenas-tierras-campesinas.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-04-15/la-mayor-reforma-agraria-del-siglo-en-bolivia-amenaza-las-pequenas-tierras-campesinas.html"
+  },
+  {
+    "id": "prensa-q15-0",
+    "fecha": "2026-04",
+    "tipo": "economico",
+    "titulo": "Se elimina el Impuesto a las Transacciones Financieras y se restituye el crédito fiscal íntegro en combustibles",
+    "url": "https://abi.bo/paz-promulga-ley-que-elimina-el-itf-y-que-restituye-el-100-del-credito-fiscal-en-combustibles/",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/paz-promulga-ley-que-elimina-el-itf-y-que-restituye-el-100-del-credito-fiscal-en-combustibles/"
+  },
+  {
+    "id": "prensa-q10-2",
+    "fecha": "2026-04-01",
+    "tipo": "politico",
+    "titulo": "El Tribunal Supremo Electoral confirma que se cancela la segunda vuelta para la Gobernación de La Paz",
+    "url": "https://abi.bo/tse-ratifica-que-no-habra-segunda-vuelta-en-la-gobernacion-de-la-paz/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/tse-ratifica-que-no-habra-segunda-vuelta-en-la-gobernacion-de-la-paz/"
   },
   {
     "fecha": "2026-04-08",
@@ -4483,6 +6742,50 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4864",
+    "fecha": "2026-05",
+    "tipo": "internacional",
+    "titulo": "Bolivia solicita la salida de la embajadora de Colombia tras las declaraciones de Gustavo Petro sobre las protestas",
+    "url": "https://elpais.com/america-colombia/2026-05-20/bolivia-expulsa-a-la-embajadora-de-colombia-tras-senalar-a-petro-de-injerencia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america-colombia/2026-05-20/bolivia-expulsa-a-la-embajadora-de-colombia-tras-senalar-a-petro-de-injerencia.html"
+  },
+  {
+    "id": "prensa-4866",
+    "fecha": "2026-05",
+    "tipo": "internacional",
+    "titulo": "El Gobierno denuncia ante la OEA un intento de desestabilización durante las movilizaciones",
+    "url": "https://elpais.com/america/2026-05-20/rodrigo-paz-anticipa-cambios-en-su-gobierno-tras-denunciar-ante-la-oea-un-intento-de-desestabilizacion.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-05-20/rodrigo-paz-anticipa-cambios-en-su-gobierno-tras-denunciar-ante-la-oea-un-intento-de-desestabilizacion.html"
+  },
+  {
+    "id": "prensa-4877",
+    "fecha": "2026-05",
+    "tipo": "social",
+    "titulo": "La justicia confirma la condena de dos superiores jesuitas por encubrir abusos sexuales de Alfonso Pedrajas",
+    "url": "https://elpais.com/sociedad/2026-05-29/la-justicia-de-bolivia-ratifica-la-condena-de-los-jesuitas-que-encubrieron-casos-de-pederastia-estos-delitos-son-de-lesa-humanidad.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/sociedad/2026-05-29/la-justicia-de-bolivia-ratifica-la-condena-de-los-jesuitas-que-encubrieron-casos-de-pederastia-estos-delitos-son-de-lesa-humanidad.html"
+  },
+  {
+    "id": "prensa-q14-1",
+    "fecha": "2026-05",
+    "tipo": "politico",
+    "titulo": "Los tribunales electorales acuerdan impulsar la reforma electoral y renovar el padrón biométrico",
+    "url": "https://fuentedirecta.oep.org.bo/noticia/el-oep-priorizara-en-adelante-la-reforma-electoral-y-un-nuevo-padron-electoral-biometrico/",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://fuentedirecta.oep.org.bo/noticia/el-oep-priorizara-en-adelante-la-reforma-electoral-y-un-nuevo-padron-electoral-biometrico/"
+  },
+  {
     "fecha": "2026-05-01",
     "tipo": "social",
     "titulo": "La COB convoca un paro indefinido y comienza la ola de protestas de mayo",
@@ -4493,6 +6796,17 @@
     "nota_fecha": "La convocatoria del 1 de mayo precedió a la intensificación de los bloqueos el día 4.",
     "id": "suceso-288",
     "revisado": "2026-12-12"
+  },
+  {
+    "id": "prensa-q10-1",
+    "fecha": "2026-05-04",
+    "tipo": "politico",
+    "titulo": "Las autoridades departamentales y municipales elegidas en los comicios subnacionales asumen sus cargos",
+    "url": "https://abi.bo/autoridades-nacionales-y-municipales-son-posesionados-y-asumen-sus-cargos/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/autoridades-nacionales-y-municipales-son-posesionados-y-asumen-sus-cargos/"
   },
   {
     "id": "suceso-390",
@@ -4550,6 +6864,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4870",
+    "fecha": "2026-05-22",
+    "tipo": "social",
+    "titulo": "La Policía y manifestantes se enfrentan cuando los movilizados intentan cortar el acceso al aeropuerto de El Alto",
+    "url": "https://elpais.com/america/2026-05-22/la-policia-choca-en-la-paz-con-manifestantes-que-intentaban-bloquear-el-acceso-al-aeropuerto.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-05-22/la-policia-choca-en-la-paz-con-manifestantes-que-intentaban-bloquear-el-acceso-al-aeropuerto.html"
+  },
+  {
+    "id": "prensa-4873",
+    "fecha": "2026-05-25",
+    "tipo": "social",
+    "titulo": "El Gobierno reconoce la muerte de un manifestante durante las protestas contra Rodrigo Paz",
+    "url": "https://elpais.com/america/2026-05-25/el-gobierno-boliviano-admite-la-muerte-de-un-manifestante-en-medio-de-nuevas-protestas.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-05-25/el-gobierno-boliviano-admite-la-muerte-de-un-manifestante-en-medio-de-nuevas-protestas.html"
+  },
+  {
     "id": "suceso-395",
     "fecha": "2026-05-27",
     "tipo": "politico",
@@ -4570,6 +6906,17 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4889",
+    "fecha": "2026-06-17",
+    "tipo": "politico",
+    "titulo": "El Gobierno y la Central Obrera Boliviana abren negociaciones tras más de seis semanas de conflicto",
+    "url": "https://elpais.com/america/2026-06-18/los-manifestantes-en-bolivia-exigen-la-libertad-de-los-sindicalistas-presos-para-levantar-las-protestas.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-06-18/los-manifestantes-en-bolivia-exigen-la-libertad-de-los-sindicalistas-presos-para-levantar-las-protestas.html"
   },
   {
     "fecha": "2026-06-19",
@@ -4606,6 +6953,17 @@
     "revisado": "2026-12-12"
   },
   {
+    "id": "prensa-4893",
+    "fecha": "2026-06-23",
+    "tipo": "social",
+    "titulo": "La Administradora Boliviana de Carreteras informa de la reapertura de la red vial tras más de 50 días de conflicto",
+    "url": "https://elpais.com/america/2026-06-23/paz-logra-desbloquear-las-carreteras-de-bolivia-despues-de-mas-de-50-dias-de-conflicto-social.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-06-23/paz-logra-desbloquear-las-carreteras-de-bolivia-despues-de-mas-de-50-dias-de-conflicto-social.html"
+  },
+  {
     "id": "suceso-400",
     "fecha": "2026-06-29",
     "tipo": "economico",
@@ -4628,6 +6986,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4910",
+    "fecha": "2026-07",
+    "tipo": "internacional",
+    "titulo": "La Policía detiene en Bolivia a presuntos reclutadores de ciudadanos bolivianos para combatir en Ucrania al servicio de Rusia",
+    "url": "https://elpais.com/america/2026-07-22/detenida-en-bolivia-una-supuesta-red-de-reclutadores-para-el-ejercito-ruso.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-07-22/detenida-en-bolivia-una-supuesta-red-de-reclutadores-para-el-ejercito-ruso.html"
+  },
+  {
+    "id": "prensa-4914",
+    "fecha": "2026-07",
+    "tipo": "politico",
+    "titulo": "La Fiscalía ordena aprehender a Evo Morales por su presunta participación en los bloqueos de mayo y junio",
+    "url": "https://elpais.com/america/2026-07-29/la-fiscalia-de-bolivia-ordena-la-detencion-del-expresidente-evo-morales.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-07-29/la-fiscalia-de-bolivia-ordena-la-detencion-del-expresidente-evo-morales.html"
+  },
+  {
     "id": "suceso-399",
     "fecha": "2026-07-01",
     "tipo": "economico",
@@ -4639,6 +7019,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-4913",
+    "fecha": "2026-07-28",
+    "tipo": "politico",
+    "titulo": "La Policía detiene al exministro de Hidrocarburos Mauricio Medinaceli por la investigación sobre gasolina adulterada",
+    "url": "https://elpais.com/america/2026-07-29/detenido-el-exministro-de-hidrocarburos-de-bolivia-por-la-distribucion-de-gasolina-adulterada.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-07-29/detenido-el-exministro-de-hidrocarburos-de-bolivia-por-la-distribucion-de-gasolina-adulterada.html"
+  },
+  {
+    "id": "prensa-q12-2",
+    "fecha": "2026-07-30",
+    "tipo": "economico",
+    "titulo": "El gabinete prolonga hasta diciembre la subvención al gas licuado de petróleo de plantas y refinerías",
+    "url": "https://abi.bo/gobierno-amplia-hasta-fin-de-ano-la-subvencion-al-gas-licuado-de-petroleo/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/gobierno-amplia-hasta-fin-de-ano-la-subvencion-al-gas-licuado-de-petroleo/"
+  },
+  {
     "id": "suceso-401",
     "fecha": "2026-08",
     "tipo": "internacional",
@@ -4648,6 +7050,28 @@
     "naturaleza": "hito",
     "precision": "mes",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4921",
+    "fecha": "2026-08",
+    "tipo": "economico",
+    "titulo": "El Banco Central endurece la política monetaria para reducir la cantidad de bolivianos en circulación",
+    "url": "https://elpais.com/america/2026-08-17/alivio-en-bolivia-por-la-apreciacion-de-la-moneda-tras-el-anuncio-de-un-prestamo-del-fmi.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-08-17/alivio-en-bolivia-por-la-apreciacion-de-la-moneda-tras-el-anuncio-de-un-prestamo-del-fmi.html"
+  },
+  {
+    "id": "prensa-q15-1",
+    "fecha": "2026-08-03",
+    "tipo": "politico",
+    "titulo": "Héctor Huanca asume la Cancillería y Fernando Aramayo pasa al Ministerio de la Presidencia",
+    "url": "https://abi.bo/posesionan-a-fernando-aramayo-como-ministro-de-la-presidencia-y-a-hector-huanca-como-canciller-de-bolivia/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/posesionan-a-fernando-aramayo-como-ministro-de-la-presidencia-y-a-hector-huanca-como-canciller-de-bolivia/"
   },
   {
     "id": "suceso-402",
@@ -4683,6 +7107,28 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-q11-0",
+    "fecha": "2026-08-25",
+    "tipo": "politico",
+    "titulo": "Christian Morales asume el Ministerio de Economía tras la salida de José Gabriel Espinoza",
+    "url": "https://economiayfinanzas.gob.bo/node/22948",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://economiayfinanzas.gob.bo/node/22948"
+  },
+  {
+    "id": "prensa-4933",
+    "fecha": "2026-08-25",
+    "tipo": "politico",
+    "titulo": "La Fiscalía abre una investigación sobre posibles vínculos del exasesor presidencial Fernando Cerimedo con el narcotráfico",
+    "url": "https://elpais.com/america/2026-08-26/la-fiscalia-boliviana-abre-una-tercera-investigacion-contra-cerimedo-por-supuestos-vinculos-con-el-narcotrafico.html",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/america/2026-08-26/la-fiscalia-boliviana-abre-una-tercera-investigacion-contra-cerimedo-por-supuestos-vinculos-con-el-narcotrafico.html"
+  },
+  {
     "id": "suceso-318",
     "fecha": "2026-08-26",
     "tipo": "internacional",
@@ -4692,6 +7138,28 @@
     "naturaleza": "hito",
     "precision": "dia",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-4951",
+    "fecha": "2026-09",
+    "tipo": "social",
+    "titulo": "Exinternos de un albergue de menores presentan una denuncia penal por abusos sexuales de un sacerdote en Bolivia",
+    "url": "https://elpais.com/argentina/2026-09-24/denunciado-penalmente-un-cura-espanol-por-abusos-sexuales-en-un-orfanato-en-bolivia-tenemos-esperanza-de-justicia.html",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://elpais.com/argentina/2026-09-24/denunciado-penalmente-un-cura-espanol-por-abusos-sexuales-en-un-orfanato-en-bolivia-tenemos-esperanza-de-justicia.html"
+  },
+  {
+    "id": "prensa-q13-2",
+    "fecha": "2026-09",
+    "tipo": "social",
+    "titulo": "Se difunde el aumento del 13 % de los cultivos de coca en áreas protegidas de Bolivia durante 2025",
+    "url": "https://www.vision360.bo/noticias/2026/09/09/66851-informe-de-la-unodc-senala-que-los-cultivos-de-coca-en-las-areas-protegidas-reportaron-un-incremento-del-13por_ciento",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.vision360.bo/noticias/2026/09/09/66851-informe-de-la-unodc-senala-que-los-cultivos-de-coca-en-las-areas-protegidas-reportaron-un-incremento-del-13por_ciento"
   },
   {
     "id": "suceso-404",
@@ -4738,6 +7206,39 @@
     "revisado": "2026-12-13"
   },
   {
+    "id": "prensa-q5-0-1",
+    "fecha": "2026-10",
+    "tipo": "politico",
+    "titulo": "La Asamblea designa a José Armando Urioste como fiscal general interino",
+    "url": "https://unitel.bo/noticias/politica/oficial-ya-existe-hora-lugar-y-fecha-para-la-posesion-de-jorge-armando-urioste-como-fiscal-general-interino-OL23931816",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://unitel.bo/noticias/politica/oficial-ya-existe-hora-lugar-y-fecha-para-la-posesion-de-jorge-armando-urioste-como-fiscal-general-interino-OL23931816"
+  },
+  {
+    "id": "prensa-q8-2",
+    "fecha": "2026-10-01",
+    "tipo": "economico",
+    "titulo": "CAF aprueba 224 millones de dólares para reactivar obras de la red vial boliviana",
+    "url": "https://www.caf.com/es/actualidad/noticias/caf-aprobo-usd-224-millones-para-reactivar-obras-viales-estrategicas-en-bolivia/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.caf.com/es/actualidad/noticias/caf-aprobo-usd-224-millones-para-reactivar-obras-viales-estrategicas-en-bolivia/"
+  },
+  {
+    "id": "prensa-q5-0",
+    "fecha": "2026-10-02",
+    "tipo": "politico",
+    "titulo": "La Asamblea suspende al fiscal general Roger Mariaca tras su aprehensión por presuntos vínculos con el narcotráfico",
+    "url": "https://presidencia.gob.bo/index.php/nota_prensa/reconocimiento-del-fiscal-general-interino-paz-ve-como-desafios-recuperar-institucionalidad-credibilidad-independencia-y-transformacion-de-la-justicia/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://presidencia.gob.bo/index.php/nota_prensa/reconocimiento-del-fiscal-general-interino-paz-ve-como-desafios-recuperar-institucionalidad-credibilidad-independencia-y-transformacion-de-la-justicia/"
+  },
+  {
     "id": "suceso-367",
     "fecha": "2026-10-16",
     "tipo": "internacional",
@@ -4746,6 +7247,39 @@
     "fuente_fecha": "https://www.chile.gob.cl/la-paz/noticias/declaracion-conjunta-de-los-presidentes-del-estado-plurinacional-de",
     "naturaleza": "hito",
     "precision": "dia",
+    "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q12-1",
+    "fecha": "2026-11-03",
+    "tipo": "social",
+    "titulo": "Defensa convoca a los tres niveles de gobierno para atender una emergencia que afecta a más de 114.000 familias",
+    "url": "https://abi.bo/defensa-convoca-a-los-tres-niveles-del-estado-ante-emergencia-que-afecta-a-mas-de-114-000-familias/",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://abi.bo/defensa-convoca-a-los-tres-niveles-del-estado-ante-emergencia-que-afecta-a-mas-de-114-000-familias/"
+  },
+  {
+    "id": "prensa-q8-0",
+    "fecha": "2026-11-04",
+    "tipo": "economico",
+    "titulo": "El BID aprueba un programa de 500 millones de dólares para la estabilidad fiscal y cambiaria de Bolivia",
+    "url": "https://www.iadb.org/es/proyecto/BO-L1247",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://www.iadb.org/es/proyecto/BO-L1247"
+  },
+  {
+    "fecha": "2026-11-12",
+    "tipo": "politico",
+    "titulo": "El Senado aprueba sus diez comisiones y veinte comités para la gestión 2026–2027 con 28 votos a favor",
+    "url": "https://senado.gob.bo/noticias/senado-define-la-conformacion-de-sus-comisiones-y-comites-para-la-legislatura-2026-2027",
+    "naturaleza": "hito",
+    "precision": "dia",
+    "fuente_fecha": "https://senado.gob.bo/noticias/senado-define-la-conformacion-de-sus-comisiones-y-comites-para-la-legislatura-2026-2027",
+    "id": "senado-comisiones-2026",
     "revisado": "2026-12-13"
   },
   {
@@ -4769,6 +7303,17 @@
     "naturaleza": "hito",
     "precision": "mes",
     "revisado": "2026-12-13"
+  },
+  {
+    "id": "prensa-q9-1",
+    "fecha": "2026-12",
+    "tipo": "economico",
+    "titulo": "El ministro de Economía presenta al Legislativo las previsiones del presupuesto de 2027, con un déficit proyectado del 6,7 %",
+    "url": "https://unitel.bo/noticias/economia/ministro-de-economia-llega-al-legislativo-para-interiorizar-el-proyecto-de-ley-del-pge-2027-JD25370458",
+    "naturaleza": "hito",
+    "precision": "mes",
+    "revisado": "2026-12-13",
+    "fuente_fecha": "https://unitel.bo/noticias/economia/ministro-de-economia-llega-al-legislativo-para-interiorizar-el-proyecto-de-ley-del-pge-2027-JD25370458"
   },
   {
     "fecha": "2026-12-03",

@@ -66,7 +66,8 @@ test('cronologías con fuentes, fechas, categorías y leyes identificables',asyn
    const url=new URL(r.url);assert.equal(url.protocol,'https:');
    if(id==='leyes'){
     assert.equal(r.fecha.length,10);assert.match(r.numero,/^\d+$/);
-    if(r.numero==='3942')assert.equal(url.href,'https://www.lexivox.org/norms/BO-L-3942.html');
+    if(url.hostname==='normas-bolivia.rmgs.com.bo')assert.ok(url.pathname.startsWith('/'+r.fecha.slice(0,4)+'/')&&!url.pathname.includes('decreto'));
+    else if(r.numero==='3942')assert.equal(url.href,'https://www.lexivox.org/norms/BO-L-3942.html');
     else{
      assert.equal(url.hostname,'www.gacetaoficialdebolivia.gob.bo');
      assert.match(url.pathname,/^\/normas\/verGratis_gob\/\d+$/);

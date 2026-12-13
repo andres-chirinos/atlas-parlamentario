@@ -2,6 +2,6 @@
   "version": 2,
   "lineas": [
     {"id":"sucesos","titulo":"Sucesos","archivo":"data/sucesos.json"},
-    {"id":"leyes","titulo":"Leyes promulgadas y proyectos de ley","archivo":"data/leyes.json","archivo_proyectos":"data/proyectos_ley.json"}
+    {"id":"leyes","titulo":"Leyes promulgadas","archivo":"data/leyes.json"}
   ]
 }

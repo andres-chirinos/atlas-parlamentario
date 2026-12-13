@@ -157,11 +157,7 @@ $('all-factors').addEventListener('click',()=>{for(const input of inputs)input.c
 export async function setupHistory(json,data){
  manifest=data;
  try{
-  const lists=await Promise.all(lineas.map(async ({id,archivo,archivo_proyectos})=>{
-   const files=archivo_proyectos?[archivo,archivo_proyectos]:[archivo];
-   const records=await Promise.all(files.map(path=>json('./'+path)));
-   return [id,records.flat()];
-  }));
+  const lists=await Promise.all(lineas.map(async ({id,archivo})=>[id,await json('./'+archivo)]));
   for(const [id,list] of lists){
    for(const item of list.sort(compareEvents)){
     const period=periodForRecord(item);

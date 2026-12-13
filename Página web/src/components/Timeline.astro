@@ -9,7 +9,7 @@ const factors = Object.entries(eventTypes).map(([key,type])=>[key,type.plural]);
  <div class="scales">
   <div id="years-scroll">
    <div class="tracks">
-    {[['sucesos','Sucesos'],['leyes','Leyes, proyectos de ley y censuras a ministros']].map(([id,label])=>
+    {[['sucesos','Sucesos'],['leyes','Leyes promulgadas y censuras a ministros']].map(([id,label])=>
      <div class="track" role="group" aria-label={label} data-track={id}></div>
     )}
     <div class="ticks" aria-hidden="true"></div>

@@ -1,6 +1,7 @@
 import {setupHistory,showYear} from './history.js';
 import {yearsForPeriod} from '../lib/cronologia.js';
 import {chamberMarkup} from '../lib/chambers.js';
+import {loadBoards,showBoard} from './boards.js';
 import {partyInfo,partyKey} from '../lib/partidos.js';
 import {normalize,escape as e,displayName,safeURL,filterPeople,groupParties,seatPositions,periodForYear} from '../lib/model.js';
 const $=id=>document.getElementById(id);
@@ -45,11 +46,20 @@ async function loadYear(year,preferred=termId){
   const parties=groupParties(data.personas,data.gestion.eleccion_origen.anio).map(p=>({value:p.key||'__sin_bancada__',label:p.label}));
   // Los registros sin bancada usan una clave separada de "Todas".
   state.filters.party=options('party',parties,state.filters.party,'Todas');
-  if(!data.personas.some(p=>p.id===state.selected))state.selected='';
+  if(!data.personas.some(p=>p.id===state.selected&&(!state.filters.chamber||p.camara===state.filters.chamber)))state.selected='';
   render();setYearPending(false);if(!performance.getEntriesByName('atlas-ready').length)performance.mark('atlas-ready');if(state.selected){$('profile-layout').open=true;renderPerson();}else closePerson(false);
  }catch(error){if(request===state.request){setYearPending(true);setError(error.message);}}finally{if(request===state.request)$('chambers').removeAttribute('aria-busy');}
 }
 function currentPeople(){return filterPeople(state.data.personas,state.filters);}
+function showChamber(people){
+ const active=state.filters.chamber||selectedPerson()?.camara||
+  (people.length&&people.every(p=>p.camara==='Senadores')?'Senadores':'Diputados');
+ for(const section of $('chambers').querySelectorAll('[data-chamber]')){
+  section.hidden=section.dataset.chamber!==active;
+  section.querySelector('.chamber-switch').hidden=false;
+  if(!section.hidden)showBoard(section,state.data.gestion.id,state.year);
+ }
+}
 function render(){
  if(!state.data)return;const people=currentPeople();const ids=new Set(people.map(p=>p.id));const g=state.data.gestion;
  const count=[state.filters.chamber,state.filters.department,state.filters.party,state.filters.query,state.filters.condition!=='Titular'].filter(Boolean).length;
@@ -64,6 +74,7 @@ function render(){
    if(button.getAttribute('aria-pressed')!==pressed)button.setAttribute('aria-pressed',pressed);}
   for(const button of $('chambers').querySelectorAll('[data-party]'))button.setAttribute('aria-pressed',String(state.filters.party===button.dataset.party));
  }
+ showChamber(people);
  $('chambers').dataset.year=String(state.year);renderRoster(people);syncURL();
 }
 function renderRoster(people){
@@ -99,14 +110,26 @@ async function loadPersonExtras(person){
  catch{detailsCache.delete(person.id);detailState.set(person.id,'error');if(state.selected===person.id)renderPerson();}
 }
 function closePerson(update=true){state.selected='';$('profile-layout').open=false;$('profile-layout').classList.remove('has-person');$('person-panel').classList.remove('is-selected');$('person-panel').innerHTML='<div class="panel-placeholder"><span class="placeholder-symbol" aria-hidden="true">◎</span><p class="section-label">ELIGE UN REPRESENTANTE</p><h3>Cada escaño tiene una historia.</h3><p>Selecciona un punto del hemiciclo o un nombre del directorio para abrir su ficha.</p><small>Los puntos se agrupan por bancada. Su ubicación es esquemática.</small></div>';if(update)render();}
-function selectPerson(id){if(!state.data?.personas.some(p=>p.id===id))return;$('profile-layout').open=true;state.selected=id;if(detailState.get(id)==='error')detailState.delete(id);renderPerson();document.querySelectorAll('[data-person]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.person===id)));syncURL();if(matchMedia('(max-width:760px)').matches)$('profile-layout').scrollIntoView({behavior:'smooth',block:'start'});$('selected-name').focus({preventScroll:true});}
-function updateFilters(){state.limit=80;for(const [id,key] of [['chamber','chamber'],['department','department'],['party','party'],['condition','condition'],['search','query']])state.filters[key]=$(id).value;render();}
+function selectPerson(id){if(!state.data?.personas.some(p=>p.id===id))return;$('profile-layout').open=true;state.selected=id;showChamber(currentPeople());if(detailState.get(id)==='error')detailState.delete(id);renderPerson();document.querySelectorAll('[data-person]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.person===id)));syncURL();if(matchMedia('(max-width:760px)').matches)$('profile-layout').scrollIntoView({behavior:'smooth',block:'start'});$('selected-name').focus({preventScroll:true});}
+function updateFilters(){
+ state.limit=80;
+ for(const [id,key] of [['chamber','chamber'],['department','department'],['party','party'],['condition','condition'],['search','query']])state.filters[key]=$(id).value;
+ if(state.filters.chamber&&state.selected&&selectedPerson()?.camara!==state.filters.chamber)closePerson(false);
+ render();
+}
 function showTooltip(button){if(tooltip)tooltip.remove();const person=state.data?.personas.find(p=>p.id===button.dataset.person);if(!person)return;tooltip=document.createElement('div');tooltip.className='seat-tooltip';tooltip.textContent=`${displayName(person)} · ${person.partido_sigla||'Sin bancada'} · ${person.departamento}`;tooltip.id='seat-tooltip';tooltip.setAttribute('role','tooltip');button.setAttribute('aria-describedby','seat-tooltip');document.body.append(tooltip);const box=button.getBoundingClientRect();const width=tooltip.offsetWidth;tooltip.style.left=`${Math.max(8,Math.min(box.left-width/2+box.width/2,innerWidth-width-8))}px`;tooltip.style.top=`${Math.max(8,box.top-tooltip.offsetHeight-9)}px`;}
 function hideTooltip(){tooltip?.remove();tooltip=null;document.querySelector('[aria-describedby="seat-tooltip"]')?.removeAttribute('aria-describedby');}
 document.addEventListener('click',event=>{const target=event.target.closest('[data-person],[data-party]');if(!target||!state.data)return;hideTooltip();if(target.dataset.person)selectPerson(target.dataset.person);else if(target.hasAttribute('data-party')&&target.dataset.party){state.filters.party=state.filters.party===target.dataset.party?'':target.dataset.party;$('party').value=state.filters.party;state.limit=80;render();}});
 document.addEventListener('pointerover',event=>{const b=event.target.closest('.atlas-seat:not(.is-muted)');if(b)showTooltip(b);});
 document.addEventListener('pointerout',event=>{if(event.target.closest('.atlas-seat'))hideTooltip();});
 document.addEventListener('focusin',event=>{if(event.target.matches('.atlas-seat'))showTooltip(event.target);});document.addEventListener('focusout',hideTooltip);window.addEventListener('scroll',hideTooltip,true);
+$('chambers').addEventListener('click',event=>{
+ const toggle=event.target.closest('[data-switch-chamber]');
+ if(!toggle||!state.data)return;
+ $('chamber').value=toggle.dataset.switchChamber;
+ updateFilters();
+ $('chambers').querySelector('.chamber-switch:not([hidden])')?.focus({preventScroll:true});
+});
 $('year').addEventListener('change',()=>{
  if(!state.manifest)return;
  const [year,period='']=$('year').value.split(':');
@@ -124,6 +147,9 @@ async function init(){
  document.querySelector('.chambers-area').inert=true;
  try{
   state.manifest=await json('./data/manifest.json');
+  loadBoards(json).then(()=>{
+   if(state.data&&!$('chambers').hasAttribute('aria-busy'))showChamber(currentPeople());
+  });
   if($('history').hidden)setupHistory(json,state.manifest);
   for(const id of ['chamber','condition']){
    const field=$(id);

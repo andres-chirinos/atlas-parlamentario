@@ -1,5 +1,29 @@
 # Cronologías del Atlas Parlamentario
 
+## 13 de diciembre de 2026 · 14:09 de Bolivia
+
+Esta actualización sustituye los recuentos anteriores. Las marcas doradas corresponden a 1.100 leyes promulgadas, 100 en cada legislatura, clasificadas por fecha de promulgación. Los proyectos se conservan fuera de la línea. Las censuras tienen marca propia. El recuento de leyes excluye proyectos, decretos y censuras. Para la ampliación se filtraron los registros de tipo Ley del [visor de normas](https://normas-bolivia.rmgs.com.bo/) y se extrajeron números, fechas y fragmentos del articulado o encabezado de los textos de consulta. Se priorizaron por palabras clave de alcance institucional y se conservaron las fichas previas. El orden de importancia y los extractos requieren todavía revisión editorial individual.
+
+| Legislatura | Sucesos | Faltan | Leyes promulgadas |
+|---|---:|---:|---:|
+| 1982–1985 | 85 | 15 | 100 |
+| 1985–1989 | 54 | 46 | 100 |
+| 1989–1993 | 45 | 55 | 100 |
+| 1993–1997 | 38 | 62 | 100 |
+| 1997–2002 | 48 | 52 | 100 |
+| 2002–2006 | 29 | 71 | 100 |
+| 2006–2010 | 35 | 65 | 100 |
+| 2010–2015 | 45 | 55 | 100 |
+| 2015–2020 | 48 | 52 | 100 |
+| 2020–2025 | 100 | 0 | 100 |
+| 2025–2030 | 100 | 0 | 100 |
+
+Hay 627 sucesos asignados, 20 registros sin legislatura inequívoca y nueve censuras. Faltan 473 sucesos. La revisión parcial de la hemeroteca de El País retiró entradas deportivas, culturales y duplicados. En los cortes mensuales se distingue el mes de cobertura del día del hecho. Las decisiones del [Banco Mundial](https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=BO&rows=500) se registran por aprobación, sin presumir desembolso. Falta contrastar sistemáticamente cada fecha con noticias alternativas del mismo ámbito.
+
+Las [directivas](DIRECTIVAS.md) incluyen las presidencias documentadas, con cobertura parcial de los demás cargos. Las comisiones reúnen 84 menciones extraídas de las nóminas aprobadas en [Diputados 2023–2024](https://diputados.gob.bo/wp-content/uploads/2025/02/1-REDACTOR-NOVIEMBRE-2023.pdf#page=478), 221 asignaciones de la captura de septiembre de 2026 en Diputados y 30 cargos del [Senado 2026–2027](https://senado.gob.bo/noticias/senado-define-la-conformacion-de-sus-comisiones-y-comites-para-la-legislatura-2026-2027). Son datos parciales. Falta completar las demás gestiones. El [cambio de cámara](CAMARAS.md) conserva la posición del hemiciclo y se incorporó el crédito de autor.
+
+## Historial anterior a la actualización
+
 ## 13 de diciembre de 2026 · Revisión de fuentes y ampliación
 
 Se incorporaron 148 hechos, se retiraron 12 entradas y se corrigieron fuentes y fechas del inventario anterior. El catálogo contiene 430 registros únicos. Se retiraron de Internacional las referencias al Mundial, al Dakar, a un festival de cine y a declaratorias patrimoniales que carecían de un efecto estatal suficiente para este Atlas. Se mantuvieron los tratados, las controversias territoriales, los compromisos de financiamiento, las decisiones con consecuencias diplomáticas y la cooperación que modifica una función del Estado.

@@ -1,12 +1,17 @@
 {
   "resultado": "correcto",
-  "fecha": "2026-10-12T00:55:06.755Z",
+  "fecha": "2026-12-13T18:29:38.154Z",
+  "site": "http://localhost:4195/",
   "checks": [
+    "Estilos, scripts e icono cargan dentro de la ruta de publicación",
     "La apertura inicial no descarga la actividad de las fichas",
     "Directorio y ficha comienzan plegados y se despliegan por separado",
-    "Los hemiciclos mantienen una sola columna, uno debajo del otro",
+    "El cambio de cámara mantiene el hemiciclo en su sitio, sincroniza el filtro y cierra la ficha anterior",
     "Inicio directo en filtros; portada retirada; 166 escaños de 2025",
-    "Línea de sucesos políticos e hitos vacía; selector preparado sin otras líneas inventadas",
+    "Dos líneas, teclado, fuentes y filtro independiente de la nómina y de las leyes",
+    "Eventos filtra por año y categoría, conserva intervalos y balances, y responde desde 320 px",
+    "Páginas independientes, año compartido y marcas agrupadas en la cronología",
+    "Correo público y rechazo de sugerencias vacías sin enviar mensajes",
     "Contador y limpieza integrados en una barra compacta",
     "En escritorio la ficha permanece a la derecha del hemiciclo",
     "Selección de escaño y ficha con todos los campos originales",
@@ -28,6 +33,8 @@
     "16 tamaños entre 320 y 2560 px y orientación horizontal: sin desbordamiento; cabecera y ficha compactas",
     "Astro entrega los 166 escaños en HTML antes de ejecutar JavaScript",
     "La ficha histórica y su descarga pública omiten la CI",
+    "Enlaces con filtros inválidos y aviso de suplentes",
+    "Una descarga interrumpida oculta la gestión anterior y permite reintentar",
     "Sin errores JavaScript ni recursos estáticos fallidos"
   ],
   "responsive": [
@@ -36,8 +43,8 @@
       "height": 740,
       "scrollWidth": 320,
       "viewport": 320,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 294.390625
     },
     {
@@ -45,8 +52,8 @@
       "height": 800,
       "scrollWidth": 360,
       "viewport": 360,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 331.1875
     },
     {
@@ -54,8 +61,8 @@
       "height": 812,
       "scrollWidth": 375,
       "viewport": 375,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 345
     },
     {
@@ -63,8 +70,8 @@
       "height": 844,
       "scrollWidth": 390,
       "viewport": 390,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 358.796875
     },
     {
@@ -72,8 +79,8 @@
       "height": 896,
       "scrollWidth": 414,
       "viewport": 414,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 380.875
     },
     {
@@ -81,8 +88,8 @@
       "height": 800,
       "scrollWidth": 480,
       "viewport": 480,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 73,
+      "panelHeight": 657.1875,
       "panelWidth": 441.59375
     },
     {
@@ -90,8 +97,8 @@
       "height": 900,
       "scrollWidth": 600,
       "viewport": 600,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 81,
+      "panelHeight": 657.1875,
       "panelWidth": 552
     },
     {
@@ -99,8 +106,8 @@
       "height": 1024,
       "scrollWidth": 760,
       "viewport": 760,
-      "headerHeight": 44,
-      "panelHeight": 675.4375,
+      "headerHeight": 81,
+      "panelHeight": 657.1875,
       "panelWidth": 699.1875
     },
     {
@@ -108,121 +115,141 @@
       "height": 1024,
       "scrollWidth": 768,
       "viewport": 768,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 280
+      "headerHeight": 54,
+      "panelHeight": 593.1875,
+      "panelWidth": 287.71875
     },
     {
       "width": 820,
       "height": 1180,
       "scrollWidth": 820,
       "viewport": 820,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 283.234375
+      "headerHeight": 54,
+      "panelHeight": 593.1875,
+      "panelWidth": 307.65625
     },
     {
       "width": 1024,
       "height": 768,
       "scrollWidth": 1024,
       "viewport": 1024,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 355.421875
+      "headerHeight": 54,
+      "panelHeight": 421,
+      "panelWidth": 345
     },
     {
       "width": 1280,
       "height": 800,
       "scrollWidth": 1280,
       "viewport": 1280,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 350.1875
+      "headerHeight": 54,
+      "panelHeight": 453,
+      "panelWidth": 401.078125
     },
     {
       "width": 1440,
       "height": 900,
       "scrollWidth": 1440,
       "viewport": 1440,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 394.875
+      "headerHeight": 54,
+      "panelHeight": 553,
+      "panelWidth": 451.203125
     },
     {
       "width": 1920,
       "height": 1080,
       "scrollWidth": 1920,
       "viewport": 1920,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 405.5625
+      "headerHeight": 54,
+      "panelHeight": 630.6875,
+      "panelWidth": 461.765625
     },
     {
       "width": 2560,
       "height": 1440,
       "scrollWidth": 2560,
       "viewport": 2560,
-      "headerHeight": 47.140625,
-      "panelHeight": 607.4375,
-      "panelWidth": 405.5625
+      "headerHeight": 54,
+      "panelHeight": 630.6875,
+      "panelWidth": 461.765625
     },
     {
       "width": 844,
       "height": 390,
       "scrollWidth": 844,
       "viewport": 844,
-      "headerHeight": 47.140625,
-      "panelHeight": 320,
-      "panelWidth": 291.71875
+      "headerHeight": 54,
+      "panelHeight": 310,
+      "panelWidth": 316.859375
     }
   ],
   "initialPerformance": {
-    "readyMs": 584.7000000029802,
+    "readyMs": 444.40000000596046,
     "resources": [
       {
-        "url": "/_astro/index.jiBTb_LL.css",
-        "bytes": 26990,
-        "durationMs": 21.599999994039536
+        "url": "/_astro/Footer.uWyXChij.css",
+        "bytes": 37037,
+        "durationMs": 3.0999999940395355
       },
       {
         "url": "/assets/template/plano-diputados.svg",
-        "bytes": 15726,
-        "durationMs": 55.1000000089407
+        "bytes": 15656,
+        "durationMs": 6.5999999940395355
       },
       {
         "url": "/assets/template/plano-senadores.svg",
-        "bytes": 5477,
-        "durationMs": 92.40000000596046
+        "bytes": 5407,
+        "durationMs": 8.300000011920929
       },
       {
-        "url": "/_astro/index.astro_astro_type_script_index_0_lang.DcmDpD6k.js",
-        "bytes": 31813,
-        "durationMs": 31.600000008940697
+        "url": "/_astro/index.astro_astro_type_script_index_0_lang.DSu7Vvgn.js",
+        "bytes": 26665,
+        "durationMs": 4.700000017881393
+      },
+      {
+        "url": "/_astro/model.ClhfpG66.js",
+        "bytes": 11682,
+        "durationMs": 1.5999999940395355
       },
       {
         "url": "/data/manifest.json",
-        "bytes": 42393,
-        "durationMs": 26.700000002980232
+        "bytes": 34928,
+        "durationMs": 2.0999999940395355
       },
       {
-        "url": "/data/lineas_tiempo.json",
-        "bytes": 140,
-        "durationMs": 41.599999994039536
+        "url": "/data/directivas.json",
+        "bytes": 40523,
+        "durationMs": 2.5
+      },
+      {
+        "url": "/data/comisiones.json",
+        "bytes": 165004,
+        "durationMs": 4.699999988079071
+      },
+      {
+        "url": "/data/sucesos.json",
+        "bytes": 328115,
+        "durationMs": 8.099999994039536
+      },
+      {
+        "url": "/data/leyes.json",
+        "bytes": 355505,
+        "durationMs": 20.900000005960464
       },
       {
         "url": "/data/gestiones/bo-eleccion-2025.json",
-        "bytes": 348371,
-        "durationMs": 46.099999994039536
+        "bytes": 271141,
+        "durationMs": 22.900000005960464
       },
       {
         "url": "/assets/template/favicon.svg",
         "bytes": 712,
-        "durationMs": 58.5
+        "durationMs": 24.900000005960464
       },
       {
         "url": "/assets/template/favicon.svg",
         "bytes": 712,
-        "durationMs": 13.5
+        "durationMs": 1.5
       }
     ]
   },

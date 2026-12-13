@@ -179,3 +179,8 @@ Se corrigió la regla de navegación móvil que causaba una cabecera de 103 px a
 Se eliminaron tres números de CI de los títulos de proyectos en la copia pública. La revisión de las nóminas no encontró números de CI. Antes de compilar se midieron 3,43 GiB libres de RAM en Windows, 37 % de CPU, 7.101 MiB disponibles en Linux, swap sin uso y 6,9 GiB libres en E. La consulta posterior a CIM desde el entorno restringido fue denegada; el trabajo pesado ya había finalizado.
 
 La investigación sigue pendiente en el alcance detallado en `../CRONOLOGIA.md`: 695 eventos y 100 proyectos por cada una de nueve legislaturas anteriores a 2020. La publicación no se describe como cobertura completa.
+
+
+## Cierre de la actualización del 13 de diciembre de 2026
+
+Se completó la revisión de las cronologías (1.100 leyes promulgadas, 656 sucesos), directivas (114 fichas), comisiones (335 registros) y cambio de cámara. Pasaron las 13 pruebas de lógica, la compilación de cinco páginas para la raíz local y para GitHub Pages, y el recorrido de Chromium con 33 comprobaciones, incluidos el cambio de cámara, los 45 años, 16 tamaños de pantalla, la ficha histórica sin CI y la recuperación de una descarga interrumpida. Sin errores JavaScript ni recursos fallidos. Registro: `verificacion/pruebas_navegador.json`.
