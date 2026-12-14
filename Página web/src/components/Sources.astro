@@ -1,7 +1,80 @@
 ---
+import sourcesOrigin from '../../public/data/fuentes_origen.json';
 import manifest from '../../public/data/manifest.json';
 import {COLOR_SOURCE} from '../lib/partidos.js';
 import {safeURL} from '../lib/model.js';
-const base=import.meta.env.BASE_URL;
+const base=import.meta.env.BASE_URL.endsWith('/')?import.meta.env.BASE_URL:`${import.meta.env.BASE_URL}/`;
+const sourceInventory=sourcesOrigin.length?sourcesOrigin:manifest.nomina_fuentes;
 ---
- <section class="atlas-sources" id="fuentes"><div class="section-top"><div><h1>De los documentos al atlas</h1></div><a class="pill-button" href={base+'data/manifest.json'} download="atlas_indice.json">Descargar índice <span aria-hidden="true">↓</span></a></div><p>La cronología reúne sucesos documentados en prensa, Wikipedia y fuentes oficiales. Los eventos internacionales tienen un vínculo documentado con Bolivia. La categoría Censura a ministros identifica votaciones aprobadas. Las marcas doradas corresponden a leyes promulgadas y las celestes a censuras. Los textos abreviados enlazan a la norma íntegra. Cada grupo corresponde a un año de la legislatura. Cada marca de color permite consultar un suceso o una ley. El botón al final de las líneas despliega los registros del año seleccionado. Las fechas muestran el día del hito o el intervalo documentado de un proceso. Los balances estadísticos se identifican por su año de referencia y aparecen al final. Un proceso de varios años aparece en cada año que abarca, con un único registro de origen. Cada título desplegado enlaza a su fuente. Las nóminas proceden de la base local Asamblea Legislativa. Cada ficha conserva la fuente, la página y las observaciones originales. Los cortes anuales remiten a la legislatura en ejercicio al cierre del año; la nómina electoral no reconstruye cambios posteriores de bancada.</p><div id="source-links">{manifest.nomina_fuentes.filter(f=>safeURL(f.url)).map(f=><a href={safeURL(f.url)} target="_blank" rel="noopener noreferrer">{f.titulo}</a>)}<a href={COLOR_SOURCE} target="_blank" rel="noopener noreferrer">Colores registrados · OEP</a></div><details><summary>Cómo leer los colores y los registros</summary><p>Los colores representan a los partidos y alianzas cuando existe una referencia documentada. Los códigos de pantalla son aproximaciones. Algunas organizaciones históricas conservan un color de referencia, señalado en su ficha. Las siglas originales y las incidencias de la base permanecen visibles; no se convierten registros sin nombre en personas.</p><p>Las fichas de 2025–2030 pueden incluir información adicional del portal parlamentario, con la fecha de su captura. Esa información no constituye una fotografía de todos los años de la legislatura.</p><a href={base+'data/control_calidad.json'} download>Consultar cobertura y control de datos ↓</a></details></section>
+<section class="atlas-sources" id="fuentes">
+ <div class="section-top">
+  <div>
+   <p class="section-label">METODOLOGÍA Y PROCEDENCIA</p>
+   <h1>De los documentos al atlas</h1>
+  </div>
+  <div class="page-actions">
+   <a class="pill-button" href={`${base}calidad/`} data-atlas-route>Ver cobertura y control de calidad</a>
+   <a class="modal-action-btn" href={`${base}legislacion/`} data-atlas-route>Explorar catálogo legislativo</a>
+  </div>
+ </div>
+
+ <p>La cronología reúne sucesos documentados en prensa, Wikipedia y fuentes oficiales. Los eventos internacionales tienen un vínculo documentado con Bolivia. La categoría Censura a ministros identifica votaciones aprobadas. Las marcas doradas corresponden a leyes promulgadas y las celestes a censuras. Los textos abreviados enlazan a la norma íntegra. Cada grupo corresponde a un año de la legislatura. Cada marca de color permite consultar un suceso o una ley. El botón al final de las líneas despliega los registros del año seleccionado. Las fechas muestran el día del hito o el intervalo documentado de un proceso. Los balances estadísticos se identifican por su año de referencia y aparecen al final. Un proceso de varios años aparece en cada año que abarca, con un único registro de origen. Cada título desplegado enlaza a su fuente. Las nóminas proceden de la base documentada Asamblea Legislativa. Cada ficha conserva la fuente, la página y las observaciones originales. Los cortes anuales remiten a la legislatura en ejercicio al cierre del año; la nómina electoral no reconstruye cambios posteriores de bancada.</p>
+
+ <div class="sources-explore-grid">
+  <a class="editorial-card action-card" href={`${base}calidad/`} data-atlas-route>
+   <span class="kpi-label">AUDITORÍA DE DATOS</span>
+   <strong>Ver cobertura y control de calidad ↗</strong>
+   <p>Consulta la cobertura de titulares y suplentes por legislatura, las 13 incidencias de origen, la metodología de recintos históricos y las 15 huellas SHA-256 verificadas.</p>
+  </a>
+  <a class="editorial-card action-card" href={`${base}legislacion/`} data-atlas-route>
+   <span class="kpi-label">CATÁLOGO INTERACTIVO</span>
+   <strong>Explorar catálogo legislativo ↗</strong>
+   <p>Busca y filtra 1.100 leyes promulgadas, 200 proyectos de ley, 114 directivas camarales con sus integrantes y 335 registros de comisiones.</p>
+  </a>
+ </div>
+
+ <section class="quality-section" aria-labelledby="sources-inventory-heading">
+  <div class="quality-section-head">
+   <h2 id="sources-inventory-heading">Inventario oficial de fuentes ({sourceInventory.length + 1})</h2>
+   <p>Cada nómina, ficha y registro del atlas conserva referencia directa a su documento oficial de procedencia.</p>
+  </div>
+  <div class="context-table-wrap quality-table-wrap" tabindex="0" role="region" aria-labelledby="sources-inventory-heading">
+   <table class="atlas-table modal-table" id="source-links">
+    <thead>
+     <tr>
+      <th scope="col">Identificador</th>
+      <th scope="col">Documento o portal</th>
+      <th scope="col">Cobertura</th>
+      <th scope="col">Alcance y nota</th>
+      <th scope="col">Enlace</th>
+     </tr>
+    </thead>
+    <tbody>
+     {sourceInventory.map(f=>(
+      <tr>
+       <th scope="row"><code>{f.fuente_id}</code></th>
+       <td><strong>{f.titulo}</strong></td>
+       <td>{f.cobertura}</td>
+       <td>{f.nota}</td>
+       <td>{safeURL(f.url)?<a href={safeURL(f.url)} target="_blank" rel="noopener noreferrer">Consultar ↗</a>:'Sin enlace directo'}</td>
+      </tr>
+     ))}
+     <tr>
+      <th scope="row"><code>OEP_COLORES</code></th>
+      <td><strong>Colores registrados · OEP</strong></td>
+      <td>Organizaciones políticas vigentes</td>
+      <td>Paleta de referencia aproximada para pantalla; siglas históricas conservan color de referencia documentado.</td>
+      <td><a href={COLOR_SOURCE} target="_blank" rel="noopener noreferrer">Consultar ↗</a></td>
+     </tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
+
+ <details>
+  <summary>Cómo leer los colores y los registros</summary>
+  <p>Los colores representan a los partidos y alianzas cuando existe una referencia documentada. Los códigos de pantalla son aproximaciones. Algunas organizaciones históricas conservan un color de referencia, señalado en su ficha. Las siglas originales y las incidencias de la base permanecen visibles; no se convierten registros sin nombre en personas.</p>
+  <p>Las fichas de 2025–2030 pueden incluir información adicional del portal parlamentario, con la fecha de su captura. Esa información no constituye una fotografía de todos los años de la legislatura.</p>
+  <p><a href={`${base}calidad/`} data-atlas-route>Abrir auditoría interactiva de cobertura y control de calidad →</a></p>
+ </details>
+</section>
