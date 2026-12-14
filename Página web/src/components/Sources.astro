@@ -13,14 +13,20 @@ const sourceInventory=sourcesOrigin.length?sourcesOrigin:manifest.nomina_fuentes
    <h1>De los documentos al atlas</h1>
   </div>
   <div class="page-actions">
-   <a class="pill-button" href={`${base}calidad/`} data-atlas-route>Ver cobertura y control de calidad</a>
-   <a class="modal-action-btn" href={`${base}legislacion/`} data-atlas-route>Explorar catálogo legislativo</a>
+   <a class="pill-button" href={`${base}conocimiento/`} data-atlas-route>Explorar conocimiento ODKN</a>
+   <a class="modal-action-btn" href={`${base}calidad/`} data-atlas-route>Cobertura y calidad</a>
+   <a class="modal-action-btn" href={`${base}legislacion/`} data-atlas-route>Catálogo legislativo</a>
   </div>
  </div>
 
  <p>La cronología reúne sucesos documentados en prensa, Wikipedia y fuentes oficiales. Los eventos internacionales tienen un vínculo documentado con Bolivia. La categoría Censura a ministros identifica votaciones aprobadas. Las marcas doradas corresponden a leyes promulgadas y las celestes a censuras. Los textos abreviados enlazan a la norma íntegra. Cada grupo corresponde a un año de la legislatura. Cada marca de color permite consultar un suceso o una ley. El botón al final de las líneas despliega los registros del año seleccionado. Las fechas muestran el día del hito o el intervalo documentado de un proceso. Los balances estadísticos se identifican por su año de referencia y aparecen al final. Un proceso de varios años aparece en cada año que abarca, con un único registro de origen. Cada título desplegado enlaza a su fuente. Las nóminas proceden de la base documentada Asamblea Legislativa. Cada ficha conserva la fuente, la página y las observaciones originales. Los cortes anuales remiten a la legislatura en ejercicio al cierre del año; la nómina electoral no reconstruye cambios posteriores de bancada.</p>
 
  <div class="sources-explore-grid">
+  <a class="editorial-card action-card" href={`${base}conocimiento/`} data-atlas-route>
+   <span class="kpi-label">PAQUETE ODKN v0.4 · OKF v0.3</span>
+   <strong>Explorar conocimiento y contratos ↗</strong>
+   <p>Inspecciona en solo lectura los 6 datasets con sus esquemas Plane 0, 3 clasificadores canónicos (incluyendo AP-1993 vs. AP-2025), 2 equivalencias XKOS, 6 variables, 5 reglas metodológicas, 2 cómputos verificables en Python y la bitácora de curación.</p>
+  </a>
   <a class="editorial-card action-card" href={`${base}calidad/`} data-atlas-route>
    <span class="kpi-label">AUDITORÍA DE DATOS</span>
    <strong>Ver cobertura y control de calidad ↗</strong>

@@ -5,6 +5,7 @@ import {filterPeople,periodForYear,seatPositions,safeURL} from '../src/lib/model
 import {eventDateLabel,eventYears,compareEvents,validDate,periodForRecord,yearsForPeriod} from '../src/lib/cronologia.js';
 import {venueForYear,planForVenue} from '../src/lib/recintos.js';
 import {partyInfo,partyKey} from '../src/lib/partidos.js';
+import {loadOdknBundle,parseCsv,renderSafeMarkdown} from '../src/lib/odkn.js';
 const load=async path=>JSON.parse(await readFile(new URL(`../public/${path}`,import.meta.url),'utf8'));
 const manifest=await load('data/manifest.json');
 const periods=await Promise.all(manifest.gestiones.map(p=>load(p.archivo)));
@@ -210,7 +211,7 @@ test('cero descargas JSON ni enlaces directos .json en src/ y dist/',async()=>{
  const distDir=new URL('../dist/',import.meta.url);
  const distExists=await stat(distDir).then(()=>true).catch(()=>false);
  if(distExists){
-  const routes=['index.html','eventos/index.html','sistema-electoral/index.html','legislacion/index.html','calidad/index.html','fuentes/index.html','sugerencias/index.html'];
+  const routes=['index.html','eventos/index.html','sistema-electoral/index.html','legislacion/index.html','calidad/index.html','conocimiento/index.html','fuentes/index.html','sugerencias/index.html'];
   const titles=new Set();
   const descriptions=new Set();
   for(const route of routes){
@@ -230,6 +231,45 @@ test('cero descargas JSON ni enlaces directos .json en src/ y dist/',async()=>{
   assert.equal(titles.size,routes.length,'Cada ruta debe tener un <title> único');
   assert.equal(descriptions.size,routes.length,'Cada ruta debe tener una meta description única');
  }
+});
+
+test('ruta /conocimiento/ renderiza las 7 secciones ODKN, los 24 conceptos y sus contratos sin enlaces .json',async()=>{
+ const {stat}=await import('node:fs/promises');
+ const headerSrc=await readFile(new URL('../src/components/Header.astro',import.meta.url),'utf8');
+ const sourcesSrc=await readFile(new URL('../src/components/Sources.astro',import.meta.url),'utf8');
+ const indexSrc=await readFile(new URL('../src/pages/index.astro',import.meta.url),'utf8');
+ assert.match(headerSrc,/conocimiento\//);
+ assert.match(sourcesSrc,/conocimiento\//);
+ assert.match(indexSrc,/conocimiento\//);
+
+ const conocimientoHtmlPath=new URL('../dist/conocimiento/index.html',import.meta.url);
+ const exists=await stat(conocimientoHtmlPath).then(()=>true).catch(()=>false);
+ if(!exists)return;
+ const html=await readFile(conocimientoHtmlPath,'utf8');
+ const bundle=loadOdknBundle();
+
+ for(const badge of ['OKF v0.3','ODKN v0.4','TLP:CLEAR','CC-BY-4.0','L0 · Sin datos personales','0 desvíos · 11 conceptos perfilados']){
+  assert.ok(html.includes(badge),`Falta insignia ODKN "${badge}" en dist/conocimiento/index.html`);
+ }
+ for(const tab of ['datasets','clasificadores','equivalencias','variables','reglas','computos','bitacora']){
+  assert.ok(html.includes(`id="tab-${tab}"`),`Falta pestaña #tab-${tab}`);
+  assert.ok(html.includes(`id="panel-${tab}"`),`Falta panel #panel-${tab}`);
+ }
+ for(const group of [bundle.datasets,bundle.classifications,bundle.crosswalks,bundle.variables,bundle.rules,bundle.computations]){
+  for(const concept of group){
+   assert.ok(html.includes(`id="${concept.anchorId}"`),`Falta concepto ${concept.id} en dist/conocimiento/index.html`);
+  }
+ }
+ for(const ds of bundle.datasets){
+  for(const contract of ds.contracts){
+   assert.ok(html.includes(contract.filename),`Falta contrato Plane 0 ${contract.filename}`);
+  }
+ }
+ assert.ok(html.includes('AP-1993')&&html.includes('AP-2025'),'Falta separación AP-1993 vs AP-2025');
+ assert.ok(html.includes('verificar_escanos')&&html.includes('auditar_calidad'),'Faltan cómputos Python en dist/conocimiento/index.html');
+ assert.ok(html.includes('2026-12-13'),'Falta entrada más reciente de log.md');
+ assert.doesNotMatch(html,/<a\b[^>]*\bdownload\b/i);
+ assert.doesNotMatch(html,/href=["'][^"']*\.json(?:\?[^"']*)?["']/i);
 });
 
 test('conjuntos de calidad, recintos y catálogo legislativo tienen esquemas válidos',async()=>{
@@ -293,5 +333,80 @@ test('conjuntos de calidad, recintos y catálogo legislativo tienen esquemas vá
   assert.ok(Number.isInteger(row.anio)&&row.comision.trim()&&row.nombre.trim()&&safeURL(row.url));
  }
 });
+
+test('loadOdknBundle carga el paquete ODKN v0.4 completo con contratos Plane 0 y sidecars Plane 2',()=>{
+ const bundle=loadOdknBundle();
+ assert.equal(bundle.root.okfVersion,'0.3');
+ assert.equal(bundle.root.license,'CC-BY-4.0');
+ assert.equal(bundle.root.xOdkn.tlpCeiling,'TLP:CLEAR');
+ assert.equal(bundle.root.xOdkn.typeMap.Classification,'data');
+ assert.equal(bundle.root.xOdkn.typeMap.Crosswalk,'data');
+
+ assert.equal(bundle.datasets.length,6);
+ assert.equal(bundle.classifications.length,3);
+ assert.equal(bundle.crosswalks.length,2);
+ assert.equal(bundle.variables.length,6);
+ assert.equal(bundle.rules.length,5);
+ assert.equal(bundle.computations.length,2);
+ assert.equal(bundle.stats.totalConcepts,24);
+
+ assert.equal(bundle.stats.policyCount,6);
+ assert.equal(bundle.stats.accessCount,6);
+ assert.equal(bundle.stats.driftCount,11);
+ assert.equal(bundle.sidecars.driftRun.concepts_checked,11);
+ assert.equal(bundle.sidecars.driftRun.drifted_count,0);
+ assert.equal(bundle.sidecars.driftRun.error_count,0);
+ assert.equal(bundle.stats.allNoPersonalData,true);
+ assert.equal(bundle.stats.accessTier,'L0');
+ assert.ok(bundle.log.length>=4);
+ assert.equal(bundle.log[0].date,'2026-12-13');
+
+ for(const ds of bundle.datasets){
+  assert.ok(ds.contracts.length>=1,`Dataset sin contratos Plane 0: ${ds.id}`);
+  assert.ok(ds.contracts.every(c=>c.fields.length>0),`Contrato sin campos en ${ds.id}`);
+  assert.ok(ds.spatial&&ds.spatial.ref.includes('Q750'),`Dataset sin vínculo Q750: ${ds.id}`);
+  assert.equal(ds.policy?.access_tier_hint,'L0');
+  assert.equal(ds.policy?.client_guardrails?.has_personal_data,false);
+  assert.equal(ds.drift?.status,'ok');
+  assert.ok(ds.totalRows>0,`Dataset sin filas perfiladas: ${ds.id}`);
+  assert.deepEqual(ds.maturity,{discovery:true,contract:true,lineage:true,semantics:true});
+ }
+
+ const fuerzas=bundle.classifications.find(c=>c.slug==='fuerzas_politicas');
+ assert.ok(fuerzas?.table);
+ assert.equal(fuerzas.table.rowCount,49);
+ const ap1993=fuerzas.table.rows.find(r=>r.code==='AP-1993');
+ const ap2025=fuerzas.table.rows.find(r=>r.code==='AP-2025');
+ assert.ok(ap1993&&ap2025);
+ assert.equal(ap1993.valid_from,'1993-06-06');
+ assert.equal(ap1993.valid_to,'1997-08-06');
+ assert.equal(ap2025.valid_from,'2025-08-17');
+
+ const homologacion=bundle.crosswalks.find(c=>c.slug==='homologacion_siglas_historicas');
+ assert.ok(homologacion?.table&&homologacion.table.rowCount===11);
+ assert.equal(homologacion.maturity.lineage,true);
+ const reforma=bundle.crosswalks.find(c=>c.slug==='reforma_senado_2009');
+ assert.ok(reforma?.table&&reforma.table.rowCount===3);
+
+ for(const v of bundle.variables){
+  assert.ok(v.binding?.resourceName&&v.binding?.fieldName,`Variable sin enlace a datapackage: ${v.id}`);
+  assert.ok(v.conformsTo?.path,`Variable sin dct:conformsTo: ${v.id}`);
+ }
+ for(const comp of bundle.computations){
+  assert.equal(comp.runtime,'python');
+  assert.ok(comp.codeBlock?.code.includes('def '),`Cómputo sin bloque Python: ${comp.id}`);
+ }
+});
+
+test('renderSafeMarkdown escapa HTML crudo y parseCsv respeta comillas con comas',()=>{
+ const {html}=renderSafeMarkdown('# Título\n\nTexto con <script>alert(1)</script> y [malicioso](javascript:alert(2)).');
+ assert.doesNotMatch(html,/<script>/i);
+ assert.match(html,/&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
+ assert.doesNotMatch(html,/javascript:/i);
+ const parsed=parseCsv('a,b\n1,"dos, con ""comillas"""\n');
+ assert.equal(parsed.rowCount,1);
+ assert.equal(parsed.rows[0].b,'dos, con "comillas"');
+});
+
 
 
